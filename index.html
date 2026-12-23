@@ -18,51 +18,138 @@
   input:focus-visible, a:focus-visible { outline:2px solid var(--acc); outline-offset:2px; }
   a { display:block; margin:8px 0; padding:14px 16px; background:var(--card); border:1px solid var(--line); border-radius:8px; color:inherit; text-decoration:none; }
   a:hover { border-color:var(--acc); }
-  b { display:block; color:var(--acc); }
+  b { color:var(--acc); }
+  #info { color:var(--mut); }
+  #info:empty { display:none; }
 </style>
 </head>
 <body>
 <main>
   <h1>Kumpulan Regulasi</h1>
   <input id="cari" type="search" placeholder="Cari nomor atau judul peraturan" aria-label="Cari peraturan">
+  <p id="info" role="status">Memuat daftar…</p>
   <div id="daftar"></div>
 </main>
 <script>
-// ===== DAFTAR PERATURAN =====
-// Tambah peraturan: salin satu baris { ... }, lalu ganti isinya.
-// "file" harus sama persis dengan nama file di GitHub (huruf besar/kecil berpengaruh).
-const PERATURAN = [
-  { jenis: "Undang-Undang", nomor: "UU 17/2006 jo. UU 10/1995", judul: "Kepabeanan (Satu Naskah)", file: "UU_17_2006_Kepabeanan_Satu_Naskah.html" },
-];
-// ===== AKHIR DAFTAR =====
+// ===== PENGATURAN =====
+const REPO = "msyrfaproject/Regulasi";
+const BRANCH = "main";
+const ABAIKAN = ["index.html", "404.html"]; // file yang tidak ditampilkan
+// Kelompok diambil dari awalan nama file, misalnya PP_49_2022_... masuk "Peraturan Pemerintah".
+const JENIS = {
+  UU: "Undang-Undang",
+  PERPU: "Peraturan Pemerintah Pengganti Undang-Undang",
+  PP: "Peraturan Pemerintah",
+  PERPRES: "Peraturan Presiden",
+  PMK: "Peraturan Menteri Keuangan",
+  KMK: "Keputusan Menteri Keuangan",
+  PER: "Peraturan Direktur Jenderal",
+  KEP: "Keputusan Direktur Jenderal",
+  SE: "Surat Edaran",
+};
+// ===== AKHIR PENGATURAN =====
 
 const daftar = document.getElementById("daftar");
 const cari = document.getElementById("cari");
+const info = document.getElementById("info");
+const URUTAN = [...Object.values(JENIS), "Lainnya"];
+let peraturan = [];
+
 function el(tag, teks) {
   const e = document.createElement(tag);
   e.textContent = teks;
   return e;
 }
+function baca(kunci) {
+  try { return JSON.parse(localStorage.getItem(kunci)); } catch { return null; }
+}
+function simpan(kunci, nilai) {
+  try { localStorage.setItem(kunci, JSON.stringify(nilai)); } catch {}
+}
+function buatItem(path, sha) {
+  const nama = path.split("/").pop().replace(/\.html?$/i, "");
+  const awalan = nama.split(/[_\-\s]/)[0].toUpperCase();
+  return {
+    path, sha,
+    jenis: Object.hasOwn(JENIS, awalan) ? JENIS[awalan] : "Lainnya",
+    judul: nama.replace(/_/g, " "),
+  };
+}
+async function ambilDaftar() {
+  const r = await fetch(`https://api.github.com/repos/${REPO}/git/trees/${BRANCH}?recursive=1`);
+  if (!r.ok) throw new Error("GitHub API " + r.status);
+  return (await r.json()).tree
+    .filter(f => f.type === "blob" && /\.html?$/i.test(f.path) && !ABAIKAN.includes(f.path.toLowerCase()))
+    .map(f => ({ path: f.path, sha: f.sha }));
+}
+// Membaca <title> dari awal file saja, tanpa mengunduh seluruh isinya.
+async function ambilJudul(path) {
+  const r = await fetch(alamat(path));
+  if (!r.ok) return null;
+  const reader = r.body.getReader();
+  const decoder = new TextDecoder();
+  let teks = "";
+  while (teks.length < 200000) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    teks += decoder.decode(value, { stream: true });
+    if (/<\/title>/i.test(teks)) break;
+  }
+  reader.cancel().catch(() => {});
+  const m = teks.match(/<title[^>]*>[\s\S]*?<\/title>/i);
+  return m ? new DOMParser().parseFromString(m[0], "text/html").title.trim() : null;
+}
+function alamat(path) {
+  return path.split("/").map(encodeURIComponent).join("/");
+}
 function tampilkan() {
   const kata = cari.value.toLowerCase().split(/\s+/).filter(Boolean);
-  const hasil = PERATURAN.filter(p => {
-    const teks = (p.jenis + " " + p.nomor + " " + p.judul).toLowerCase();
+  const hasil = peraturan.filter(p => {
+    const teks = (p.jenis + " " + p.judul + " " + p.path).toLowerCase();
     return kata.every(k => teks.includes(k));
-  });
+  }).sort((a, b) => a.judul.localeCompare(b.judul, "id", { numeric: true }));
   daftar.replaceChildren();
-  for (const jenis of new Set(hasil.map(p => p.jenis))) {
+  for (const jenis of URUTAN) {
+    const isi = hasil.filter(p => p.jenis === jenis);
+    if (!isi.length) continue;
     daftar.append(el("h2", jenis));
-    for (const p of hasil.filter(x => x.jenis === jenis)) {
+    for (const p of isi) {
       const a = document.createElement("a");
-      a.href = encodeURI(p.file);
-      a.append(el("b", p.nomor), el("span", p.judul));
+      a.href = alamat(p.path);
+      a.append(el("b", p.judul));
       daftar.append(a);
     }
   }
-  if (!hasil.length) daftar.append(el("p", "Tidak ada peraturan yang cocok."));
+  if (peraturan.length && !hasil.length) daftar.append(el("p", "Tidak ada peraturan yang cocok."));
+}
+async function mulai() {
+  let files;
+  try {
+    files = await ambilDaftar();
+    simpan("regulasi-daftar", files);
+    info.textContent = files.length ? "" : "Belum ada file peraturan di repo.";
+  } catch {
+    files = baca("regulasi-daftar") || [];
+    info.textContent = files.length
+      ? "Daftar terbaru belum bisa dimuat. Yang tampil adalah daftar terakhir yang tersimpan."
+      : "Daftar belum bisa dimuat. Coba lagi beberapa saat lagi.";
+  }
+  const judul = baca("regulasi-judul") || {};
+  peraturan = files.map(f => {
+    const p = buatItem(f.path, f.sha);
+    if (judul[p.sha]) p.judul = judul[p.sha];
+    return p;
+  });
+  tampilkan();
+  await Promise.all(peraturan.filter(p => !judul[p.sha]).map(async p => {
+    const j = await ambilJudul(p.path).catch(() => null);
+    if (j) { p.judul = j; judul[p.sha] = j; }
+  }));
+  simpan("regulasi-judul", judul);
+  tampilkan();
 }
 cari.addEventListener("input", tampilkan);
-tampilkan();
+mulai();
 </script>
 </body>
 </html>
