@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KUM HS: Ketentuan Umum Menginterpretasi HS</title>
+<meta name="claude:search" content="Presentasi slide web 16:9 tentang enam Ketentuan Umum untuk Menginterpretasi Harmonized System (KUM HS / General Rules for the Interpretation) dalam klasifikasi kode HS kepabeanan. Penonton berpindah slide dengan tombol atau tombol panah. Gaya Swiss modern: putih, hitam, aksen merah, grid terlihat, angka besar.">
+
+<!-- Fonts: Archivo (display) + Nunito (body), sesuai preset Swiss Modern -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Nunito:wght@400;600;700&display=swap">
+
+<style>
+/* ===========================================
+   CSS CUSTOM PROPERTIES (THEME)
+   Ubah nilai di sini untuk mengubah seluruh tampilan
+   =========================================== */
+:root {
+    --paper: #ffffff;
+    --ink: #0d0d0d;
+    --ink-2: #4a4a4a;
+    --grey: #8c8c8c;
+    --line: #e7e7e7;
+    --red: #ff3300;
+    --red-soft: #fff0eb;
+    --stage-bg: #161616;
+    --slide-bg: var(--paper);
+
+    --font-display: 'Archivo', 'Helvetica Neue', sans-serif;
+    --font-body: 'Nunito', 'Segoe UI', sans-serif;
+
+    --pad: 110px;
+    --ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+/* ===========================================
+   FIXED 16:9 STAGE (isi lengkap viewport-base.css)
+   =========================================== */
+html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; background: var(--stage-bg, #000); }
+.deck-viewport { position: fixed; inset: 0; overflow: hidden; background: var(--stage-bg, #000); }
+.deck-stage { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: hidden; transform-origin: 0 0; background: var(--slide-bg, #fff); }
+.slide { position: absolute; inset: 0; width: 1920px; height: 1080px; overflow: hidden; display: block; visibility: hidden; opacity: 0; pointer-events: none; background: var(--slide-bg, #fff); }
+.slide.active, .slide.visible { visibility: visible; opacity: 1; pointer-events: auto; z-index: 1; }
+img, video, canvas, svg { max-width: 100%; max-height: 100%; }
+.deck-controls { position: fixed; left: 50%; bottom: 22px; transform: translateX(-50%); z-index: 1000; }
+@media print {
+    html, body { width: 1920px; height: auto; overflow: visible; background: #fff; }
+    .deck-viewport { position: static; overflow: visible; background: #fff; }
+    .deck-stage { position: static; width: auto; height: auto; transform: none !important; background: none; }
+    .slide { position: relative; display: block !important; visibility: visible !important; opacity: 1 !important; pointer-events: auto !important; width: 1920px; height: 1080px; break-after: page; page-break-after: always; }
+    .slide:last-child { break-after: auto; page-break-after: auto; }
+    .deck-controls { display: none !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.2s !important; }
+}
+
+/* ===========================================
+   BASE TYPOGRAPHY & GRID BACKGROUND
+   Grid 12 kolom yang terlihat = ciri Swiss Modern
+   =========================================== */
+.slide {
+    font-family: var(--font-body);
+    color: var(--ink);
+    background-color: var(--paper);
+    background-image:
+        linear-gradient(90deg, var(--line) 1px, transparent 1px);
+    background-size: 160px 100%;
+    background-position: 0 0;
+    transition: opacity .35s ease;
+}
+h1, h2, h3, .display { font-family: var(--font-display); letter-spacing: -0.02em; line-height: 1.02; }
+h2 { font-size: 84px; font-weight: 800; }
+h3 { font-size: 38px; font-weight: 800; line-height: 1.1; }
+p, li { font-size: 30px; line-height: 1.45; }
+.muted { color: var(--ink-2); }
+.red { color: var(--red); }
+
+/* Deck chrome: judul deck kiri atas, nomor halaman kanan atas */
+.chrome {
+    position: absolute; top: 52px; left: var(--pad); right: var(--pad);
+    display: flex; justify-content: space-between; align-items: center;
+    font-family: var(--font-display); font-weight: 700; font-size: 22px; color: var(--grey);
+}
+.chrome b { color: var(--ink); }
+.chrome .pg { font-variant-numeric: tabular-nums; }
+
+/* Area isi standar */
+.body { position: absolute; top: 150px; left: var(--pad); right: var(--pad); bottom: 100px; }
+
+/* Label kecil di atas judul */
+.kicker { font-family: var(--font-display); font-weight: 700; font-size: 26px; color: var(--red); margin-bottom: 22px; }
+
+/* Blok angka besar KUM */
+.bignum {
+    font-family: var(--font-display); font-weight: 900; color: var(--red);
+    font-size: 420px; line-height: .8; letter-spacing: -0.06em;
+}
+
+/* Kotak kutipan teks ketentuan */
+.rule-text {
+    border-left: 10px solid var(--red); padding: 8px 0 8px 40px;
+    font-size: 32px; line-height: 1.45; color: var(--ink);
+}
+
+/* Kartu contoh */
+.card { background: var(--paper); border: 3px solid var(--ink); padding: 36px 40px; }
+.card.fill { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.card.soft { background: var(--red-soft); border-color: var(--red); }
+.card .tag { font-family: var(--font-display); font-weight: 700; font-size: 22px; color: var(--red); margin-bottom: 14px; }
+.card.fill .tag { color: #ff8a66; }
+.card p { font-size: 27px; }
+.code { font-family: var(--font-display); font-weight: 800; font-variant-numeric: tabular-nums; }
+.pill { display: inline-block; font-family: var(--font-display); font-weight: 800; font-size: 24px; background: var(--red); color: #fff; padding: 4px 16px; }
+
+/* ===========================================
+   ANIMATIONS — muncul bertahap saat slide aktif
+   =========================================== */
+.reveal { opacity: 0; transform: translateY(28px); transition: opacity .6s var(--ease), transform .6s var(--ease); }
+.slide.visible .reveal { opacity: 1; transform: none; }
+.d1 { transition-delay: .08s; } .d2 { transition-delay: .18s; } .d3 { transition-delay: .28s; }
+.d4 { transition-delay: .38s; } .d5 { transition-delay: .48s; } .d6 { transition-delay: .58s; }
+.grow { transform: scaleX(0); transform-origin: left; transition: transform .9s var(--ease) .2s; }
+.slide.visible .grow { transform: scaleX(1); }
+</style>
+</head>
+<body>
+<div class="deck-viewport">
+<main class="deck-stage" id="deckStage" aria-live="polite">
+
+<!-- ===========================================
+     SLIDE 1 — JUDUL
+     =========================================== -->
+<style>
+.s-title .left { position: absolute; left: var(--pad); top: 190px; width: 980px; }
+.s-title h1 { font-size: 330px; font-weight: 900; letter-spacing: -0.06em; line-height: .82; }
+.s-title h1 span { color: var(--red); }
+.s-title .sub { font-family: var(--font-display); font-weight: 700; font-size: 56px; line-height: 1.08; margin-top: 46px; letter-spacing: -0.02em; }
+.s-title .meta { position: absolute; left: var(--pad); bottom: 90px; font-size: 26px; color: var(--ink-2); }
+.s-title .tiles { position: absolute; right: var(--pad); top: 190px; width: 640px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; }
+.s-title .tile { aspect-ratio: 1; border: 3px solid var(--ink); margin: 0 -3px -3px 0; display: flex; align-items: flex-end; justify-content: flex-start; padding: 20px 24px; font-family: var(--font-display); font-weight: 900; font-size: 120px; line-height: .8; }
+.s-title .tile.on { background: var(--red); color: #fff; border-color: var(--red); }
+.s-title .tile.blk { background: var(--ink); color: #fff; }
+</style>
+<section class="slide s-title active" aria-label="Slide 1: Judul">
+    <div class="chrome"><span><b>KUM HS</b> · Klasifikasi Barang</span><span class="pg">01 / 13</span></div>
+    <div class="left">
+        <h1 class="reveal d1">KUM<span>.</span></h1>
+        <p class="sub reveal d2">Ketentuan Umum untuk<br>Menginterpretasi Harmonized System</p>
+    </div>
+    <div class="tiles" aria-hidden="true">
+        <div class="tile on reveal d1">1</div><div class="tile reveal d2">2</div><div class="tile blk reveal d3">3</div>
+        <div class="tile reveal d4">4</div><div class="tile blk reveal d5">5</div><div class="tile on reveal d6">6</div>
+    </div>
+    <p class="meta reveal d4">General Rules for the Interpretation of the HS (GIR) · Materi pengantar, merujuk BTKI 2022</p>
+</section>
+
+<!-- ===========================================
+     SLIDE 2 — MENGAPA KUM
+     =========================================== -->
+<style>
+.s-why .stats { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 70px; border-top: 4px solid var(--ink); }
+.s-why .stat { padding: 34px 30px 0 0; }
+.s-why .stat .n { font-family: var(--font-display); font-weight: 900; font-size: 128px; letter-spacing: -0.04em; line-height: 1; }
+.s-why .stat .l { font-size: 27px; color: var(--ink-2); margin-top: 10px; }
+.s-why .stat:last-child .n { color: var(--red); }
+.s-why .msg { margin-top: 80px; font-family: var(--font-display); font-weight: 800; font-size: 56px; line-height: 1.1; max-width: 1450px; letter-spacing: -0.02em; }
+.s-why .msg span { background: var(--ink); color: #fff; padding: 0 14px; }
+</style>
+<section class="slide s-why" aria-label="Slide 2: Mengapa KUM">
+    <div class="chrome"><span><b>KUM HS</b> · Pengantar</span><span class="pg">02 / 13</span></div>
+    <div class="body">
+        <div class="kicker reveal d1">Mengapa perlu aturan tafsir?</div>
+        <h2 class="reveal d2">Ribuan uraian barang, satu barang<br>harus jatuh ke satu kode.</h2>
+        <div class="stats">
+            <div class="stat reveal d2"><div class="n">21</div><div class="l">Bagian (Section)</div></div>
+            <div class="stat reveal d3"><div class="n">96</div><div class="l">Bab yang dipakai (Bab 77 dicadangkan)</div></div>
+            <div class="stat reveal d4"><div class="n">1.228</div><div class="l">Pos 4 digit (HS 2022)</div></div>
+            <div class="stat reveal d5"><div class="n">5.612</div><div class="l">Subpos 6 digit (HS 2022)</div></div>
+        </div>
+        <p class="msg reveal d6">KUM adalah <span>enam aturan baku</span> yang membuat klasifikasi sama di semua negara anggota HS.</p>
+    </div>
+</section>
+
+<!-- ===========================================
+     SLIDE 3 — PETA ENAM KUM
+     =========================================== -->
+<style>
+.s-map .cols { display: grid; grid-template-columns: repeat(6, 1fr); margin-top: 60px; height: 600px; }
+.s-map .col { border-left: 4px solid var(--ink); padding: 0 28px 0 26px; display: flex; flex-direction: column; }
+.s-map .col .k { font-family: var(--font-display); font-weight: 900; font-size: 150px; line-height: .85; letter-spacing: -0.05em; }
+.s-map .col h3 { font-size: 34px; margin: 34px 0 16px; }
+.s-map .col p { font-size: 25px; line-height: 1.4; color: var(--ink-2); }
+.s-map .col.hl { background: var(--red); border-left-color: var(--red); color: #fff; }
+.s-map .col.hl p { color: #fff; }
+.s-map .arrow { margin-top: 36px; height: 10px; background: var(--ink); position: relative; }
+.s-map .arrow::after { content: ''; position: absolute; right: -4px; top: -15px; border: 20px solid transparent; border-left: 30px solid var(--ink); border-right: 0; }
+.s-map .note { margin-top: 22px; font-family: var(--font-display); font-weight: 700; font-size: 28px; }
+</style>
+<section class="slide s-map" aria-label="Slide 3: Peta enam KUM">
+    <div class="chrome"><span><b>KUM HS</b> · Peta Aturan</span><span class="pg">03 / 13</span></div>
+    <div class="body">
+        <h2 class="reveal d1">Enam ketentuan, satu urutan.</h2>
+        <div class="cols">
+            <div class="col hl reveal d1"><div class="k">1</div><h3>Dasar hukum</h3><p>Uraian pos + catatan bagian/bab. Judul hanya referensi.</p></div>
+            <div class="col reveal d2"><div class="k">2</div><h3>Belum lengkap &amp; campuran</h3><p>(a) barang belum lengkap / terbongkar. (b) campuran &amp; kombinasi bahan.</p></div>
+            <div class="col reveal d3"><div class="k">3</div><h3>Dua pos bersaing</h3><p>(a) paling spesifik, (b) karakter utama, (c) pos nomor terakhir.</p></div>
+            <div class="col reveal d4"><div class="k">4</div><h3>Paling mirip</h3><p>Jika tak tertampung pos mana pun: barang yang paling menyerupai.</p></div>
+            <div class="col reveal d5"><div class="k">5</div><h3>Tempat &amp; kemasan</h3><p>(a) wadah khusus, (b) bahan pembungkus, diklasifikasikan bersama barangnya.</p></div>
+            <div class="col reveal d6"><div class="k">6</div><h3>Tingkat subpos</h3><p>Aturan 1–5 diterapkan lagi di level subpos, hanya yang setingkat.</p></div>
+        </div>
+        <div class="arrow grow"></div>
+        <p class="note reveal d6">Diterapkan berurutan: lanjut ke aturan berikutnya hanya jika aturan sebelumnya belum menyelesaikan.</p>
+    </div>
+</section>
+
+<!-- ===========================================
+     SLIDE 4 — KUM 1
+     =========================================== -->
+<style>
+.s-k1 .num { position: absolute; left: var(--pad); top: 170px; }
+.s-k1 .right { position: absolute; left: 720px; right: var(--pad); top: 170px; }
+.s-k1 h2 { font-size: 72px; margin-bottom: 36px; }
+.s-k1 .rule-text { font-size: 28px; }
+.s-k1 .ex { margin-top: 40px; display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.s-k1 .ex li { font-size: 25px; margin-left: 30px; }
+.s-k1 .card { padding: 30px 36px; }
+</style>
+<section class="slide s-k1" aria-label="Slide 4: KUM 1">
+    <div class="chrome"><span><b>KUM HS</b> · Ketentuan 1</span><span class="pg">04 / 13</span></div>
+    <div class="num bignum reveal d1">1</div>
+    <div class="right">
+        <div class="kicker reveal d1">KUM 1 · Fondasi</div>
+        <h2 class="reveal d2">Judul hanya petunjuk.<br>Yang mengikat: pos &amp; Catatan.</h2>
+        <p class="rule-text reveal d3">Judul Bagian, Bab, dan Sub-bab dimaksudkan hanya untuk mempermudah referensi. Klasifikasi ditentukan berdasarkan uraian pos dan Catatan Bagian atau Bab yang bersangkutan, dan, sepanjang tidak bertentangan, berdasarkan KUM 2 sampai 6.</p>
+        <div class="ex">
+            <div class="card reveal d4">
+                <div class="tag">Judul Bab 1</div>
+                <h3>"Binatang hidup"</h3>
+                <p class="muted" style="margin-top:14px">Kedengarannya mencakup semua hewan hidup.</p>
+            </div>
+            <div class="card fill reveal d5">
+                <div class="tag">Tetapi Catatan Bab 1 mengecualikan</div>
+                <ul>
+                    <li>Ikan &amp; krustasea hidup → Bab 3</li>
+                    <li>Biakan mikroorganisme → 30.02</li>
+                    <li>Hewan sirkus keliling → 95.08</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===========================================
+     SLIDE 5 — KUM 2(a)
+     =========================================== -->
+<style>
+.s-k2a .grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 90px; margin-top: 30px; }
+.s-k2a .parts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 10px; }
+.s-k2a .part { border: 3px solid var(--ink); height: 150px; display: flex; align-items: center; justify-content: center; font-family: var(--font-display); font-weight: 800; font-size: 28px; text-align: center; padding: 10px; }
+.s-k2a .part.miss { border-style: dashed; color: var(--grey); border-color: var(--grey); }
+.s-k2a .eq { display: flex; align-items: center; gap: 30px; margin-top: 34px; }
+.s-k2a .eq .bar { flex: 1; height: 8px; background: var(--ink); }
+.s-k2a .eq .res { background: var(--red); color: #fff; font-family: var(--font-display); font-weight: 900; font-size: 46px; padding: 18px 30px; }
+.s-k2a .two { display: grid; gap: 24px; }
+</style>
+<section class="slide s-k2a" aria-label="Slide 5: KUM 2a">
+    <div class="chrome"><span><b>KUM HS</b> · Ketentuan 2(a)</span><span class="pg">05 / 13</span></div>
+    <div class="body">
+        <div class="kicker reveal d1">KUM 2(a) · Barang belum lengkap atau belum dirakit</div>
+        <h2 class="reveal d2">Jika karakter utamanya sudah ada,<br>ia diklasifikasikan sebagai barang jadi.</h2>
+        <div class="grid">
+            <div>
+                <div class="parts">
+                    <div class="part reveal d2">Rangka</div>
+                    <div class="part reveal d3">Roda ×2</div>
+                    <div class="part reveal d3">Setang</div>
+                    <div class="part reveal d4">Rantai &amp; gir</div>
+                    <div class="part miss reveal d4">Sadel (belum ada)</div>
+                    <div class="part miss reveal d5">Pedal (belum ada)</div>
+                </div>
+                <div class="eq reveal d5"><div class="bar"></div><div class="res">Sepeda · 87.12</div></div>
+            </div>
+            <div class="two">
+                <div class="card reveal d3">
+                    <div class="tag">Belum lengkap / belum rampung</div>
+                    <p>Diperlakukan sebagai barang lengkap <b>asalkan sudah memiliki karakter utama</b> barang tersebut. Termasuk bakalan (blank) yang bentuknya sudah mendekati barang jadi.</p>
+                </div>
+                <div class="card fill reveal d4">
+                    <div class="tag">Terbongkar / belum dirakit (CKD, SKD)</div>
+                    <p>Barang lengkap yang diajukan dalam keadaan terurai, biasanya demi kemudahan pengangkutan, tetap diklasifikasikan sebagai barang lengkap.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===========================================
+     SLIDE 6 — KUM 2(b)
+     =========================================== -->
+<style>
+.s-k2b .flow { display: grid; grid-template-columns: 1fr 90px 1fr 90px 1fr; align-items: stretch; margin-top: 70px; }
+.s-k2b .step { border: 3px solid var(--ink); padding: 40px; }
+.s-k2b .step .t { font-family: var(--font-display); font-weight: 900; font-size: 44px; margin-bottom: 18px; letter-spacing: -0.02em; }
+.s-k2b .step p { font-size: 27px; }
+.s-k2b .step.end { background: var(--red); color: #fff; border-color: var(--red); }
+.s-k2b .to { display: flex; align-items: center; justify-content: center; font-family: var(--font-display); font-weight: 900; font-size: 64px; }
+.s-k2b .foot { margin-top: 60px; font-size: 30px; max-width: 1500px; }
+</style>
+<section class="slide s-k2b" aria-label="Slide 6: KUM 2b">
+    <div class="chrome"><span><b>KUM HS</b> · Ketentuan 2(b)</span><span class="pg">06 / 13</span></div>
+    <div class="body">
+        <div class="kicker reveal d1">KUM 2(b) · Campuran dan kombinasi bahan</div>
+        <h2 class="reveal d2">Menyebut suatu bahan berarti juga<br>mencakup campurannya.</h2>
+        <div class="flow">
+            <div class="step reveal d2"><div class="t">Pos bahan X</div><p>Rujukan pada suatu bahan dalam pos juga berlaku untuk bahan itu yang dicampur atau dikombinasikan dengan bahan lain.</p></div>
+            <div class="to reveal d3">→</div>
+            <div class="step reveal d3"><div class="t">Barang dari X</div><p>Rujukan pada barang dari bahan tertentu juga mencakup barang yang <b>sebagian</b> terdiri dari bahan itu.</p></div>
+            <div class="to reveal d4">→</div>
+            <div class="step end reveal d4"><div class="t">≥ 2 pos cocok?</div><p>Bila barang campuran itu dapat masuk dua pos atau lebih, penyelesaiannya menurut <b>KUM 3</b>.</p></div>
+        </div>
+        <p class="foot muted reveal d5">Batasnya: perluasan ini tidak berlaku jika uraian pos atau Catatan menyatakan lain, atau jika tambahan bahan sudah mengubah sifat barang sehingga tidak lagi sesuai uraian pos.</p>
+    </div>
+</section>
+
+<!-- ===========================================
+     SLIDE 7 — KUM 3 TANGGA
+     =========================================== -->
+<style>
+.s-k3 .ladder { margin-top: 60px; display: grid; gap: 22px; }
+.s-k3 .rung { display: grid; grid-template-columns: 160px 420px 1fr; align-items: center; border-top: 4px solid var(--ink); padding-top: 26px; }
+.s-k3 .rung .k { font-family: var(--font-display); font-weight: 900; font-size: 96px; line-height: .9; letter-spacing: -0.04em; }
+.s-k3 .rung h3 { font-size: 44px; }
+.s-k3 .rung p { font-size: 28px; color: var(--ink-2); }
+.s-k3 .rung:nth-child(1) .k { color: var(--red); }
+.s-k3 .rung:nth-child(2) { margin-left: 120px; }
+.s-k3 .rung:nth-child(3) { margin-left: 240px; }
+</style>
+<section class="slide s-k3" aria-label="Slide 7: KUM 3">
+    <div class="chrome"><span><b>KUM HS</b> · Ketentuan 3</span><span class="pg">07 / 13</span></div>
+    <div class="body">
+        <div class="kicker reveal d1">KUM 3 · Saat barang tampak masuk dua pos atau lebih</div>
+        <h2 class="reveal d2">Tiga anak tangga, dicoba berurutan.</h2>
+        <div class="ladder">
+            <div class="rung reveal d2"><div class="k">3a</div><h3>Paling spesifik</h3><p>Pos dengan uraian paling khusus diutamakan atas uraian yang lebih umum. Namun bila tiap pos hanya menyebut sebagian bahan atau sebagian isi set, pos-pos itu dianggap sama spesifiknya.</p></div>
+            <div class="rung reveal d3"><div class="k">3b</div><h3>Karakter utama</h3><p>Untuk campuran, barang komposit, dan set untuk penjualan eceran: diklasifikasikan menurut bahan atau komponen yang memberi karakter utama (essential character).</p></div>
+            <div class="rung reveal d4"><div class="k">3c</div><h3>Nomor pos terakhir</h3><p>Jika 3a dan 3b tetap tidak menyelesaikan: pilih pos yang nomor urutnya paling akhir di antara pos yang sama-sama layak.</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- ===========================================
+     SLIDE 8 — CONTOH KUM 3(a) & 3(b)
+     =========================================== -->
+<style>
+.s-k3ex .grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 30px; margin-top: 60px; }
+.s-k3ex .card { display: flex; flex-direction: column; min-height: 540px; }
+.s-k3ex .card h3 { margin-bottom: 18px; }
+.s-k3ex .vs { margin-top: auto; padding-top: 26px; border-top: 2px solid currentColor; }
+.s-k3ex .vs .no { color: var(--grey); text-decoration: line-through; font-family: var(--font-display); font-weight: 700; font-size: 30px; margin-right: 18px; }
+.s-k3ex .card.fill .vs .no { color: #9a9a9a; }
+.s-k3ex .vs .yes { font-family: var(--font-display); font-weight: 900; font-size: 54px; color: var(--red); display: block; margin-top: 8px; }
+.s-k3ex .card.fill .vs .yes { color: #ff8a66; }
+</style>
+<section class="slide s-k3ex" aria-label="Slide 8: Contoh KUM 3">
+    <div class="chrome"><span><b>KUM HS</b> · Ketentuan 3 · Contoh</span><span class="pg">08 / 13</span></div>
+    <div class="body">
+        <div class="kicker reveal d1">Contoh dari Explanatory Notes</div>
+        <h2 class="reveal d2">Spesifik mengalahkan umum;<br>karakter utama menentukan set.</h2>
+        <div class="grid">
+            <div class="card reveal d2">
+                <div class="tag">KUM 3(a)</div>
+                <h3>Alat cukur listrik</h3>
+                <p class="muted">Bisa dianggap perkakas tangan bermotor, atau alat elektromekanis rumah tangga. Ada pos yang menyebut alat cukur secara khusus.</p>
+                <div class="vs"><span class="no">84.67</span><span class="no">85.09</span><span class="yes">→ 85.10</span></div>
+            </div>
+            <div class="card reveal d3">
+                <div class="tag">KUM 3(a)</div>
+                <h3>Karpet tufted untuk mobil</h3>
+                <p class="muted">Bisa dianggap aksesori kendaraan bermotor, tetapi pos karpet menyebut barangnya secara spesifik.</p>
+                <div class="vs"><span class="no">87.08</span><span class="yes">→ 57.03</span></div>
+            </div>
+            <div class="card fill reveal d4">
+                <div class="tag">KUM 3(b) · Set eceran</div>
+                <h3>Spageti mentah + keju parut + saus tomat, satu kemasan</h3>
+                <p>Disatukan untuk satu kebutuhan (menyiapkan hidangan). Karakter utamanya: pasta.</p>
+                <div class="vs"><span class="yes">→ 19.02</span></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===========================================
+     SLIDE 9 — KUM 3(c) & KUM 4
+     =========================================== -->
+<style>
+.s-k34 .split { position: absolute; inset: 0; display: grid; grid-template-columns: 1fr 1fr; }
+.s-k34 .half { padding: 170px 90px 100px var(--pad); position: relative; }
+.s-k34 .half.dark { background: var(--ink); color: #fff; padding-left: 90px; padding-right: var(--pad); }
+.s-k34 .half .k { font-family: var(--font-display); font-weight: 900; font-size: 260px; line-height: .8; letter-spacing: -0.06em; color: var(--red); }
+.s-k34 h2 { font-size: 68px; margin: 40px 0 28px; }
+.s-k34 p { font-size: 29px; }
+.s-k34 .dark p { color: #d6d6d6; }
+.s-k34 .mini { display: flex; gap: 16px; margin-top: 44px; align-items: flex-end; }
+.s-k34 .mini div { flex: 1; border: 3px solid var(--ink); padding: 22px; font-family: var(--font-display); font-weight: 800; font-size: 34px; text-align: center; }
+.s-k34 .mini div.win { background: var(--red); color: #fff; border-color: var(--red); }
+.s-k34 .crit { margin-top: 40px; display: grid; gap: 14px; }
+.s-k34 .crit span { border-left: 8px solid var(--red); padding-left: 22px; font-size: 29px; font-weight: 700; color: #fff; }
+.s-k34 .chrome { z-index: 2; }
+.s-k34 .chrome .pg { color: #aaa; }
+</style>
+<section class="slide s-k34" aria-label="Slide 9: KUM 3c dan KUM 4">
+    <div class="split">
+        <div class="half">
+            <div class="k reveal d1">3c</div>
+            <h2 class="reveal d2">Seri? Ambil<br>nomor pos terakhir.</h2>
+            <p class="reveal d3">Hanya dipakai bila pos-pos yang bersaing sama kuat menurut 3(a) dan karakter utama tidak bisa ditentukan menurut 3(b).</p>
+            <div class="mini reveal d4"><div>Pos 39.26</div><div>vs</div><div class="win">Pos 73.26</div></div>
+            <p class="muted reveal d5" style="font-size:22px;margin-top:16px">Ilustrasi mekanisme: bila keduanya benar-benar setara, yang berurutan lebih akhir yang dipakai.</p>
+        </div>
+        <div class="half dark">
+            <div class="k reveal d2">4</div>
+            <h2 class="reveal d3">Tak ada pos yang pas?<br>Cari yang paling mirip.</h2>
+            <p class="reveal d4">Barang yang tidak dapat diklasifikasikan berdasarkan KUM 1–3 dimasukkan ke pos untuk barang yang paling menyerupai (most akin). Dalam praktik sangat jarang dipakai.</p>
+            <div class="crit reveal d5"><span>Uraian dan bentuk fisik</span><span>Karakter dan sifat</span><span>Tujuan penggunaan</span></div>
+        </div>
+    </div>
+    <div class="chrome"><span><b>KUM HS</b> · Ketentuan 3(c) &amp; 4</span><span class="pg">09 / 13</span></div>
+</section>
+
+<!-- ===========================================
+     SLIDE 10 — KUM 5
+     =========================================== -->
+<style>
+.s-k5 .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 56px; }
+.s-k5 .card h3 { font-size: 44px; margin-bottom: 18px; }
+.s-k5 .chips { display: flex; flex-wrap: wrap; gap: 12px; margin: 22px 0 26px; }
+.s-k5 .chips span { border: 2px solid var(--ink); padding: 6px 16px; font-weight: 700; font-size: 24px; }
+.s-k5 .card.fill .chips span { border-color: #fff; }
+.s-k5 .exc { border-top: 2px solid currentColor; padding-top: 20px; }
+.s-k5 .exc b { color: var(--red); }
+.s-k5 .card.fill .exc b { color: #ff8a66; }
+</style>
+<section class="slide s-k5" aria-label="Slide 10: KUM 5">
+    <div class="chrome"><span><b>KUM HS</b> · Ketentuan 5</span><span class="pg">10 / 13</span></div>
+    <div class="body">
+        <div class="kicker reveal d1">KUM 5 · Tempat dan bahan pengemas</div>
+        <h2 class="reveal d2">Wadahnya ikut barang,<br>kecuali wadah itu yang utama.</h2>
+        <div class="grid">
+            <div class="card reveal d3">
+                <div class="tag">5(a) · Wadah khusus</div>
+                <h3>Dibuat khusus, tahan lama</h3>
+                <p>Tempat yang dibentuk khusus untuk barang tertentu, cocok dipakai jangka panjang, diajukan bersama barangnya, dan biasa dijual bersamanya.</p>
+                <div class="chips"><span>tas kamera</span><span>kotak biola</span><span>tempat kacamata</span><span>kotak perhiasan</span><span>sarung senjata</span></div>
+                <p class="exc"><b>Kecuali</b> wadah memberi karakter utama keseluruhan, misalnya wadah teh dari perak berisi teh.</p>
+            </div>
+            <div class="card fill reveal d4">
+                <div class="tag">5(b) · Bahan pengemas</div>
+                <h3>Kemasan yang lazim</h3>
+                <p>Bahan dan wadah pengemas yang diajukan bersama barangnya diklasifikasikan bersama barang itu, jika jenisnya memang biasa dipakai untuk mengemas barang tersebut.</p>
+                <div class="chips"><span>kardus televisi</span><span>kaleng biskuit</span><span>botol kaca minuman</span></div>
+                <p class="exc"><b>Kecuali</b> jelas untuk dipakai berulang, misalnya tabung baja untuk gas bertekanan.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===========================================
+     SLIDE 11 — KUM 6
+     =========================================== -->
+<style>
+.s-k6 .grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 90px; margin-top: 46px; }
+.s-k6 .tree { font-family: var(--font-display); }
+.s-k6 .row { display: flex; align-items: center; gap: 22px; border-bottom: 2px solid var(--line); padding: 20px 0; font-size: 30px; font-weight: 700; }
+.s-k6 .row .c { width: 170px; font-weight: 900; font-variant-numeric: tabular-nums; }
+.s-k6 .row.l1 { padding-left: 50px; } .s-k6 .row.l2 { padding-left: 120px; color: var(--ink-2); }
+.s-k6 .row.hd { border-bottom: 4px solid var(--ink); font-size: 34px; }
+.s-k6 .row.cmp { background: var(--red-soft); }
+.s-k6 .row.cmp .c { color: var(--red); }
+.s-k6 .pts { display: grid; gap: 26px; }
+.s-k6 .pts div { border-left: 8px solid var(--ink); padding-left: 26px; font-size: 29px; line-height: 1.4; }
+.s-k6 .pts div:first-child { border-left-color: var(--red); }
+</style>
+<section class="slide s-k6" aria-label="Slide 11: KUM 6">
+    <div class="chrome"><span><b>KUM HS</b> · Ketentuan 6</span><span class="pg">11 / 13</span></div>
+    <div class="body">
+        <div class="kicker reveal d1">KUM 6 · Klasifikasi pada tingkat subpos</div>
+        <h2 class="reveal d2">Bandingkan hanya yang setingkat.</h2>
+        <div class="grid">
+            <div class="tree reveal d3" aria-label="Ilustrasi struktur pos dan subpos">
+                <div class="row hd"><span class="c">xx.xx</span>Pos (4 digit)</div>
+                <div class="row l1 cmp"><span class="c">xxxx.10</span>– Subpos satu strip A</div>
+                <div class="row l2"><span class="c">xxxx.11</span>– – Subpos dua strip</div>
+                <div class="row l2"><span class="c">xxxx.19</span>– – Lain-lain</div>
+                <div class="row l1 cmp"><span class="c">xxxx.90</span>– Subpos satu strip B</div>
+                <p class="muted" style="font-family:var(--font-body);font-weight:400;font-size:22px;margin-top:14px">Ilustrasi struktur, bukan kode nyata. A dan B dibandingkan dulu; baru setelah itu subpos dua strip di bawah pemenangnya.</p>
+            </div>
+            <div class="pts">
+                <div class="reveal d3">Klasifikasi pada subpos ditentukan oleh <b>uraian subpos dan Catatan Subpos</b>, serta KUM 1–5 yang diterapkan dengan penyesuaian seperlunya (mutatis mutandis).</div>
+                <div class="reveal d4">Pertama tetapkan pos 4 digit. Lalu pilih subpos <b>satu strip</b>, dan baru setelah itu subpos <b>dua strip</b> di bawahnya.</div>
+                <div class="reveal d5">Catatan Bagian dan Bab juga berlaku pada tingkat subpos, kecuali ditentukan lain.</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===========================================
+     SLIDE 12 — ALUR KEPUTUSAN
+     =========================================== -->
+<style>
+.s-flow .track { margin-top: 70px; display: grid; grid-template-columns: repeat(6, 1fr); gap: 0; position: relative; }
+.s-flow .node { border: 3px solid var(--ink); margin-right: -3px; padding: 30px 26px; min-height: 360px; display: flex; flex-direction: column; background: var(--paper); }
+.s-flow .node .k { font-family: var(--font-display); font-weight: 900; font-size: 70px; line-height: 1; letter-spacing: -0.03em; }
+.s-flow .node h3 { font-size: 30px; margin: 18px 0 12px; }
+.s-flow .node p { font-size: 23px; color: var(--ink-2); line-height: 1.35; }
+.s-flow .node .q { margin-top: auto; font-family: var(--font-display); font-weight: 700; font-size: 22px; color: var(--red); padding-top: 16px; }
+.s-flow .node.hl { background: var(--red); border-color: var(--red); color: #fff; }
+.s-flow .node.hl p, .s-flow .node.hl .q { color: #fff; }
+.s-flow .bar { margin-top: 40px; height: 14px; background: var(--line); position: relative; }
+.s-flow .bar i { position: absolute; inset: 0; background: var(--ink); }
+.s-flow .legend { display: flex; justify-content: space-between; margin-top: 16px; font-family: var(--font-display); font-weight: 700; font-size: 24px; color: var(--ink-2); }
+</style>
+<section class="slide s-flow" aria-label="Slide 12: Alur keputusan">
+    <div class="chrome"><span><b>KUM HS</b> · Alur Praktis</span><span class="pg">12 / 13</span></div>
+    <div class="body">
+        <div class="kicker reveal d1">Cara memakai di meja kerja</div>
+        <h2 class="reveal d2">Dari barang ke kode, langkah demi langkah.</h2>
+        <div class="track">
+            <div class="node hl reveal d1"><div class="k">1</div><h3>Baca uraian pos &amp; Catatan</h3><p>Identifikasi barang: bahan, fungsi, bentuk. Cek catatan pengecualian.</p><div class="q">Satu pos pasti? Selesai.</div></div>
+            <div class="node reveal d2"><div class="k">2</div><h3>Belum lengkap / campuran?</h3><p>Perluas cakupan pos dengan 2(a) dan 2(b).</p><div class="q">Masih ≥ 2 pos? Lanjut.</div></div>
+            <div class="node reveal d3"><div class="k">3</div><h3>a → b → c</h3><p>Spesifik, lalu karakter utama, lalu nomor terakhir.</p><div class="q">Biasanya selesai di sini.</div></div>
+            <div class="node reveal d4"><div class="k">4</div><h3>Paling mirip</h3><p>Upaya terakhir bila tidak ada pos yang menampung.</p><div class="q">Jarang dipakai.</div></div>
+            <div class="node reveal d5"><div class="k">5</div><h3>Ada wadah / kemasan?</h3><p>Tentukan ikut barang atau terpisah.</p><div class="q">Berlaku paralel.</div></div>
+            <div class="node reveal d6"><div class="k">6</div><h3>Turun ke subpos</h3><p>Ulangi logika di tingkat satu strip, lalu dua strip, lalu pos tarif BTKI.</p><div class="q">Kode final.</div></div>
+        </div>
+        <div class="bar"><i class="grow"></i></div>
+        <div class="legend"><span>Pos 4 digit</span><span>Subpos 6 digit</span><span>Pos tarif 8 digit (BTKI)</span></div>
+    </div>
+</section>
+
+<!-- ===========================================
+     SLIDE 13 — PENUTUP
+     =========================================== -->
+<style>
+.s-end { background-color: var(--ink); background-image: linear-gradient(90deg, #262626 1px, transparent 1px); color: #fff; }
+.s-end .chrome b { color: #fff; }
+.s-end h2 { font-size: 120px; font-weight: 900; letter-spacing: -0.04em; }
+.s-end h2 span { color: var(--red); }
+.s-end .three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 50px; margin-top: 80px; }
+.s-end .three div { border-top: 6px solid var(--red); padding-top: 28px; }
+.s-end .three h3 { font-size: 40px; margin-bottom: 14px; }
+.s-end .three p { font-size: 27px; color: #cfcfcf; }
+.s-end .src { position: absolute; left: var(--pad); right: var(--pad); bottom: 70px; font-size: 22px; color: #9a9a9a; }
+</style>
+<section class="slide s-end" aria-label="Slide 13: Penutup">
+    <div class="chrome"><span><b>KUM HS</b> · Ringkasan</span><span class="pg">13 / 13</span></div>
+    <div class="body">
+        <h2 class="reveal d1">Urut, berdasar teks,<br>dan <span>terdokumentasi.</span></h2>
+        <div class="three">
+            <div class="reveal d2"><h3>Urut</h3><p>Jangan melompat ke KUM 3 atau 4 sebelum KUM 1 dibaca tuntas bersama Catatannya.</p></div>
+            <div class="reveal d3"><h3>Berdasar teks</h3><p>Yang mengikat adalah uraian pos dan Catatan, bukan judul, nama dagang, atau kebiasaan.</p></div>
+            <div class="reveal d4"><h3>Terdokumentasi</h3><p>Catat KUM mana yang menyelesaikan klasifikasi, sebagai dasar argumen saat penelitian atau keberatan.</p></div>
+        </div>
+    </div>
+    <p class="src reveal d5">Rujukan: KUM dalam BTKI 2022 dan Explanatory Notes HS 2022 (WCO). Slide ini ringkasan untuk belajar; gunakan teks resmi untuk keputusan klasifikasi.</p>
+</section>
+
+</main>
+</div>
+
+<!-- ===========================================
+     KONTROL DECK (di luar stage)
+     =========================================== -->
+<style>
+.deck-controls { display: flex; align-items: center; gap: 10px; font-family: 'Archivo', sans-serif; }
+.deck-controls button { width: 48px; height: 48px; border: 0; background: rgba(255,255,255,.92); color: #0d0d0d; font-size: 22px; font-weight: 800; cursor: pointer; }
+.deck-controls button:hover { background: #ff3300; color: #fff; }
+.deck-controls button:focus-visible { outline: 3px solid #ff3300; outline-offset: 2px; }
+.deck-controls .count { color: #fff; background: rgba(0,0,0,.55); padding: 12px 16px; font-weight: 700; font-size: 16px; font-variant-numeric: tabular-nums; min-width: 84px; text-align: center; }
+.progress { position: fixed; left: 0; top: 0; height: 4px; background: #ff3300; z-index: 1001; transition: width .4s ease; }
+/* Mode edit inline */
+.edit-hotzone { position: fixed; top: 0; left: 0; width: 80px; height: 80px; z-index: 10000; cursor: pointer; }
+.edit-toggle { position: fixed; top: 16px; left: 16px; width: 48px; height: 48px; border: 0; background: #fff; font: 800 15px 'Archivo', sans-serif; cursor: pointer; opacity: 0; pointer-events: none; transition: opacity .3s ease; z-index: 10001; }
+.edit-toggle.show, .edit-toggle.active { opacity: 1; pointer-events: auto; }
+.edit-toggle.active { background: #ff3300; color: #fff; }
+body.editing [contenteditable="true"] { outline: 2px dashed rgba(255,51,0,.6); outline-offset: 4px; }
+</style>
+<div class="progress" id="progress"></div>
+<div class="edit-hotzone" id="hotzone"></div>
+<button class="edit-toggle" id="editToggle" title="Mode edit (E)" aria-label="Mode edit">Edit</button>
+<nav class="deck-controls" aria-label="Navigasi slide">
+    <button id="prevBtn" aria-label="Slide sebelumnya">←</button>
+    <span class="count" id="count">1 / 13</span>
+    <button id="nextBtn" aria-label="Slide berikutnya">→</button>
+</nav>
+
+<script>
+{
+/* ===========================================
+   SLIDE PRESENTATION CONTROLLER
+   Navigasi: panah, spasi, Page Up/Down, roda mouse, geser (swipe), tombol
+   =========================================== */
+class SlidePresentation {
+    constructor() {
+        this.slides = document.querySelectorAll('.slide');
+        this.current = 0;
+        this.stage = document.getElementById('deckStage');
+        this.count = document.getElementById('count');
+        this.progress = document.getElementById('progress');
+        this.setupStageScale();
+        this.setupKeyboardNav();
+        this.setupTouchNav();
+        this.setupWheelNav();
+        document.getElementById('prevBtn').addEventListener('click', () => this.go(this.current - 1));
+        document.getElementById('nextBtn').addEventListener('click', () => this.go(this.current + 1));
+        const start = parseInt((location.hash.match(/^#slide-(\d+)$/) || [])[1] || '1', 10) - 1;
+        this.go(isNaN(start) ? 0 : start);
+    }
+    setupStageScale() {
+        const scale = () => {
+            const f = Math.min(window.innerWidth / 1920, window.innerHeight / 1080);
+            const x = (window.innerWidth - 1920 * f) / 2;
+            const y = (window.innerHeight - 1080 * f) / 2;
+            this.stage.style.transform = `translate(${x}px, ${y}px) scale(${f})`;
+        };
+        scale();
+        window.addEventListener('resize', scale);
+    }
+    setupKeyboardNav() {
+        document.addEventListener('keydown', (e) => {
+            if (document.body.classList.contains('editing')) return;
+            if (['ArrowRight', 'ArrowDown', ' ', 'PageDown'].includes(e.key)) { e.preventDefault(); this.go(this.current + 1); }
+            if (['ArrowLeft', 'ArrowUp', 'PageUp'].includes(e.key)) { e.preventDefault(); this.go(this.current - 1); }
+            if (e.key === 'Home') this.go(0);
+            if (e.key === 'End') this.go(this.slides.length - 1);
+        });
+    }
+    setupTouchNav() {
+        let sx = 0, sy = 0;
+        document.addEventListener('touchstart', (e) => { sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, { passive: true });
+        document.addEventListener('touchend', (e) => {
+            const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
+            if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) this.go(this.current + (dx < 0 ? 1 : -1));
+        }, { passive: true });
+    }
+    setupWheelNav() {
+        let lock = false;
+        document.addEventListener('wheel', (e) => {
+            if (lock || Math.abs(e.deltaY) < 30) return;
+            lock = true; setTimeout(() => lock = false, 700);
+            this.go(this.current + (e.deltaY > 0 ? 1 : -1));
+        }, { passive: true });
+    }
+    go(i) {
+        this.current = Math.max(0, Math.min(i, this.slides.length - 1));
+        this.slides.forEach((s, n) => {
+            s.classList.toggle('active', n === this.current);
+            s.classList.toggle('visible', n === this.current);
+        });
+        this.count.textContent = `${this.current + 1} / ${this.slides.length}`;
+        this.progress.style.width = `${((this.current + 1) / this.slides.length) * 100}%`;
+        try { history.replaceState(null, '', `#slide-${this.current + 1}`); } catch (e) {}
+    }
+}
+const deck = new SlidePresentation();
+
+/* ===========================================
+   INLINE EDITING — tekan E atau arahkan kursor ke pojok kiri atas.
+   Perubahan disimpan di browser ini (localStorage) bila tersedia.
+   =========================================== */
+const KEY = 'kum-hs-deck-edits-v1';
+const editable = () => document.querySelectorAll('.slide h1, .slide h2, .slide h3, .slide p, .slide li, .slide .kicker');
+const editor = {
+    isActive: false,
+    toggleEditMode() {
+        this.isActive = !this.isActive;
+        document.body.classList.toggle('editing', this.isActive);
+        toggle.classList.toggle('active', this.isActive);
+        editable().forEach(el => el.setAttribute('contenteditable', this.isActive ? 'true' : 'false'));
+        if (!this.isActive) this.save();
+    },
+    save() {
+        try { localStorage.setItem(KEY, JSON.stringify([...editable()].map(el => el.innerHTML))); } catch (e) {}
+    },
+    load() {
+        try {
+            const saved = JSON.parse(localStorage.getItem(KEY) || 'null');
+            const els = [...editable()];
+            if (Array.isArray(saved) && saved.length === els.length) els.forEach((el, i) => { el.innerHTML = saved[i]; });
+        } catch (e) {}
+    }
+};
+const toggle = document.getElementById('editToggle');
+const hotzone = document.getElementById('hotzone');
+let hideTimeout = null;
+editor.load();
+toggle.addEventListener('click', () => editor.toggleEditMode());
+hotzone.addEventListener('click', () => editor.toggleEditMode());
+hotzone.addEventListener('mouseenter', () => { clearTimeout(hideTimeout); toggle.classList.add('show'); });
+hotzone.addEventListener('mouseleave', () => { hideTimeout = setTimeout(() => { if (!editor.isActive) toggle.classList.remove('show'); }, 400); });
+toggle.addEventListener('mouseenter', () => clearTimeout(hideTimeout));
+toggle.addEventListener('mouseleave', () => { hideTimeout = setTimeout(() => { if (!editor.isActive) toggle.classList.remove('show'); }, 400); });
+document.addEventListener('input', () => editor.save());
+document.addEventListener('keydown', (e) => {
+    if ((e.key === 'e' || e.key === 'E') && !e.target.isContentEditable) editor.toggleEditMode();
+    if (e.key === 'Escape' && editor.isActive) editor.toggleEditMode();
+});
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PMK 51/PMK.04/2008 s.t.d.t.d. PMK 61/PMK.04/2018 — Satu Naskah</title>
+<style>
+:root{
+  --bg:#f4f1ea; --paper:#fffdf8; --ink:#1f2328; --muted:#6b6f76; --line:#e2ddd2;
+  --bab:#173a5e; --bab-bg:#e7eef6; --bag:#3d6b4f; --bag-bg:#e8f2ea; --pas:#7a3e1d; --pas-bg:#fbf1e8;
+  --c51:#8a8f98; --c147:#b7791f; --c122:#7c4dbb; --c61:#0f8a7e; --del:#b42318;
+  --hl:#ffe27a;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:140px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Georgia,"Times New Roman",serif}
+header.top{position:sticky;top:0;z-index:20;background:rgba(244,241,234,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar{max-width:1240px;margin:0 auto;padding:10px 20px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:14px}
+.bar .brand{font-weight:700;color:var(--bab);margin-right:auto}
+.bar input[type=search]{width:300px;max-width:100%;padding:8px 12px;border:1px solid #cfc8b8;border-radius:8px;font-size:14px;background:#fff}
+.bar button,.bar label.tg{padding:7px 12px;border:1px solid #cfc8b8;border-radius:8px;background:#fff;cursor:pointer;font-size:13px;color:var(--ink);user-select:none}
+.bar button:hover,.bar label.tg:hover{background:#f0ece3}
+.bar .count{color:var(--muted);min-width:90px}
+.wrap{max-width:1240px;margin:0 auto;padding:24px 20px 80px;display:grid;grid-template-columns:250px 1fr;gap:28px}
+nav.toc{position:sticky;top:76px;align-self:start;max-height:calc(100vh - 96px);overflow:auto;font:13px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;padding-right:6px}
+nav.toc ul{list-style:none;margin:0;padding:0}
+nav.toc>ul>li{margin-bottom:10px}
+nav.toc>ul>li>a{color:var(--bab);display:block;margin-bottom:3px}
+nav.toc ul ul{display:flex;flex-wrap:wrap;gap:4px}
+nav.toc ul ul a{display:inline-block;padding:1px 7px;border:1px solid var(--line);border-radius:999px;color:var(--pas);background:#fff;font-size:12px}
+nav.toc a{text-decoration:none}
+nav.toc a.tdel{color:var(--del);text-decoration:line-through}
+nav.toc h4{margin:0 0 8px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+main{min-width:0}
+.doc-head{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:28px 32px;text-align:center;margin-bottom:22px}
+.doc-head .kicker{font:600 12px system-ui,sans-serif;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+.doc-head h1{font-size:21px;margin:10px 0 6px;line-height:1.35;color:var(--bab)}
+.doc-head .sub{font-size:15px;color:#3a3f45;max-width:760px;margin:0 auto}
+.legend{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:16px;font:12px system-ui,sans-serif}
+.badge{display:inline-block;font:600 11px/1 system-ui,sans-serif;padding:5px 8px;border-radius:999px;color:#fff;white-space:nowrap}
+.badge.c51{background:var(--c51)} .badge.c147{background:var(--c147)} .badge.c122{background:var(--c122)} .badge.c61{background:var(--c61)} .badge.del{background:var(--del)}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;vertical-align:middle}
+.dot.c51{background:var(--c51)} .dot.c147{background:var(--c147)} .dot.c122{background:var(--c122)} .dot.c61{background:var(--c61)}
+details>summary{list-style:none;cursor:pointer}
+details>summary::-webkit-details-marker{display:none}
+details>summary::before{content:"▸";display:inline-block;width:1em;transition:transform .15s;color:currentColor;opacity:.7}
+details[open]>summary::before{transform:rotate(90deg)}
+.info{background:var(--paper);border:1px solid var(--line);border-radius:12px;margin-bottom:14px}
+.info>summary{padding:12px 18px;font:600 15px system-ui,sans-serif;color:#3a3f45}
+.info .ib{padding:0 22px 16px;font-size:15px}
+.info table{width:100%;border-collapse:collapse;font:13.5px/1.5 system-ui,sans-serif}
+.info th,.info td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+.info th{color:var(--muted);font-weight:600}
+.bab{background:var(--paper);border:1px solid var(--line);border-left:6px solid var(--bab);border-radius:12px;margin-bottom:16px;overflow:hidden}
+.bab>summary{background:var(--bab-bg);color:var(--bab);padding:13px 18px;font:700 16px system-ui,sans-serif;display:flex;gap:10px;align-items:baseline}
+.bab>.kids{padding:12px 16px 14px}
+.lvl{white-space:nowrap}
+.ttl{font-weight:600;letter-spacing:.02em}
+.bagian{border:1px solid #d5e6d9;border-left:5px solid var(--bag);border-radius:10px;margin:8px 0 12px;overflow:hidden}
+.bagian>summary{background:var(--bag-bg);color:var(--bag);padding:10px 14px;font:600 15px system-ui,sans-serif;display:flex;gap:10px;align-items:baseline}
+.bagian>.kids{padding:8px 12px}
+.pasal{border:1px solid #f0dfcf;border-left:4px solid var(--pas);border-radius:9px;margin:7px 0;background:#fff}
+.pasal>summary{padding:9px 14px;color:var(--pas);font:700 15px system-ui,sans-serif;display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:var(--pas-bg);border-radius:8px}
+.pasal[open]>summary{border-radius:8px 8px 0 0}
+.pasal .ptitle{margin-right:auto}
+.pasal.deleted>summary{color:var(--del)}
+.pasal.deleted .ptitle{text-decoration:line-through}
+.pbody{padding:12px 20px 14px}
+.pbody p{margin:.4em 0}
+ol.ayat,ol.angka,ol.huruf{list-style:none;margin:.3em 0;padding:0}
+ol.ayat>li,ol.angka>li,ol.huruf>li{display:flex;gap:10px;margin:.45em 0}
+ol .no{flex:0 0 auto;min-width:2.4em;font-weight:600;color:#4a4f57}
+ol.huruf .no{min-width:1.6em}
+ol .tx{flex:1;min-width:0;text-align:justify}
+ol.huruf{margin-left:.2em}
+.hist{margin-top:12px;border-top:1px dashed var(--line);padding-top:10px;font:13.5px/1.55 system-ui,sans-serif;color:#4b5058}
+.hist .note{margin-bottom:6px}
+details.old{border:1px solid var(--line);border-radius:8px;margin:6px 0;background:#faf8f3}
+details.old>summary{padding:7px 12px;font-weight:600;color:#555}
+.oldbody{padding:4px 16px 10px;font:14.5px/1.6 Georgia,serif;color:#555}
+body.nohist .hist{display:none}
+mark{background:var(--hl);padding:0 1px;border-radius:2px}
+.hide{display:none!important}
+.closing{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 24px;font-size:15px}
+.closing .sig{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:10px;font:13.5px/1.55 system-ui,sans-serif}
+.closing .sig div{border:1px solid var(--line);border-radius:8px;padding:10px 12px;background:#fff}
+.disc{font:12.5px/1.5 system-ui,sans-serif;color:var(--muted);margin-top:18px;text-align:center}
+.empty{display:none;padding:30px;text-align:center;color:var(--muted);font-family:system-ui,sans-serif}
+@media (max-width:900px){.wrap{grid-template-columns:1fr}nav.toc{position:static;max-height:none}.bar input[type=search]{width:100%}}
+@media print{header.top,nav.toc{display:none}.wrap{display:block}details{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header class="top"><div class="bar">
+  <span class="brand">PMK 51/PMK.04/2008 · Satu Naskah</span>
+  <input id="q" type="search" placeholder="Cari kata/frasa, mis. SPKTNP, Pasal 10, 30 hari…" autocomplete="off">
+  <span class="count" id="count"></span>
+  <button id="expand">Buka semua</button>
+  <button id="collapse">Tutup semua</button>
+  <label class="tg"><input type="checkbox" id="histToggle" checked> Riwayat perubahan</label>
+</div></header>
+
+<div class="wrap">
+<nav class="toc"><h4>Daftar Isi</h4><ul>
+<li><a href="#pembukaan"><b>Pembukaan</b></a></li>
+<li><a href="#bab-I"><b>I</b> Ketentuan Umum</a><ul>
+<li><a href="#pasal-1" class="">Pasal 1</a></li>
+</ul></li>
+<li><a href="#bab-II"><b>II</b> Penetapan Pejabat</a><ul>
+<li><a href="#pasal-2" class="">Pasal 2</a></li>
+<li><a href="#pasal-3" class="">Pasal 3</a></li>
+<li><a href="#pasal-4" class="">Pasal 4</a></li>
+<li><a href="#pasal-5" class="">Pasal 5</a></li>
+<li><a href="#pasal-6" class="">Pasal 6</a></li>
+<li><a href="#pasal-7" class="">Pasal 7</a></li>
+<li><a href="#pasal-8" class="">Pasal 8</a></li>
+<li><a href="#pasal-9" class="">Pasal 9</a></li>
+</ul></li>
+<li><a href="#bab-III"><b>III</b> Penetapan Direktur Jenderal</a><ul>
+<li><a href="#pasal-10" class="">Pasal 10</a></li>
+<li><a href="#pasal-10A" class="">Pasal 10A</a></li>
+<li><a href="#pasal-10B" class="">Pasal 10B</a></li>
+<li><a href="#pasal-10C" class="">Pasal 10C</a></li>
+<li><a href="#pasal-11" class="tdel">Pasal 11</a></li>
+<li><a href="#pasal-12" class="">Pasal 12</a></li>
+<li><a href="#pasal-13" class="">Pasal 13</a></li>
+</ul></li>
+<li><a href="#bab-IV"><b>IV</b> Penyampaian Surat Penetapan</a><ul>
+<li><a href="#pasal-14" class="">Pasal 14</a></li>
+<li><a href="#pasal-15" class="">Pasal 15</a></li>
+</ul></li>
+<li><a href="#bab-V"><b>V</b> Penagihan</a><ul>
+<li><a href="#pasal-16" class="">Pasal 16</a></li>
+</ul></li>
+<li><a href="#bab-VI"><b>VI</b> Ketentuan Lain-Lain</a><ul>
+<li><a href="#pasal-17" class="">Pasal 17</a></li>
+<li><a href="#pasal-17A" class="">Pasal 17A</a></li>
+</ul></li>
+<li><a href="#bab-VII"><b>VII</b> Ketentuan Peralihan Dan Penutup</a><ul>
+<li><a href="#pasal-18" class="">Pasal 18</a></li>
+<li><a href="#pasal-19" class="">Pasal 19</a></li>
+<li><a href="#pasal-20" class="">Pasal 20</a></li>
+</ul></li>
+</ul></nav>
+
+<main id="main">
+<div class="doc-head">
+  <div class="kicker">Peraturan Menteri Keuangan Republik Indonesia · Naskah Konsolidasi</div>
+  <h1>NOMOR 51/PMK.04/2008<br>TENTANG<br>TATA CARA PENETAPAN TARIF, NILAI PABEAN, DAN SANKSI ADMINISTRASI, SERTA PENETAPAN DIREKTUR JENDERAL BEA DAN CUKAI ATAU PEJABAT BEA DAN CUKAI</h1>
+  <div class="sub">sebagaimana telah diubah dengan PMK 147/PMK.04/2009, PMK 122/PMK.04/2011, dan terakhir dengan PMK 61/PMK.04/2018</div>
+  <div class="legend">
+    <span class="badge c51">Naskah asli 2008</span>
+    <span class="badge c147">Perubahan I · PMK 147/2009</span>
+    <span class="badge c122">Perubahan II · PMK 122/2011</span>
+    <span class="badge c61">Perubahan III · PMK 61/2018</span>
+    <span class="badge del">Dihapus</span>
+  </div>
+</div>
+
+<details class="info" id="riwayat"><summary>Riwayat peraturan &amp; pemberlakuan</summary><div class="ib">
+<table>
+<tr><th>Peraturan</th><th>Ditetapkan / Diundangkan</th><th>Berita Negara</th><th>Mulai berlaku</th><th>Pokok perubahan</th></tr>
+<tr><td><span class="dot c51"></span><b>PMK 51/PMK.04/2008</b></td><td>Ditetapkan 11 April 2008</td><td>–</td><td>Tanggal ditetapkan</td><td>Naskah asli (7 Bab, 20 Pasal)</td></tr>
+<tr><td><span class="dot c147"></span><b>PMK 147/PMK.04/2009</b><br>Perubahan</td><td>4 September 2009 / 4 September 2009</td><td>2009 Nomor 286</td><td>Tanggal diundangkan</td><td>Ubah Pasal 2, 3, 4, 5, 6, 8, 10, 12, 13, 14, 15, 17; hapus Pasal 11</td></tr>
+<tr><td><span class="dot c122"></span><b>PMK 122/PMK.04/2011</b><br>Perubahan Kedua</td><td>1 Agustus 2011 / 1 Agustus 2011</td><td>2011 Nomor 463</td><td>30 hari sejak diundangkan</td><td>Ubah Pasal 1 dan 10; sisip Pasal 10A, 10B, 10C, 17A</td></tr>
+<tr><td><span class="dot c61"></span><b>PMK 61/PMK.04/2018</b><br>Perubahan Ketiga</td><td>6 Juni 2018 / 21 Juni 2018</td><td>2018 Nomor 776</td><td>15 hari sejak diundangkan</td><td>Ubah Pasal 2, 3, 4, 5, 6, 8, 10, 10B</td></tr>
+</table>
+</div></details>
+
+<details class="info" id="pembukaan"><summary>Pembukaan (Menimbang · Mengingat · Menetapkan) — naskah asli PMK 51/PMK.04/2008</summary><div class="ib">
+<p style="text-align:center"><b>MENTERI KEUANGAN REPUBLIK INDONESIA,</b></p>
+<p><b>Menimbang:</b></p>
+<ol class="huruf"><li><span class="no">a.</span><div class="tx">bahwa dalam rangka memberikan kepastian hukum bagi pengguna jasa kepabeanan, perlu pengaturan mengenai tata cara penetapan tarif, nilai pabean, sanksi administrasi berupa denda, serta tata cara penetapan selain tarif, nilai pabean dan sanksi administrasi berupa denda;</div></li>
+<li><span class="no">b.</span><div class="tx">bahwa berdasarkan pertimbangan sebagaimana dimaksud pada huruf a, dan dalam rangka melaksanakan ketentuan Pasal 16 ayat (6), perlu menetapkan Peraturan Menteri Keuangan tentang Tata Cara Penetapan Tarif, Nilai Pabean, dan Sanksi Administrasi, serta Penetapan Direktur Jenderal Bea dan Cukai atau Pejabat Bea dan Cukai;</div></li></ol>
+<p><b>Mengingat:</b></p>
+<ol class="angka"><li><span class="no">1.</span><div class="tx">Undang-Undang Nomor 10 Tahun 1995 tentang Kepabeanan (Lembaran Negara Republik Indonesia Tahun 1995 Nomor 75, Tambahan Lembaran Negara Republik Indonesia Nomor 3612) sebagaimana telah diubah dengan Undang-Undang Nomor 17 Tahun 2006 (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 93, Tambahan Lembaran Negara Republik Indonesia Nomor 4661);</div></li>
+<li><span class="no">2.</span><div class="tx">Keputusan Presiden Nomor 20/P Tahun 2005;</div></li></ol>
+<p style="text-align:center"><b>MEMUTUSKAN:</b></p>
+<p><b>Menetapkan:</b> PERATURAN MENTERI KEUANGAN TENTANG TATA CARA PENETAPAN TARIF, NILAI PABEAN, DAN SANKSI ADMINISTRASI, SERTA PENETAPAN DIREKTUR JENDERAL BEA DAN CUKAI ATAU PEJABAT BEA DAN CUKAI.</p>
+<div class="hist"><b>Pertimbangan perubahan:</b>
+<ul>
+<li><b>PMK 147/2009:</b> memberikan penegasan mengenai tata cara penetapan tarif, nilai pabean, dan sanksi administrasi di lapangan.</li>
+<li><b>PMK 122/2011:</b> memberikan kepastian hukum dalam pelaksanaan penelitian ulang oleh Direktur Jenderal Bea dan Cukai atau pejabat yang ditunjuk.</li>
+<li><b>PMK 61/2018:</b> memberikan kepastian hukum atas hasil penelitian dan penetapan tarif dan nilai pabean oleh pejabat bea dan cukai serta hasil penelitian ulang, dalam bentuk tertulis maupun tidak tertulis; serta melaksanakan Pasal 16 ayat (6) UU Kepabeanan.</li>
+</ul></div>
+</div></details>
+
+<details class="bab" id="bab-I" open><summary><span class="lvl">I</span><span class="ttl">KETENTUAN UMUM</span></summary><div class="kids"><details class="pasal" id="pasal-1" data-src="122/2011"><summary><span class="ptitle">Pasal 1</span><span class="badge c122">Diubah terakhir · PMK 122/2011</span></summary><div class="pbody"><p>Dalam Peraturan Menteri Keuangan ini yang dimaksud dengan:</p>
+<ol class="angka">
+<li><span class="no">1.</span><div class="tx">Undang-Undang Kepabeanan adalah Undang-Undang Nomor 10 Tahun 1995 tentang Kepabeanan sebagaimana telah diubah dengan Undang-Undang Nomor 17 Tahun 2006.
+</div></li>
+<li><span class="no">2.</span><div class="tx">Sanksi Administrasi Berupa Denda adalah sanksi administrasi menurut Undang-Undang Kepabeanan yang pengenaannya ditetapkan secara tertulis oleh Pejabat Bea dan Cukai terhadap orang yang tidak sepenuhnya memenuhi kewajiban pabean berupa sejumlah uang yang wajib dibayar karena adanya pelanggaran di bidang kepabeanan.
+</div></li>
+<li><span class="no">3.</span><div class="tx">Orang adalah orang perseorangan atau badan hukum.
+</div></li>
+<li><span class="no">4.</span><div class="tx">Tarif Bea Masuk yang selanjutnya disebut Tarif adalah klasifikasi barang dan pembebanan Bea Masuk.
+</div></li>
+<li><span class="no">5.</span><div class="tx">Nilai Pabean Untuk Penghitungan Bea Masuk yang selanjutnya disebut Nilai Pabean adalah nilai transaksi dari barang impor yang bersangkutan.
+</div></li>
+<li><span class="no">6.</span><div class="tx">Penelitian Ulang adalah penelitian kembali atas Tarif dan/atau Nilai Pabean.
+</div></li>
+<li><span class="no">7.</span><div class="tx">Audit Kepabeanan adalah kegiatan pemeriksaan laporan keuangan, buku, catatan dan dokumen yang menjadi bukti dasar pembukuan, surat yang berkaitan dengan kegiatan usaha termasuk data elektronik, surat yang berkaitan dengan kegiatan di bidang kepabeanan, dan/atau sediaan barang dalam rangka pelaksanaan ketentuan peraturan perundang-undangan di bidang kepabeanan.
+</div></li>
+<li><span class="no">8.</span><div class="tx">Bukti Nyata Atau Data Yang Objektif Dan Terukur adalah bukti atau data berdasarkan dokumen yang benar-benar tersedia dan pada dokumen tersebut terdapat besaran, nilai atau ukuran tertentu dalam bentuk angka dan/atau kalimat.
+</div></li>
+<li><span class="no">9.</span><div class="tx">Pemberitahuan Pabean adalah pernyataan yang diberitahukan oleh Orang dalam rangka melaksanakan kewajiban pabean dalam bentuk dan syarat yang ditetapkan dalam Undang-Undang Kepabeanan.
+</div></li>
+<li><span class="no">10.</span><div class="tx">Importir adalah orang yang melakukan kegiatan memasukan barang ke dalam Daerah Pabean.
+</div></li>
+<li><span class="no">11.</span><div class="tx">Kantor Pabean adalah kantor dalam lingkungan Direktorat Jenderal Bea dan Cukai tempat dipenuhinya kewajiban pabean sesuai dengan ketentuan Undang-Undang Kepabeanan.
+</div></li>
+<li><span class="no">12.</span><div class="tx">Direktur Jenderal adalah Direktur Jenderal Bea dan Cukai.
+</div></li>
+<li><span class="no">13.</span><div class="tx">Pejabat Bea dan Cukai adalah pegawai Direktorat Jenderal Bea dan Cukai yang ditunjuk dalam jabatan tertentu untuk melaksanakan tugas tertentu berdasarkan Undang-Undang Kepabeanan.
+</div></li>
+</ol><div class="hist"><div class="note"><b>Riwayat:</b> Diubah dengan PMK 122/PMK.04/2011 (Pasal I angka 1): definisi bertambah dari 7 menjadi 13.</div><details class="old"><summary><span class="dot c51"></span>Bunyi menurut PMK 51/PMK.04/2008 (naskah asli)</summary><div class="oldbody"><p>Dalam Peraturan Menteri Keuangan ini yang dimaksud dengan:</p>
+<ol class="ayat">
+<li><span class="no">(1)</span><div class="tx">Undang-Undang Kepabeanan adalah Undang-Undang Nomor 10 Tahun 1995 tentang Kepabeanan sebagaimana telah diubah dengan Undang-Undang Nomor 17 tahun 2006.
+</div></li>
+<li><span class="no">(2)</span><div class="tx">Sanksi administrasi berupa denda adalah sanksi administrasi menurut Undang-Undang Kepabeanan yang pengenaannya ditetapkan secara tertulis oleh pejabat bea dan cukai terhadap orang yang tidak sepenuhnya memenuhi kewajiban pabean berupa sejumlah uang yang wajib dibayar karena adanya pelanggaran di bidang kepabeanan.
+</div></li>
+<li><span class="no">(3)</span><div class="tx">Orang adalah orang perseorangan atau badan hukum.
+</div></li>
+<li><span class="no">(4)</span><div class="tx">Tarif adalah klasifikasi barang dan pembebanan bea masuk.
+</div></li>
+<li><span class="no">(5)</span><div class="tx">Kantor pabean adalah kantor dalam lingkungan Direktorat Jenderal Bea dan Cukai tempat dipenuhinya kewajiban pabean sesuai dengan ketentuan Undang-Undang Kepabeanan.
+</div></li>
+<li><span class="no">(6)</span><div class="tx">Direktur Jenderal adalah Direktur Jenderal Bea dan Cukai.
+</div></li>
+<li><span class="no">(7)</span><div class="tx">Pejabat bea dan cukai adalah pegawai Direktorat Jenderal Bea dan Cukai yang ditunjuk dalam jabatan tertentu untuk melaksanakan tugas tertentu berdasarkan Undang-Undang Kepabeanan.
+</div></li>
+</ol></div></details></div></div></details></div></details>
+<details class="bab" id="bab-II" open><summary><span class="lvl">II</span><span class="ttl">PENETAPAN PEJABAT</span></summary><div class="kids"><details class="bagian" open><summary><span class="lvl">Bagian Pertama</span><span class="ttl">Penetapan Tarif dan/atau Nilai Pabean</span></summary><div class="kids"><details class="pasal" id="pasal-2" data-src="61/2018"><summary><span class="ptitle">Pasal 2</span><span class="badge c61">Diubah terakhir · PMK 61/2018</span></summary><div class="pbody"><ol class="ayat">
+<li><span class="no">(1)</span><div class="tx">Pejabat Bea dan Cukai dapat menetapkan Tarif atas barang impor yang diberitahukan dalam Pemberitahuan Pabean impor.
+</div></li>
+<li><span class="no">(1a)</span><div class="tx">Penetapan sebagaimana dimaksud pada ayat (1), dituangkan dalam bentuk tertulis hanya dalam hal Tarif yang diberitahukan berbeda dengan hasil penelitian dan mengakibatkan kekurangan atau kelebihan pembayaran bea masuk dan/atau pajak dalam rangka impor.
+</div></li>
+<li><span class="no">(2)</span><div class="tx">Penetapan sebagaimana dimaksud pada ayat (1) dilakukan paling lama 30 (tiga puluh) hari terhitung sejak tanggal pendaftaran Pemberitahuan Pabean impor.
+</div></li>
+<li><span class="no">(3)</span><div class="tx">Apabila dalam jangka waktu sebagaimana dimaksud pada ayat (2) Pejabat Bea dan Cukai tidak menerbitkan penetapan secara tertulis, Tarif yang diberitahukan dalam Pemberitahuan Pabean impor diterima dan dianggap telah dilakukan penetapan oleh Pejabat Bea dan Cukai.
+</div></li>
+<li><span class="no">(4)</span><div class="tx">Dalam hal penetapan Tarif sebagaimana dimaksud pada ayat (1) mengakibatkan kekurangan pembayaran bea masuk, Importir wajib melunasi kekurangan pembayaran bea masuk dan pajak dalam rangka impor, tanpa dikenakan Sanksi Administrasi Berupa Denda.
+</div></li>
+<li><span class="no">(5)</span><div class="tx">Dalam hal penetapan Tarif sebagaimana dimaksud pada ayat (1) mengakibatkan kelebihan pembayaran bea masuk, pengembalian bea masuk dibayar sebesar kelebihannya.
+</div></li>
+</ol><div class="hist"><div class="note"><b>Riwayat:</b> Diubah dengan PMK 147/PMK.04/2009 (disisipkan ayat (1a), ayat (3) diubah); diubah lagi dengan PMK 61/PMK.04/2018 (Pasal 2 diubah dan ditambah ayat (5)).</div><details class="old"><summary><span class="dot c147"></span>Bunyi menurut PMK 147/PMK.04/2009</summary><div class="oldbody"><ol class="ayat">
+<li><span class="no">(1)</span><div class="tx">Pejabat bea dan cukai dapat menetapkan tarif atas barang impor yang diberitahukan dalam pemberitahuan pabean impor.
+</div></li>
+<li><span class="no">(1a)</span><div class="tx">Penetapan sebagaimana dimaksud pada ayat (1), hanya dilakukan dalam hal tarif yang diberitahukan berbeda dengan hasil penelitian.
+</div></li>
+<li><span class="no">(2)</span><div class="tx">Penetapan sebagaimana dimaksud pada ayat (1) dilakukan paling lama 30 (tiga puluh) hari sejak tanggal pendaftaran pemberitahuan pabean impor.
+</div></li>
+<li><span class="no">(3)</span><div class="tx">Apabila dalam jangka waktu sebagaimana dimaksud pada ayat (2) tidak ada penetapan, tarif yang diberitahukan dalam pemberitahuan pabean impor dianggap diterima.
+</div></li>
+<li><span class="no">(4)</span><div class="tx">Apabila penetapan sebagaimana dimaksud pada ayat (1) mengakibatkan kekurangan pembayaran bea masuk, Importir wajib melunasi kekurangan pembayaran bea masuk dan pajak dalam rangka impor, tanpa dikenakan sanksi administrasi berupa denda.
+</div></li>
+</ol></div></details><details class="old"><summary><span class="dot c51"></span>Bunyi menurut PMK 51/PMK.04/2008 (naskah asli)</summary><div class="oldbody"><ol class="ayat">
+<li><span class="no">(1)</span><div class="tx">Pejabat bea dan cukai dapat menetapkan tarif atas barang impor yang diberitahukan dalam pemberitahuan pabean impor.
+</div></li>
+<li><span class="no">(2)</span><div class="tx">Penetapan sebagaimana dimaksud pada ayat (1) dilakukan paling lama 30 (tiga puluh) hari sejak tanggal pendaftaran pemberitahuan pabean impor.
+</div></li>
+<li><span class="no">(3)</span><div class="tx">Apabila dalam jangka waktu sebagaimana dimaksud pada ayat (2) tidak ada penetapan, tarif yang diberitahukan diterima.
+</div></li>
+<li><span class="no">(4)</span><div class="tx">Apabila penetapan sebagaimana dimaksud pada ayat (1) mengakibatkan kekurangan pembayaran bea masuk, importir wajib melunasi kekurangan pembayaran bea masuk dan pajak dalam rangka impor, tanpa dikenakan sanksi administrasi berupa denda.
+</div></li>
+</ol></div></details></div></div></details><details class="pasal" id="pasal-3" data-src="61/2018"><summary><span class="ptitle">Pasal 3</span><span class="badge c61">Diubah terakhir · PMK 61/2018</span></summary><div class="pbody"><ol class="ayat">
+<li><span class="no">(1)</span><div class="tx">Pejabat Bea dan Cukai dapat menetapkan Nilai Pabean atas barang impor yang diberitahukan dalam Pemberitahuan Pabean impor.
+</div></li>
+<li><span class="no">(1a)</span><div class="tx">Penetapan sebagaimana dimaksud pada ayat (1), dituangkan dalam bentuk tertulis hanya dalam hal Nilai Pabean yang diberitahukan berbeda dengan hasil penelitian.
+</div></li>
+<li><span class="no">(2)</span><div class="tx">Penetapan sebagaimana dimaksud pada ayat (1), dilakukan paling lama 30 (tiga puluh) hari sejak tanggal pendaftaran Pemberitahuan Pabean impor.
+</div></li>
+<li><span class="no">(3)</span><div class="tx">Apabila dalam jangka waktu sebagaimana dimaksud pada ayat (2) Pejabat Bea dan Cukai tidak menerbitkan penetapan secara tertulis, Nilai Pabean yang diberitahukan dalam Pemberitahuan Pabean impor diterima dan dianggap telah dilakukan penetapan oleh Pejabat Bea dan Cukai.
+</div></li>
+<li><span class="no">(4)</span><div class="tx">Dalam hal penetapan Nilai Pabean sebagaimana dimaksud pada ayat (1) mengakibatkan kekurangan pembayaran bea masuk, Importir wajib melunasi kekurangan pembayaran bea masuk dan pajak dalam rangka impor, serta dikenakan Sanksi Administrasi Berupa Denda paling sedikit 100% (seratus persen) dari bea masuk yang kurang dibayar dan paling banyak 1000% (seribu persen) dari bea masuk yang kurang dibayar.
+</div></li>
+<li><span class="no">(5)</span><div class="tx">Dalam hal penetapan Nilai Pabean sebagaimana dimaksud pada ayat (1) mengakibatkan kelebihan pembayaran bea masuk, pengembalian bea masuk dibayar sebesar kelebihannya.
+</div></li>
+</ol><div class="hist"><div class="note"><b>Riwayat:</b> Diubah dengan PMK 147/PMK.04/2009 (disisipkan ayat (1a)); diubah lagi dengan PMK 61/PMK.04/2018 (Pasal 3 diubah dan ditambah ayat (5)).</div><details class="old"><summary><span class="dot c147"></span>Bunyi menurut PMK 147/PMK.04/2009</summary><div class="oldbody"><ol class="ayat">
+<li><span class="no">(1)</span><div class="tx">Pejabat bea dan cukai dapat menetapkan nilai pabean atas barang impor yang diberitahukan dalam pemberitahuan pabean impor.
+</div></li>
+<li><span class="no">(1a)</span><div class="tx">Penetapan sebagaimana dimaksud pada ayat (1), hanya dilakukan dalam hal nilai pabean yang diberitahukan berbeda dengan hasil penelitian.
+</div></li>
+<li><span class="no">(2)</span><div class="tx">Penetapan sebagaimana dimaksud pada ayat (1), dilakukan paling lama 30 (tiga puluh) hari sejak tanggal pendaftaran pemberitahuan pabean impor.
+</div></li>
+<li><span class="no">(3)</span><div class="tx">Apabila dalam jangka waktu sebagaimana dimaksud pada ayat (2) tidak ada penetapan, nilai pabean yang diberitahukan dalam pemberitahuan pabean impor dianggap diterima.
+</div></li>
+<li><span class="no">(4)</span><div class="tx">Apabila penetapan nilai pabean sebagaimana dimaksud pada ayat (1) mengakibatkan kekurangan pembayaran bea masuk, Importir wajib melunasi kekurangan pembayaran bea masuk dan pajak dalam rangka impor, serta dikenakan sanksi administrasi berupa denda paling sedikit 100% (seratus persen) dari bea masuk yang kurang dibayar dan paling banyak 1000% (seribu persen) dari bea masuk yang kurang dibayar.
+</div></li>
+</ol></div></details><details class="old"><summary><span class="dot c51"></span>Bunyi menurut PMK 51/PMK.04/2008 (naskah asli)</summary><div class="oldbody"><ol class="ayat">
+<li><span class="no">(1)</span><div class="tx">Pejabat bea dan cukai dapat menetapkan nilai pabean atas barang impor yang diberitahukan dalam pemberitahuan pabean impor.
+</div></li>
+<li><span class="no">(2)</span><div class="tx">Penetapan sebagaimana dimaksud pada ayat (1) dilakukan paling lama 30 (tiga puluh) hari sejak tanggal pendaftaran pemberitahuan pabean impor.
+</div></li>
+<li><span class="no">(3)</span><div class="tx">Apabila dalam jangka waktu sebagaimana dimaksud pada ayat (2) tidak ada penetapan, nilai pabean yang diberitahukan dalam pemberitahuan pabean impor dianggap diterima.
+</div></li>
+<li><span class="no">(4)</span><div class="tx">Apabila penetapan nilai pabean sebagaimana dimaksud pada ayat (1) mengakibatkan kekurangan pembayaran bea masuk, importir wajib melunasi kekurangan pembayaran bea masuk dan pajak dalam rangka impor, serta dikenakan sanksi administrasi berupa denda paling sedikit 100% (seratus persen) dari bea masuk yang kurang dibayar dan paling banyak 1000% (seribu persen) dari bea masuk yang kurang dibayar.
+</div></li>
+</ol></div></details></div></div></details><details class="pasal" id="pasal-4" data-src="61/2018"><summary><span class="ptitle">Pasal 4</span><span class="badge c61">Diubah terakhir · PMK 61/2018</span></summary><div class="pbody"><ol class="ayat">
+<li><span class="no">(1)</span><div class="tx">Untuk kepentingan penetapan Tarif sebagaimana dimaksud dalam Pasal 2 dan/atau penetapan Nilai Pabean sebagaimana dimaksud dalam Pasal 3, Pejabat Bea dan Cukai dapat melakukan pemeriksaan fisik atas barang impor setelah Pemberitahuan Pabean impor disampaikan.
+</div></li>
+<li><span class="no">(2)</span><div class="tx">Dalam hal berdasarkan hasil pemeriksaan fisik ditemukan adanya perbedaan jenis dan/atau jumlah barang dengan jenis dan/atau jumlah barang yang tercantum dalam Pemberitahuan Pabean impor, Pejabat Bea dan Cukai melakukan penetapan Tarif dan/atau Nilai Pabean sesuai dengan hasil pemeriksaan fisik.
+</div></li>
+<li><span class="no">(3)</span><div class="tx">Dalam hal penetapan Tarif dan/atau Nilai Pabean sebagai akibat perbedaan jenis dan/atau jumlah barang mengakibatkan kekurangan pembayaran bea masuk, Importir wajib melunasi kekurangan pembayaran bea masuk dan pajak dalam rangka impor, serta dikenakan Sanksi Administrasi Berupa Denda paling sedikit 100% (seratus persen) dari bea masuk yang kurang dibayar dan paling banyak 1.000% (seribu persen) dari bea masuk yang kurang dibayar.
+</div></li>
+</ol><div class="hist"><div class="note"><b>Riwayat:</b> Ayat (1) diubah dengan PMK 147/PMK.04/2009; seluruh Pasal 4 diubah lagi dengan PMK 61/PMK.04/2018.</div><details class="old"><summary><span class="dot c147"></span>Bunyi menurut PMK 147/PMK.04/2009</summary><div class="oldbody"><ol class="ayat">
+<li><span class="no">(1)</span><div class="tx">Untuk kepentingan penetapan tarif sebagaimana dimaksud dalam Pasal 2 dan/atau nilai pabean sebagaimana dimaksud dalam Pasal 3, pejabat bea dan cukai dapat melakukan pemeriksaan fisik atas barang impor setelah pemberitahuan pabean impor disampaikan.
+</div></li>
+<li><span class="no">(2)</span><div class="tx">Dalam hal hasil pemeriksaan fisik terdapat perbedaan jenis dan/atau jumlah barang dengan pemberitahuan pabean impor, pejabat bea dan cukai melakukan penetapan tarif dan/atau nilai pabean sesuai dengan hasil pemeriksaan fisik.
+</div></li>
+<li><span class="no">(3)</span><div class="tx">Dalam hal penetapan tarif dan/atau nilai pabean sebagai akibat perbedaan jenis dan/atau jumlah barang yang mengakibatkan kekurangan pembayaran bea masuk, Importir wajib melunasi kekurangan pembayaran bea masuk, dan pajak dalam rangka impor, serta dikenakan sanksi administrasi berupa denda paling sedikit 100% (seratus persen) dari bea masuk yang kurang dibayar dan paling banyak 1000% (seribu persen) dari bea masuk yang kurang dibayar.
+</div></li>
+</ol></div></details><details class="old"><summary><span class="dot c51"></span>Bunyi menurut PMK 51/PMK.04/2008 (naskah asli)</summary><div class="oldbody"><ol class="ayat">
+<li><span class="no">(1)</span><div class="tx">Untuk kepentingan penetapan tarif dan/atau nilai pabean pejabat bea dan cukai dapat melakukan pemeriksaan fisik atas barang impor setelah pemberitahuan pabean impor disampaikan.
+</div></li>
+<li><span class="no">(2)</span><div class="tx">Dalam hal hasil pemeriksaan fisik terdapat perbedaan jenis dan/atau jumlah barang dengan pemberitahuan pabean impor, pejabat bea dan cukai melakukan penetapan tarif dan/atau nilai pabean sesuai dengan hasil pemeriksaan fisik.
+</div></li>
+<li><span class="no">(3)</span><div class="tx">Dalam hal penetapan tarif dan/atau nilai pabean sebagai akibat perbedaan jenis dan/atau jumlah barang yang mengakibatkan kekurangan pembayaran bea masuk, importir wajib melunasi kekurangan pembayaran bea masuk, dan pajak dalam rangka impor, serta dikenakan sanksi administrasi berupa denda paling sedikit 100% (seratus persen) dari bea masuk yang kurang dibayar dan paling banyak 1000% (seribu persen) dari bea masuk yang kurang dibayar.
+</div></li>
+</ol></div></details></div></div></details><details class="pasal" id="pasal-5" data-src="61/2018"><summary><span class="ptitle">Pasal 5</span><span class="badge c61">Diubah terakhir · PMK 61/2018</span></summary><div class="pbody"><ol class="ayat">
+<li><span class="no">(1)</span><div class="tx">Penetapan Tarif sebagaimana dimaksud dalam Pasal 2, penetapan Nilai Pabean sebagaimana dimaksud dalam Pasal 3, dan penetapan Tarif dan/atau Nilai Pabean sebagaimana dimaksud dalam Pasal 4, yang mengakibatkan kekurangan atau kelebihan pembayaran bea masuk dan/atau pajak dalam rangka impor dituangkan dalam Surat Penetapan Tarif dan/atau Nilai Pabean (SPTNP).
+</div></li>
+<li><span class="no">(2)</span><div class="tx">Surat Penetapan Tarif dan/atau Nilai Pabean (SPTNP) sebagaimana dimaksud pada ayat (1), berfungsi sebagai:
+<ol class="huruf">
+<li><span class="no">a.</span><div class="tx">penetapan Pejabat Bea dan Cukai;</div></li>
+<li><span class="no">b.</span><div class="tx">pemberitahuan; dan</div></li>
+<li><span class="no">c.</span><div class="tx">penagihan atau dasar pengembalian atas kelebihan pembayaran kepada Importir.</div></li>
+</ol>
+</div></li>
+</ol><div class="hist"><div class="note"><b>Riwayat:</b> Ayat (1) diubah dengan PMK 147/PMK.04/2009; seluruh Pasal 5 diubah lagi dengan PMK 61/PMK.04/2018 (SPTNP kini juga dasar pengembalian kelebihan pembayaran).</div><details class="old"><summary><span class="dot c147"></span>Bunyi menurut PMK 147/PMK.04/2009</summary><div class="oldbody"><ol class="ayat">
+<li><span class="no">(1)</span><div class="tx">Penetapan tarif sebagaimana dimaksud dalam Pasal 2, penetapan nilai pabean sebagaimana dimaksud dalam Pasal 3, dan penetapan tarif dan/atau nilai pabean sebagaimana dimaksud dalam Pasal 4, yang mengakibatkan kekurangan atau kelebihan pembayaran bea masuk dan/atau pajak dalam rangka impor dituangkan dalam Surat Penetapan Tarif dan/atau Nilai Pabean (SPTNP).
+</div></li>
+<li><span class="no">(2)</span><div class="tx">Surat Penetapan Tarif dan/atau Nilai Pabean (SPTNP) sebagaimana dimaksud pada ayat (1), berfungsi sebagai:
+<ol class="huruf">
+<li><span class="no">a.</span><div class="tx">penetapan pejabat bea dan cukai;</div></li>
+<li><span class="no">b.</span><div class="tx">pemberitahuan; dan</div></li>
+<li><span class="no">c.</span><div class="tx">penagihan kepada Importir.</div></li>
+</ol>
+</div></li>
+</ol></div></details><details class="old"><summary><span class="dot c51"></span>Bunyi menurut PMK 51/PMK.04/2008 (naskah asli)</summary><div class="oldbody"><ol class="ayat">
+<li><span class="no">(1)</span><div class="tx">Penetapan tarif sebagaimana dimaksud dalam Pasal 2, penetapan nilai pabean sebagaimana dimaksud dalam Pasal 3, dan penetapan tarif dan/atau nilai pabean sebagaimana dimaksud dalam Pasal 4, dituangkan dalam Surat Penetapan Tarif dan/atau Nilai Pabean (SPTNP).
+</div></li>
+<li><span class="no">(2)</span><div class="tx">SPTNP sebagaimana dimaksud pada ayat (1) berfungsi sebagai:
+<ol class="huruf">
+<li><span class="no">a.</span><div class="tx">penetapan pejabat bea dan cukai;</div></li>
+<li><span class="no">b.</span><div class="tx">pemberitahuan; dan</div></li>
+<li><span class="no">c.</span><div class="tx">penagihan kepada importir.</div></li>
+</ol>
+</div></li>
+</ol></div></details></div></div></details><details class="pasal" id="pasal-6" data-src="61/2018"><summary><span class="ptitle">Pasal 6</span><span class="badge c61">Diubah terakhir · PMK 61/2018</span></summary><div class="pbody"><ol class="ayat">
+<li><span class="no">(1)</span><div class="tx">Pejabat Bea dan Cukai dapat menetapkan Tarif dan/atau Nilai Pabean selain sebagaimana dimaksud dalam Pasal 2, Pasal 3, dan Pasal 4.
+</div></li>
+<li><span class="no">(2)</span><div class="tx">Penetapan sebagaimana dimaksud pada ayat (1), dilakukan untuk melaksanakan ketentuan Pasal 8A ayat (2), Pasal 10A ayat (3), Pasal 43 ayat (3), Pasal 45 ayat (4), dan Pasal 86A Undang-Undang Kepabeanan.
+</div></li>
+<li><span class="no">(2a)</span><div class="tx">Penetapan sebagaimana dimaksud pada ayat (1) yang dilakukan untuk pengenaan Sanksi Administrasi Berupa Denda sebagaimana dimaksud dalam Pasal 82 ayat (5) Undang-Undang Kepabeanan, dilaksanakan dalam hal penetapan dilakukan lebih dari 30 (tiga puluh) hari terhitung sejak tanggal pendaftaran Pemberitahuan Pabean impor.
+</div></li>
+<li><span class="no">(3)</span><div class="tx">Penetapan sebagaimana dimaksud pada ayat (1) dituangkan dalam Surat Penetapan Pabean (SPP).
+</div></li>
+<li><span class="no">(4)</span><div class="tx">Surat Penetapan Pabean (SPP) sebagaimana dimaksud pada ayat (3) berfungsi sebagai:
+<ol class="huruf">
+<li><span class="no">a.</span><div class="tx">penetapan Pejabat Bea dan Cukai;</div></li>
+<li><span class="no">b.</span><div class="tx">pemberitahuan; dan</div></li>
+<li><span class="no">c.</span><div class="tx">penagihan kepada Orang.</div></li>
+</ol>
+</div></li>
+</ol><div class="hist"><div class="note"><b>Riwayat:</b> Ayat (2) diubah dan disisipkan ayat (2a) dengan PMK 147/PMK.04/2009; ayat (1), (2), (2a), dan (4) diubah lagi dengan PMK 61/PMK.04/2018.</div><details class="old"><summary><span class="dot c147"></span>Bunyi menurut PMK 147/PMK.04/2009</summary><div class="oldbody"><ol class="ayat">
+<li><span class="no">(1)</span><div class="tx">Pejabat bea dan cukai dapat menetapkan tarif dan/atau nilai pabean selain sebagaimana dimaksud dalam Pasal 2, Pasal 3, dan Pasal 4.
+</div></li>
+<li><span class="no">(2)</span><div class="tx">Penetapan sebagaimana dimaksud pada ayat (1), dilakukan dalam melaksanakan ketentuan Pasal 8A ayat (2), Pasal 10A ayat (3), Pasal 43 ayat (3), Pasal 45 ayat (4), dan Pasal 86A Undang-Undang Kepabeanan.
+</div></li>
+<li><span class="no">(2a)</span><div class="tx">Penetapan sebagaimana dimaksud pada ayat (1) yang dilakukan dalam pengenaan sanksi administrasi sebagaimana dimaksud dalam Pasal 82 ayat (5) Undang-Undang Kepabeanan, dilaksanakan dalam hal penetapan, dilakukan lebih dari 30 (tiga puluh) hari sejak tanggal pendaftaran pemberitahuan pabean impor.
+</div></li>
+<li><span class="no">(3)</span><div class="tx">Penetapan sebagaimana dimaksud pada ayat (1) dituangkan dalam Surat Penetapan Pabean (SPP).
+</div></li>
+<li><span class="no">(4)</span><div class="tx">Surat Penetapan Pabean (SPP) sebagaimana dimaksud pada ayat (3) berfungsi sebagai:
+<ol class="huruf">
+<li><span class="no">a.</span><div class="tx">penetapan pejabat bea dan cukai;</div></li>
+<li><span class="no">b.</span><div class="tx">pemberitahuan; dan</div></li>
+<li><span class="no">c.</span><div class="tx">penagihan kepada orang.</div></li>
+</ol>
+</div></li>
+</ol></div></details><details class="old"><summary><span class="dot c51"></span>Bunyi menurut PMK 51/PMK.04/2008 (naskah asli)</summary><div class="oldbody"><ol class="ayat">
+<li><span class="no">(1)</span><div class="tx">Pejabat bea dan cukai dapat menetapkan tarif dan/atau nilai pabean selain sebagaimana dimaksud dalam Pasal 2, Pasal 3, dan Pasal 4.
+</div></li>
+<li><span class="no">(2)</span><div class="tx">Penetapan sebagaimana dimaksud pada ayat (1) dilakukan dalam melaksanakan ketentuan Pasal 8A ayat (2), Pasal 10A ayat (3), Pasal 43 ayat (3), dan Pasal 45 ayat (4) Undang-Undang Kepabeanan.
+</div></li>
+<li><span class="no">(3)</span><div class="tx">Penetapan sebagaimana dimaksud pada ayat (1) dituangkan dalam Surat Penetapan Pabean (SPP).
+</div></li>
+<li><span class="no">(4)</span><div class="tx">SPP sebagaimana dimaksud pada ayat (3) berfungsi sebagai:
+<ol class="huruf">
+<li><span class="no">a.</span><div class="tx">penetapan pejabat bea dan cukai;</div></li>
+<li><span class="no">b.</span><div class="tx">pemberitahuan; dan</div></li>
+<li><span class="no">c.</span><div class="tx">penagihan kepada orang.</div></li>
+</ol>
+</div></li>
+</ol></div></details></div></div></details><details class="pasal" id="pasal-7" data-src="51/2008"><summary><span class="ptitle">Pasal 7</span><span class="badge c51">Naskah asli</span></summary><div class="pbody"><ol class="ayat">
+<li><span class="no">(1)</span><div class="tx">Pejabat bea dan cukai menetapkan kewajiban membayar bea masuk, dan pajak dalam rangka impor, serta pengenaan sanksi administrasi berupa denda, untuk melaksanakan ketentuan Pasal 25 ayat (4) dan Pasal 26 ayat (4) Undang-Undang Kepabeanan.
+</div></li>
+<li><span class="no">(2)</span><div class="tx">Penetapan sebagaimana dimaksud pada ayat (1) dituangkan dalam SPP sebagaimana dimaksud dalam Pasal 6 ayat (3).
+</div></li>
+</ol></div></details><details class="pasal" id="pasal-8" data-src="61/2018"><summary><span class="ptitle">Pasal 8</span><span class="badge c61">Diubah terakhir · PMK 61/2018</span></summary><div class="pbody"><ol class="ayat">
+<li><span class="no">(1)</span><div class="tx">Pejabat Bea dan Cukai menetapkan pengenaan Sanksi Administrasi Berupa Denda atas pelanggaran yang hanya mengakibatkan kewajiban membayar sanksi administrasi sesuai dengan ketentuan Pasal 7A ayat (7), Pasal 7A ayat (8), Pasal 8A ayat (3), Pasal 8C ayat (3), Pasal 8C ayat (4), Pasal 9A ayat (3), Pasal 10A ayat (4), Pasal 10A ayat (8), Pasal 10B ayat (6), Pasal 10D ayat (5), Pasal 10D ayat (6), Pasal 11A ayat (6), Pasal 45 ayat (3), Pasal 52 ayat (1), Pasal 52 ayat (2), Pasal 81 ayat (3), Pasal 82 ayat (3) huruf b, Pasal 86 ayat (2), Pasal 89 ayat (4), Pasal 90 ayat (4), dan Pasal 91 ayat (4) Undang-Undang Kepabeanan.
+</div></li>
+<li><span class="no">(2)</span><div class="tx">Penetapan sebagaimana dimaksud pada ayat (1), dituangkan dalam Surat Penetapan Sanksi Administrasi (SPSA).
+</div></li>
+<li><span class="no">(3)</span><div class="tx">Surat Penetapan Sanksi Administrasi (SPSA) sebagaimana dimaksud pada ayat (2), berfungsi sebagai:
+<ol class="huruf">
+<li><span class="no">a.</span><div class="tx">penetapan Pejabat Bea dan Cukai;</div></li>
+<li><span class="no">b.</span><div class="tx">pemberitahuan; dan</div></li>
+<li><span class="no">c.</span><div class="tx">penagihan kepada Orang.</div></li>
+</ol>
+</div></li>
+</ol><div class="hist"><div class="note"><b>Riwayat:</b> Ayat (1) diubah dengan PMK 147/PMK.04/2009 (rujukan Pasal 82 ayat (6) UU Kepabeanan dihapus); ayat (1) dan ayat (3) diubah lagi dengan PMK 61/PMK.04/2018.</div><details class="old"><summary><span class="dot c147"></span>Bunyi menurut PMK 147/PMK.04/2009</summary><div class="oldbody"><ol class="ayat">
+<li><span class="no">(1)</span><div class="tx">Pejabat bea dan cukai menetapkan pengenaan sanksi administrasi berupa denda atas pelanggaran yang hanya mengakibatkan kewajiban membayar sanksi administrasi sesuai ketentuan Pasal 7A ayat (7), Pasal 7A ayat (8), Pasal 8A ayat (3), Pasal 8C ayat (3), Pasal 8C ayat (4), Pasal 9A ayat (3), Pasal 10A ayat (4), Pasal 10A ayat (8), Pasal 10B ayat (6), Pasal 10D ayat (5), Pasal 10D ayat (6), Pasal 11A ayat (6), Pasal 45 ayat (3), Pasal 52 ayat (1), Pasal 52 ayat (2), Pasal 81 ayat (3), Pasal 82 ayat (3) huruf b, Pasal 86 ayat (2), Pasal 89 ayat (4), Pasal 90 ayat (4), dan Pasal 91 ayat (4) Undang-Undang Kepabeanan.
+</div></li>
+<li><span class="no">(2)</span><div class="tx">Penetapan sebagaimana dimaksud pada ayat (1), dituangkan dalam Surat Penetapan Sanksi Administrasi (SPSA).
+</div></li>
+<li><span class="no">(3)</span><div class="tx">Surat Penetapan Sanksi Administrasi (SPSA) sebagaimana dimaksud pada ayat (2), berfungsi sebagai:
+<ol class="huruf">
+<li><span class="no">a.</span><div class="tx">penetapan pejabat bea dan cukai;</div></li>
+<li><span class="no">b.</span><div class="tx">pemberitahuan; dan</div></li>
+<li><span class="no">c.</span><div class="tx">penagihan kepada orang.</div></li>
+</ol>
+</div></li>
+</ol></div></details><details class="old"><summary><span class="dot c51"></span>Bunyi menurut PMK 51/PMK.04/2008 (naskah asli)</summary><div class="oldbody"><ol class="ayat">
+<li><span class="no">(1)</span><div class="tx">Pejabat bea dan cukai menetapkan pengenaan sanksi administrasi berupa denda atas pelanggaran yang hanya mengakibatkan kewajiban membayar sanksi administrasi sesuai ketentuan Pasal 7A ayat (7), Pasal 7A ayat (8), Pasal 8A ayat (3), Pasal 8C ayat (3), Pasal 8C ayat (4), Pasal 9A ayat (3), Pasal 10A ayat (4), Pasal 10A ayat (8), Pasal 10B ayat (6), Pasal 10D ayat (5), Pasal 10D ayat (6), Pasal 11A ayat (6), Pasal 45 ayat (3), Pasal 52 ayat (1), Pasal 52 ayat (2), Pasal 81 ayat (3), Pasal 82 ayat (3) huruf b, Pasal 82 ayat (6), Pasal 86 ayat (2), Pasal 89 ayat (4), Pasal 90 ayat (4), dan Pasal 91 ayat (4) Undang-Undang Kepabeanan.
+</div></li>
+<li><span class="no">(2)</span><div class="tx">Penetapan sebagaimana dimaksud pada ayat (1) dituangkan dalam Surat Penetapan Sanksi Administrasi (SPSA).
+</div></li>
+<li><span class="no">(3)</span><div class="tx">SPSA sebagaimana dimaksud pada ayat (2) berfungsi sebagai:
+<ol class="huruf">
+<li><span class="no">a.</span><div class="tx">penetapan pejabat bea dan cukai;</div></li>
+<li><span class="no">b.</span><div class="tx">pemberitahuan; dan</div></li>
+<li><span class="no">c.</span><div class="tx">penagihan kepada orang.</div></li>
+</ol>
+</div></li>
+</ol></div></details></div></div></details></div></details><details class="bagian" open><summary><span class="lvl">Bagian Kedua</span><span class="ttl">Keberatan atas Penetapan Pejabat Bea dan Cukai</span></summary><div class="kids"><details class="pasal" id="pasal-9" data-src="51/2008"><summary><span class="ptitle">Pasal 9</span><span class="badge c51">Naskah asli</span></summary><div class="pbody"><p>Orang yang berkeberatan terhadap penetapan pejabat bea dan cukai sebagaimana dimaksud dalam Pasal 2 ayat (1), Pasal 3 ayat (1), Pasal 4 ayat (2), Pasal 6 ayat (1), Pasal 7 ayat (1), dan Pasal 8 ayat (1), dapat mengajukan keberatan secara tertulis hanya kepada Direktur Jenderal.</p></div></details></div></details></div></details>
+<details class="bab" id="bab-III" open><summary><span class="lvl">III</span><span class="ttl">PENETAPAN DIREKTUR JENDERAL</span></summary><div class="kids"><details class="pasal" id="pasal-10" data-src="61/2018"><summary><span class="ptitle">Pasal 10</span><span class="badge c61">Diubah terakhir · PMK 61/2018</span></summary><div class="pbody"><ol class="ayat">
+<li><span class="no">(1)</span><div class="tx">Direktur Jenderal dapat melakukan penetapan kembali Tarif dan/atau Nilai Pabean dalam jangka waktu 2 (dua) tahun terhitung sejak tanggal pendaftaran Pemberitahuan Pabean impor.
+</div></li>
+<li><span class="no">(1a)</span><div class="tx">Penetapan kembali Tarif dan/atau Nilai Pabean sebagaimana dimaksud pada ayat (1), dilakukan melalui Penelitian Ulang atau Audit Kepabeanan.
+</div></li>
+<li><span class="no">(2)</span><div class="tx">Penetapan kembali Tarif dan/atau Nilai Pabean sebagaimana dimaksud pada ayat (1), dilakukan dalam hal hasil dari Penelitian Ulang atau pelaksanaan Audit Kepabeanan ditemukan adanya kekurangan atau kelebihan pembayaran bea masuk dan/atau pajak dalam rangka impor yang disebabkan oleh kesalahan Tarif dan/atau Nilai Pabean.
+</div></li>
+<li><span class="no">(3)</span><div class="tx">Dalam hal penetapan kembali Tarif dan/atau Nilai Pabean sebagaimana dimaksud pada ayat (1), mengakibatkan kekurangan pembayaran bea masuk dan/atau pajak dalam rangka impor sebagai akibat dari kesalahan nilai transaksi yang diberitahukan, berlaku ketentuan sebagai berikut:
+<ol class="huruf">
+<li><span class="no">a.</span><div class="tx">Importir wajib membayar kekurangan bea masuk dan/atau pajak dalam rangka impor; dan</div></li>
+<li><span class="no">b.</span><div class="tx">Importir dikenakan Sanksi Administrasi Berupa Denda paling sedikit 100% (seratus persen) dari bea masuk yang kurang dibayar dan paling banyak 1.000% (seribu persen) dari bea masuk yang kurang dibayar.</div></li>
+</ol>
+</div></li>
+<li><span class="no">(4)</span><div class="tx">Penetapan kembali Tarif dan/atau Nilai Pabean sebagaimana dimaksud pada ayat (1) yang mengakibatkan kekurangan atau kelebihan pembayaran bea masuk dan/atau pajak dalam rangka impor, dituangkan dalam Surat Penetapan Kembali Tarif dan/atau Nilai Pabean (SPKTNP).
+</div></li>
+<li><span class="no">(4a)</span><div class="tx">Jangka waktu 2 (dua) tahun untuk melakukan penetapan kembali Tarif dan/atau Nilai Pabean sebagaimana dimaksud pada ayat (1), dihitung sejak tanggal pendaftaran Pemberitahuan Pabean impor sampai dengan tanggal diterbitkannya Surat Penetapan Kembali Tarif dan/atau Nilai Pabean (SPKTNP).
+</div></li>
+<li><span class="no">(5)</span><div class="tx">Surat Penetapan Kembali Tarif dan/atau Nilai Pabean (SPKTNP) sebagaimana dimaksud pada ayat (4) berfungsi sebagai:
+<ol class="huruf">
+<li><span class="no">a.</span><div class="tx">penetapan Direktur Jenderal;</div></li>
+<li><span class="no">b.</span><div class="tx">pemberitahuan kepada Importir; dan</div></li>
+<li><span class="no">c.</span><div class="tx">penagihan atau dasar pengembalian atas kelebihan pembayaran kepada Importir.</div></li>
+</ol>
+</div></li>
+<li><span class="no">(6)</span><div class="tx">Direktur Jenderal dapat melimpahkan kewenangan untuk melakukan penetapan kembali Tarif dan/atau Nilai Pabean sebagaimana dimaksud pada ayat (1) kepada Pejabat Bea dan Cukai yang ditunjuk.
+</div></li>
+</ol><div class="hist"><div class="note"><b>Riwayat:</b> Ayat (2) dan (4) diubah dengan PMK 147/PMK.04/2009; ayat (1)–(3) diubah, disisipkan ayat (1a) dan (4a), serta ditambah ayat (6) dengan PMK 122/PMK.04/2011; seluruh Pasal 10 diubah lagi dengan PMK 61/PMK.04/2018.</div><details class="old"><summary><span class="dot c122"></span>Bunyi menurut PMK 122/PMK.04/2011</summary><div class="oldbody"><ol class="ayat">
+<li><span class="no">(1)</span><div class="tx">Direktur Jenderal dapat melakukan penetapan kembali Tarif dan/atau Nilai Pabean dalam jangka waktu 2 (dua) tahun sejak tanggal pendaftaran pemberitahuan pabean impor.
+</div></li>
+<li><span class="no">(1a)</span><div class="tx">Penetapan kembali Tarif dan/atau Nilai Pabean sebagaimana tersebut pada ayat (1) dilakukan melalui Penelitian Ulang atau Audit Kepabeanan.
+</div></li>
+<li><span class="no">(2)</span><div class="tx">Penetapan kembali Tarif dan/atau Nilai Pabean sebagaimana dimaksud pada ayat (1), dilakukan apabila hasil dari Penelitian Ulang atau pelaksanaan Audit Kepabeanan ditemukan adanya kekurangan atau kelebihan pembayaran Bea Masuk dan/atau pajak dalam rangka impor yang disebabkan oleh kesalahan Tarif dan/atau Nilai Pabean.
+</div></li>
+<li><span class="no">(3)</span><div class="tx">Dalam hal penetapan kembali Tarif dan/atau Nilai Pabean sebagaimana dimaksud pada ayat (2), mengakibatkan kekurangan pembayaran Bea Masuk dan/atau pajak dalam rangka impor sebagai akibat dari kesalahan nilai transaksi yang diberitahukan, berlaku ketentuan sebagai berikut:
+<ol class="huruf">
+<li><span class="no">a.</span><div class="tx">Importir wajib membayar kekurangan Bea Masuk dan/atau pajak dalam rangka impor; dan</div></li>
+<li><span class="no">b.</span><div class="tx">Importir dikenai Sanksi Administrasi Berupa Denda paling sedikit 100% (seratus persen) dari Bea Masuk yang kurang dibayar dan paling banyak 1000% (seribu persen) dari Bea Masuk yang kurang dibayar.</div></li>
+</ol>
+</div></li>
+<li><span class="no">(4)</span><div class="tx">Penetapan kembali Tarif dan/atau Nilai Pabean sebagaimana dimaksud pada ayat (1) yang mengakibatkan kekurangan atau kelebihan pembayaran Bea Masuk dan/atau pajak dalam rangka impor, dituangkan dalam Surat Penetapan Kembali Tarif dan/atau Nilai Pabean (SPKTNP).
+</div></li>
+<li><span class="no">(4a)</span><div class="tx">Jangka waktu 2 (dua) tahun untuk melakukan penetapan kembali Tarif dan/atau Nilai Pabean sebagaimana dimaksud pada ayat (1), dihitung sejak tanggal pendaftaran pemberitahuan pabean impor sampai dengan tanggal diterbitkannya Surat Penetapan Kembali Tarif dan/atau Nilai Pabean (SPKTNP).
+</div></li>
+<li><span class="no">(5)</span><div class="tx">Surat Penetapan Kembali Tarif dan/atau Nilai Pabean (SPKTNP) sebagaimana dimaksud pada ayat (4) berfungsi sebagai:
+<ol class="huruf">
+<li><span class="no">a.</span><div class="tx">penetapan Direktur Jenderal;</div></li>
+<li><span class="no">b.</span><div class="tx">pemberitahuan kepada Importir; dan</div></li>
+<li><span class="no">c.</span><div class="tx">penagihan kepada Importir.</div></li>
+</ol>
+</div></li>
+<li><span class="no">(6)</span><div class="tx">Direktur Jenderal dapat melimpahkan kewenangan untuk penetapan kembali Tarif dan/atau Nilai Pabean sebagaimana dimaksud pada ayat (1) kepada Pejabat Bea dan Cukai yang ditunjuk.
+</div></li>
+</ol></div></details><details class="old"><summary><span class="dot c147"></span>Bunyi menurut PMK 147/PMK.04/2009</summary><div class="oldbody"><ol class="ayat">
+<li><span class="no">(1)</span><div class="tx">Direktur Jenderal dapat menetapkan kembali tarif dan/atau nilai pabean dalam jangka waktu 2 (dua) tahun sejak tanggal pendaftaran pemberitahuan pabean impor.
+</div></li>
+<li><span class="no">(2)</span><div class="tx">Penetapan kembali sebagaimana dimaksud pada ayat (1), dilakukan apabila hasil dari penelitian ulang atau pelaksanaan audit kepabeanan mengenai tarif dan/atau nilai pabean berbeda dengan yang diberitahukan dalam pemberitahuan pabean impor dan mengakibatkan kekurangan atau kelebihan pembayaran bea masuk dan/atau pajak dalam rangka impor.
+</div></li>
+<li><span class="no">(3)</span><div class="tx">Dalam hal penetapan kembali sebagaimana dimaksud pada ayat (2), mengakibatkan kekurangan pembayaran bea masuk dan pajak dalam rangka impor sebagai akibat dari kesalahan nilai transaksi yang diberitahukan, selain wajib membayar kekurangan bea masuk dan pajak dalam rangka impor, Importir yang dikenai penetapan kembali dikenakan sanksi administrasi berupa denda paling sedikit 100% (seratus persen) dari bea masuk yang kurang dibayar dan paling banyak 1000% (seribu persen) dari bea masuk yang kurang dibayar.
+</div></li>
+<li><span class="no">(4)</span><div class="tx">Penetapan kembali sebagaimana dimaksud pada ayat (1) yang mengakibatkan kekurangan atau kelebihan pembayaran bea masuk dan/atau pajak dalam rangka impor, dituangkan dalam Surat Penetapan Kembali Tarif dan/atau Nilai Pabean (SPKTNP).
+</div></li>
+<li><span class="no">(5)</span><div class="tx">Surat Penetapan Kembali Tarif dan/atau Nilai Pabean (SPKTNP) sebagaimana dimaksud pada ayat (4) berfungsi sebagai:
+<ol class="huruf">
+<li><span class="no">a.</span><div class="tx">penetapan Direktur Jenderal;</div></li>
+<li><span class="no">b.</span><div class="tx">pemberitahuan; dan</div></li>
+<li><span class="no">c.</span><div class="tx">penagihan kepada Importir.</div></li>
+</ol>
+</div></li>
+</ol></div></details><details class="old"><summary><span class="dot c51"></span>Bunyi menurut PMK 51/PMK.04/2008 (naskah asli)</summary><div class="oldbody"><ol class="ayat">
+<li><span class="no">(1)</span><div class="tx">Direktur Jenderal dapat menetapkan kembali tarif dan/atau nilai pabean dalam jangka waktu 2 (dua) tahun sejak tanggal pendaftaran pemberitahuan pabean impor.
+</div></li>
+<li><span class="no">(2)</span><div class="tx">Penetapan kembali sebagaimana dimaksud pada ayat (1) dilakukan apabila hasil dari penelitian ulang berbeda dengan penetapan sebagaimana dimaksud dalam Pasal 2 dan Pasal 3.
+</div></li>
+<li><span class="no">(3)</span><div class="tx">Dalam hal penetapan kembali sebagaimana dimaksud pada ayat (2) mengakibatkan kekurangan pembayaran bea masuk dan pajak dalam rangka impor sebagai akibat dari kesalahan nilai transaksi yang diberitahukan, selain wajib membayar kekurangan bea masuk dan pajak dalam rangka impor, orang yang dikenai penetapan kembali dikenakan sanksi administrasi berupa denda paling sedikit 100% (seratus persen) dari bea masuk yang kurang dibayar dan paling banyak 1000% (seribu persen) dari bea masuk yang kurang dibayar.
+</div></li>
+<li><span class="no">(4)</span><div class="tx">Penetapan kembali sebagaimana dimaksud pada ayat (1) dituangkan dalam Surat Penetapan Kembali Tarif dan/atau Nilai Pabean (SPKTNP).
+</div></li>
+<li><span class="no">(5)</span><div class="tx">SPKTNP sebagaimana dimaksud pada ayat (4) berfungsi sebagai:
+<ol class="huruf">
+<li><span class="no">a.</span><div class="tx">penetapan Direktur Jenderal;</div></li>
+<li><span class="no">b.</span><div class="tx">pemberitahuan; dan</div></li>
+<li><span class="no">c.</span><div class="tx">penagihan kepada importir.</div></li>
+</ol>
+</div></li>
+</ol></div></details></div></div></details><details class="pasal" id="pasal-10A" data-src="122/2011"><summary><span class="ptitle">Pasal 10A</span><span class="badge c122">Disisipkan · PMK 122/2011</span></summary><div class="pbody"><ol class="ayat">
+<li><span class="no">(1)</span><div class="tx">Direktur Jenderal atau Pejabat Bea dan Cukai yang ditunjuk dapat melakukan Penelitian Ulang terhadap Tarif dan/atau Nilai Pabean dalam Pemberitahuan Pabean, setelah 30 (tiga puluh) hari sejak tanggal pendaftaran pemberitahuan pabean impor.
+</div></li>
+<li><span class="no">(2)</span><div class="tx">Penelitian Ulang sebagaimana dimaksud pada ayat (1) dilakukan dalam hal terdapat Bukti Nyata Atau Data Yang Objektif Dan Terukur, dan dilakukan berdasarkan:
+<ol class="huruf">
+<li><span class="no">a.</span><div class="tx">permintaan tertulis dari Pejabat Bea dan Cukai;</div></li>
+<li><span class="no">b.</span><div class="tx">permintaan dari Kepala Kantor Pabean; atau</div></li>
+<li><span class="no">c.</span><div class="tx">permintaan dari unit yang melaksanakan fungsi pengawasan.</div></li>
+</ol>
+</div></li>
+</ol><div class="hist"><div class="note"><b>Riwayat:</b> Disisipkan dengan PMK 122/PMK.04/2011 (Pasal I angka 3).</div></div></div></details><details class="pasal" id="pasal-10B" data-src="61/2018"><summary><span class="ptitle">Pasal 10B</span><span class="badge c61">Diubah terakhir · PMK 61/2018</span></summary><div class="pbody"><ol class="ayat">
+<li><span class="no">(1)</span><div class="tx">Hasil dari Penelitian Ulang dapat berupa:
+<ol class="huruf">
+<li><span class="no">a.</span><div class="tx">ditemukan adanya kekurangan dan/atau kelebihan pembayaran bea masuk dan/atau pajak dalam rangka impor; atau</div></li>
+<li><span class="no">b.</span><div class="tx">tidak ditemukan adanya kekurangan dan/atau kelebihan pembayaran bea masuk dan/atau pajak dalam rangka impor.</div></li>
+</ol>
+</div></li>
+<li><span class="no">(2)</span><div class="tx">Hasil dari Penelitian Ulang sebagaimana dimaksud pada ayat (1) dituangkan dalam Nota Hasil Penelitian Ulang.
+</div></li>
+<li><span class="no">(3)</span><div class="tx">Terhadap hasil Penelitian Ulang sebagaimana dimaksud pada ayat (1) huruf a, Direktur Jenderal atau Pejabat Bea dan Cukai yang ditunjuk membuat Surat Penetapan Kembali Tarif dan/atau Nilai Pabean (SPKTNP) sebagaimana dimaksud dalam Pasal 10 ayat (4).
+</div></li>
+<li><span class="no">(4)</span><div class="tx">Terhadap hasil Penelitian Ulang sebagaimana dimaksud pada ayat (1) huruf b, atas penetapan kembali Tarif dan/atau Nilai Pabean, Direktur Jenderal atau Pejabat Bea dan Cukai yang ditunjuk tidak menerbitkan penetapan kembali Tarif dan/atau Nilai Pabean secara tertulis.
+</div></li>
+<li><span class="no">(5)</span><div class="tx">Dalam hal Penelitian Ulang dilakukan terhadap lebih dari 1 (satu) Pemberitahuan Pabean impor dengan hasil Penelitian Ulang sebagaimana dimaksud pada ayat (1) huruf a, Surat Penetapan Kembali Tarif dan/atau Nilai Pabean (SPKTNP) sebagaimana dimaksud dalam Pasal 10 ayat (4) dapat diterbitkan untuk setiap Pemberitahuan Pabean impor secara parsial.
+</div></li>
+</ol><div class="hist"><div class="note"><b>Riwayat:</b> Disisipkan dengan PMK 122/PMK.04/2011; ayat (1), (4), dan (5) diubah dengan PMK 61/PMK.04/2018.</div><details class="old"><summary><span class="dot c122"></span>Bunyi menurut PMK 122/PMK.04/2011</summary><div class="oldbody"><ol class="ayat">
+<li><span class="no">(1)</span><div class="tx">Hasil dari Penelitian Ulang dapat berupa:
+<ol class="huruf">
+<li><span class="no">a.</span><div class="tx">ditemukan adanya kekurangan dan/atau kelebihan pembayaran Bea Masuk dan/atau pajak dalam rangka impor; atau</div></li>
+<li><span class="no">b.</span><div class="tx">tidak ditemukan adanya kekurangan dan/atau kelebihan pembayaran Bea Masuk dan/atau pajak dalam rangka impor.</div></li>
+</ol>
+</div></li>
+<li><span class="no">(2)</span><div class="tx">Hasil dari Penelitian Ulang sebagaimana dimaksud pada ayat (1) dituangkan dalam Nota Hasil Penelitian Ulang.
+</div></li>
+<li><span class="no">(3)</span><div class="tx">Terhadap hasil Penelitian Ulang sebagaimana dimaksud pada ayat (1) huruf a, Direktur Jenderal atau Pejabat Bea dan Cukai yang ditunjuk membuat Surat Penetapan Kembali Tarif dan/atau Nilai Pabean (SPKTNP) sebagaimana dimaksud dalam Pasal 10 ayat (4).
+</div></li>
+<li><span class="no">(4)</span><div class="tx">Terhadap hasil Penelitian Ulang sebagaimana dimaksud pada ayat (1) huruf b, Direktur Jenderal atau Pejabat Bea dan Cukai yang ditunjuk tidak melakukan penetapan kembali Tarif dan/atau Nilai Pabean.
+</div></li>
+<li><span class="no">(5)</span><div class="tx">Dalam hal Penelitian Ulang dilakukan terhadap lebih dari 1 (satu) pemberitahuan pabean impor dengan hasil Penelitian Ulang sebagaimana dimaksud pada ayat (1) huruf a, Surat Penetapan Kembali Tarif dan/atau Nilai Pabean (SPKTNP) sebagaimana dimaksud pada ayat (3) dapat diterbitkan untuk setiap pemberitahuan pabean impor secara parsial.
+</div></li>
+</ol></div></details></div></div></details><details class="pasal" id="pasal-10C" data-src="122/2011"><summary><span class="ptitle">Pasal 10C</span><span class="badge c122">Disisipkan · PMK 122/2011</span></summary><div class="pbody"><ol class="ayat">
+<li><span class="no">(1)</span><div class="tx">Berdasarkan permohonan Importir, Direktur Jenderal atau Pejabat Bea dan Cukai yang ditunjuk dapat menetapkan klasifikasi barang atas barang impor sebagai dasar untuk penghitungan Bea Masuk sebelum diajukan Pemberitahuan Pabean (Pre Entry Classification).
+</div></li>
+<li><span class="no">(2)</span><div class="tx">Berdasarkan permohonan Importir, Direktur Jenderal atau Pejabat Bea dan Cukai yang ditunjuk dapat menetapkan Nilai Pabean atas barang impor sebagai dasar untuk penghitungan Bea Masuk sebelum diajukan Pemberitahuan Pabean (Valuation Ruling).
+</div></li>
+<li><span class="no">(3)</span><div class="tx">Valuation Ruling sebagaimana dimaksud pada ayat (2) merupakan penetapan Nilai Pabean oleh Direktur Jenderal atau Pejabat Bea dan Cukai yang ditunjuk yang dibuat berdasarkan hasil Audit Kepabeanan terhadap importasi barang yang telah dan akan dilakukan oleh Importir dalam jangka waktu tertentu.
+</div></li>
+</ol><div class="hist"><div class="note"><b>Riwayat:</b> Disisipkan dengan PMK 122/PMK.04/2011 (Pasal I angka 3).</div></div></div></details><details class="pasal deleted" id="pasal-11" data-src="147/2009"><summary><span class="ptitle">Pasal 11</span><span class="badge del">Dihapus · PMK 147/2009</span></summary><div class="pbody"><p>Dihapus.</p><div class="hist"><div class="note"><b>Riwayat:</b> Dihapus dengan PMK 147/PMK.04/2009 (Pasal I angka 8).</div><details class="old"><summary><span class="dot c51"></span>Bunyi menurut PMK 51/PMK.04/2008 (naskah asli)</summary><div class="oldbody"><ol class="ayat">
+<li><span class="no">(1)</span><div class="tx">Direktur Jenderal dapat menetapkan selain penetapan sebagaimana dimaksud dalam Pasal 10 ayat (1).
+</div></li>
+<li><span class="no">(2)</span><div class="tx">Penetapan sebagaimana dimaksud pada ayat (1) dilakukan dalam melaksanakan ketentuan:
+<ol class="huruf">
+<li><span class="no">a.</span><div class="tx">Pasal 8A ayat (2), Pasal 10A ayat (3), Pasal 43 ayat (3), Pasal 45 ayat (4), Pasal 25 ayat (4), dan Pasal 26 ayat (4) Undang-Undang Kepabeanan;</div></li>
+<li><span class="no">b.</span><div class="tx">Pasal 7A ayat (7), Pasal 7A ayat (8), Pasal 8A ayat (3), Pasal 8C ayat (3), Pasal 8C ayat (4), Pasal 9A ayat (3), Pasal 10A ayat (4), Pasal 10A ayat (8), Pasal 10B ayat (6), Pasal 10D ayat (5), Pasal 10D ayat (6), Pasal 11A ayat (6), Pasal 45 ayat (3), Pasal 52 ayat (1), Pasal 52 ayat (2), Pasal 81 ayat (3), Pasal 82 ayat (3) huruf b, Pasal 82 ayat (6), Pasal 86 ayat (2), Pasal 89 ayat (4), Pasal 90 ayat (4), dan Pasal 91 ayat (4) Undang-Undang Kepabeanan.</div></li>
+</ol>
+</div></li>
+<li><span class="no">(3)</span><div class="tx">Atas penetapan sebagaimana dimaksud pada ayat (2), orang wajib melunasi bea masuk, pajak dalam rangka impor, dan/atau sanksi administrasi berupa denda.
+</div></li>
+<li><span class="no">(4)</span><div class="tx">Atas penetapan sebagaimana dimaksud pada ayat (2), Direktur Jenderal menerbitkan Keputusan Direktur Jenderal.
+</div></li>
+<li><span class="no">(5)</span><div class="tx">Keputusan Direktur Jenderal sebagaimana dimaksud pada ayat (4) berfungsi sebagai:
+<ol class="huruf">
+<li><span class="no">a.</span><div class="tx">penetapan Direktur Jenderal;</div></li>
+<li><span class="no">b.</span><div class="tx">pemberitahuan; dan</div></li>
+<li><span class="no">c.</span><div class="tx">penagihan kepada orang.</div></li>
+</ol>
+</div></li>
+</ol></div></details></div></div></details><details class="pasal" id="pasal-12" data-src="147/2009"><summary><span class="ptitle">Pasal 12</span><span class="badge c147">Diubah terakhir · PMK 147/2009</span></summary><div class="pbody"><p>Atas keberatan sebagaimana dimaksud dalam Pasal 9, Direktur Jenderal memutuskan keberatan tersebut dengan menerbitkan Keputusan Direktur Jenderal.</p><div class="hist"><div class="note"><b>Riwayat:</b> Diubah dengan PMK 147/PMK.04/2009 (Pasal I angka 9).</div><details class="old"><summary><span class="dot c51"></span>Bunyi menurut PMK 51/PMK.04/2008 (naskah asli)</summary><div class="oldbody"><p>Atas keberatan sebagaimana dimaksud dalam Pasal 9, Direktur Jenderal memutuskan keberatan tersebut dengan menerbitkan surat keputusan.</p></div></details></div></div></details><details class="pasal" id="pasal-13" data-src="147/2009"><summary><span class="ptitle">Pasal 13</span><span class="badge c147">Diubah terakhir · PMK 147/2009</span></summary><div class="pbody"><p>Orang yang berkeberatan terhadap penetapan Direktur Jenderal sebagaimana dimaksud dalam Pasal 10 ayat (1) dan Pasal 12, dapat mengajukan banding hanya kepada badan peradilan pajak.</p><div class="hist"><div class="note"><b>Riwayat:</b> Diubah dengan PMK 147/PMK.04/2009 (Pasal I angka 10).</div><details class="old"><summary><span class="dot c51"></span>Bunyi menurut PMK 51/PMK.04/2008 (naskah asli)</summary><div class="oldbody"><p>Orang yang berkeberatan terhadap penetapan Direktur Jenderal sebagaimana dimaksud dalam Pasal 10 ayat (1), Pasal 11 ayat (1), dan Pasal 12, dapat mengajukan banding hanya kepada pengadilan pajak.</p></div></details></div></div></details></div></details>
+<details class="bab" id="bab-IV" open><summary><span class="lvl">IV</span><span class="ttl">PENYAMPAIAN SURAT PENETAPAN</span></summary><div class="kids"><details class="pasal" id="pasal-14" data-src="147/2009"><summary><span class="ptitle">Pasal 14</span><span class="badge c147">Diubah terakhir · PMK 147/2009</span></summary><div class="pbody"><ol class="ayat">
+<li><span class="no">(1)</span><div class="tx">Surat penetapan sebagaimana dimaksud dalam Pasal 5 ayat (1), Pasal 6 ayat (3), dan Pasal 8 ayat (2), disampaikan kepada orang yang bersangkutan melalui:
+<ol class="huruf">
+<li><span class="no">a.</span><div class="tx">media elektronik bagi kantor pabean yang menggunakan sistem Pertukaran Data Elektronik (PDE) pada tanggal penetapan; atau</div></li>
+<li><span class="no">b.</span><div class="tx">PT Pos Indonesia, jasa pengiriman lainnya, atau media lainnya, bagi kantor pabean yang tidak memiliki sarana media elektronik dan/atau dalam hal pengiriman surat penetapan melalui media elektronik tidak memungkinkan, paling lama pada hari kerja berikutnya sejak tanggal penerbitan surat penetapan.</div></li>
+</ol>
+</div></li>
+<li><span class="no">(2)</span><div class="tx">Surat Penetapan Kembali Tarif dan/atau Nilai Pabean (SPKTNP) sebagaimana dimaksud dalam Pasal 10 ayat (4), dikirimkan kepada Importir dan kepala kantor pabean, paling lama pada hari kerja berikutnya sejak tanggal keputusan.
+</div></li>
+<li><span class="no">(3)</span><div class="tx">Salinan Keputusan Direktur Jenderal sebagaimana dimaksud dalam Pasal 12, dikirimkan kepada orang yang mengajukan keberatan dan kepala kantor pabean, paling lama pada hari kerja berikutnya sejak tanggal keputusan.
+</div></li>
+<li><span class="no">(4)</span><div class="tx">Surat penetapan yang disampaikan melalui media elektronik sebagaimana dimaksud pada ayat (1) huruf a, merupakan alat bukti yang sah.
+</div></li>
+</ol><div class="hist"><div class="note"><b>Riwayat:</b> Ayat (2) dan ayat (3) diubah dengan PMK 147/PMK.04/2009 (Pasal I angka 11).</div><details class="old"><summary><span class="dot c51"></span>Bunyi menurut PMK 51/PMK.04/2008 (naskah asli)</summary><div class="oldbody"><ol class="ayat">
+<li><span class="no">(1)</span><div class="tx">Surat penetapan sebagaimana dimaksud dalam Pasal 5 ayat (1), Pasal 6 ayat (3), dan Pasal 8 ayat (2) disampaikan kepada orang yang bersangkutan melalui:
+<ol class="huruf">
+<li><span class="no">a.</span><div class="tx">media elektronik bagi kantor pabean yang menggunakan sistem Pertukaran Data Elektronik (PDE) pada tanggal penetapan; atau</div></li>
+<li><span class="no">b.</span><div class="tx">PT Pos Indonesia, jasa pengiriman lainnya, atau media lainnya, bagi kantor pabean yang tidak memiliki sarana media elektronik dan/atau dalam hal pengiriman surat penetapan melalui media elektronik tidak memungkinkan, paling lama pada hari kerja berikutnya sejak tanggal penerbitan surat penetapan.</div></li>
+</ol>
+</div></li>
+<li><span class="no">(2)</span><div class="tx">Keputusan Direktur Jenderal sebagaimana dimaksud dalam Pasal 10 ayat (4) dan Pasal 11 ayat (4) dikirimkan kepada orang dan kepala kantor pabean paling lama pada hari kerja berikutnya sejak tanggal keputusan.
+</div></li>
+<li><span class="no">(3)</span><div class="tx">Keputusan Direktur Jenderal sebagaimana dimaksud dalam Pasal 12 dikirimkan kepada orang yang mengajukan keberatan dan kepala kantor pabean paling lama pada hari kerja berikutnya sejak tanggal keputusan.
+</div></li>
+<li><span class="no">(4)</span><div class="tx">Surat penetapan yang disampaikan melalui media elektronik sebagaimana dimaksud pada ayat (1) huruf a, merupakan alat bukti yang sah.
+</div></li>
+</ol></div></details></div></div></details><details class="pasal" id="pasal-15" data-src="147/2009"><summary><span class="ptitle">Pasal 15</span><span class="badge c147">Diubah terakhir · PMK 147/2009</span></summary><div class="pbody"><ol class="ayat">
+<li><span class="no">(1)</span><div class="tx">Kekurangan pembayaran bea masuk, cukai, pajak dalam rangka impor, dan/atau sanksi administrasi berupa denda yang tercantum dalam surat penetapan sebagaimana dimaksud dalam Pasal 5 ayat (1), Pasal 6 ayat (3), dan Pasal 8 ayat (2), wajib dibayar paling lambat 60 (enam puluh) hari sejak tanggal penetapan.
+</div></li>
+<li><span class="no">(2)</span><div class="tx">Kekurangan atau kewajiban pembayaran bea masuk, cukai, pajak dalam rangka impor, dan/atau sanksi administrasi berupa denda dalam Surat Penetapan Kembali Tarif dan/atau Nilai Pabean (SPKTNP) sebagaimana dimaksud dalam Pasal 10 ayat (4) dan Keputusan Direktur Jenderal sebagaimana dimaksud dalam Pasal 12, wajib dibayar paling lambat 60 (enam puluh) hari sejak tanggal Surat Penetapan Kembali Tarif dan/atau Nilai Pabean (SPKTNP) dan Keputusan Direktur Jenderal.
+</div></li>
+</ol><div class="hist"><div class="note"><b>Riwayat:</b> Ayat (2) diubah dengan PMK 147/PMK.04/2009 (Pasal I angka 12).</div><details class="old"><summary><span class="dot c51"></span>Bunyi menurut PMK 51/PMK.04/2008 (naskah asli)</summary><div class="oldbody"><ol class="ayat">
+<li><span class="no">(1)</span><div class="tx">Kekurangan pembayaran bea masuk, cukai, pajak dalam rangka impor, dan/atau sanksi administrasi berupa denda yang tercantum dalam surat penetapan sebagaimana dimaksud dalam Pasal 5 ayat (1), Pasal 6 ayat (3), dan Pasal 8 ayat (2) wajib dibayar paling lambat 60 (enam puluh) hari sejak tanggal penetapan.
+</div></li>
+<li><span class="no">(2)</span><div class="tx">Kewajiban pembayaran bea masuk, cukai, pajak dalam rangka impor, dan/atau sanksi administrasi berupa denda dalam Surat Keputusan Direktur Jenderal sebagaimana dimaksud dalam Pasal 10 ayat (4), Pasal 11 ayat (4), dan Pasal 12, wajib dibayar paling lambat 60 (enam puluh) hari sejak tanggal keputusan.
+</div></li>
+</ol></div></details></div></div></details></div></details>
+<details class="bab" id="bab-V" open><summary><span class="lvl">V</span><span class="ttl">PENAGIHAN</span></summary><div class="kids"><details class="pasal" id="pasal-16" data-src="51/2008"><summary><span class="ptitle">Pasal 16</span><span class="badge c51">Naskah asli</span></summary><div class="pbody"><ol class="ayat">
+<li><span class="no">(1)</span><div class="tx">Apabila orang yang berutang sebagaimana tercantum dalam surat penetapan atau surat keputusan tidak melunasi kewajibannya dalam jangka waktu 7 (tujuh) hari setelah tanggal jatuh tempo pembayaran sebagaimana dimaksud dalam Pasal 15 dan tidak mengajukan keberatan atau tidak mengajukan banding, kepala kantor pabean menerbitkan surat teguran.
+</div></li>
+<li><span class="no">(2)</span><div class="tx">Apabila dalam jangka waktu 21 (dua puluh satu) hari sejak dikeluarkan Surat Teguran sebagaimana dimaksud pada ayat (1), orang yang berutang belum melunasi kewajibannya, kepala kantor pabean pada hari kerja berikutnya harus:
+<ol class="huruf">
+<li><span class="no">a.</span><div class="tx">menerbitkan surat paksa untuk penagihan piutang bea masuk, cukai dan/atau sanksi administrasi berupa denda dan/atau bunga kepada orang yang berutang; dan</div></li>
+<li><span class="no">b.</span><div class="tx">menyampaikan Surat Pemberitahuan Piutang Pajak Dalam Rangka Impor berupa Pajak Pertambahan Nilai, Pajak Penjualan Barang Mewah, dan Pajak Penghasilan Pasal 22, kepada Kepala Kantor Pelayanan Pajak (KPP) di wilayah orang yang berutang.</div></li>
+</ol>
+</div></li>
+</ol></div></details></div></details>
+<details class="bab" id="bab-VI" open><summary><span class="lvl">VI</span><span class="ttl">KETENTUAN LAIN-LAIN</span></summary><div class="kids"><details class="pasal" id="pasal-17" data-src="147/2009"><summary><span class="ptitle">Pasal 17</span><span class="badge c147">Diubah terakhir · PMK 147/2009</span></summary><div class="pbody"><p>Ketentuan lebih lanjut mengenai bentuk dan isi Surat Penetapan, Surat Keputusan, Surat Teguran, Surat Paksa, dan Surat Pemberitahuan Piutang Pajak Dalam Rangka Impor yang diperlukan dalam pelaksanaan Peraturan Menteri Keuangan ini, diatur dengan Peraturan Direktur Jenderal.</p><div class="hist"><div class="note"><b>Riwayat:</b> Diubah dengan PMK 147/PMK.04/2009 (Pasal I angka 13).</div><details class="old"><summary><span class="dot c51"></span>Bunyi menurut PMK 51/PMK.04/2008 (naskah asli)</summary><div class="oldbody"><p>Ketentuan lebih lanjut mengenai bentuk dan isi Surat Penetapan, Surat Keputusan, Surat Teguran, dan Surat Paksa yang diperlukan dalam pelaksanaan peraturan Menteri Keuangan ini diatur dengan Peraturan Direktur Jenderal.</p></div></details></div></div></details><details class="pasal" id="pasal-17A" data-src="122/2011"><summary><span class="ptitle">Pasal 17A</span><span class="badge c122">Disisipkan · PMK 122/2011</span></summary><div class="pbody"><p>Ketentuan lebih lanjut mengenai:</p>
+<ol class="huruf">
+<li><span class="no">a.</span><div class="tx">petunjuk pelaksanaan untuk melakukan Penelitian Ulang Tarif dan/atau Nilai Pabean; dan
+</div></li>
+<li><span class="no">b.</span><div class="tx">petunjuk pelaksanaan untuk melakukan penetapan klasifikasi barang dan/atau Nilai Pabean atas barang impor sebagai dasar penghitungan Bea Masuk sebelum diajukan pemberitahuan pabean impor,
+</div></li>
+</ol>
+<p>diatur dengan Peraturan Direktur Jenderal.</p><div class="hist"><div class="note"><b>Riwayat:</b> Disisipkan dengan PMK 122/PMK.04/2011 (Pasal I angka 4).</div></div></div></details></div></details>
+<details class="bab" id="bab-VII" open><summary><span class="lvl">VII</span><span class="ttl">KETENTUAN PERALIHAN DAN PENUTUP</span></summary><div class="kids"><details class="pasal" id="pasal-18" data-src="51/2008"><summary><span class="ptitle">Pasal 18</span><span class="badge c51">Naskah asli</span></summary><div class="pbody"><ol class="ayat">
+<li><span class="no">(1)</span><div class="tx">Formulir Surat Pemberitahuan Kekurangan Pembayaran Bea Masuk (SPKPBM), surat teguran, dan surat paksa yang menggunakan format sesuai contoh sebagaimana ditetapkan dalam Lampiran Keputusan Menteri Keuangan Nomor 234/KMK.05/1996 tentang Tatacara Penagihan Piutang Bea Masuk, Cukai, Denda Administrasi, Bunga, dan Pajak Dalam Rangka Impor, tetap berlaku sepanjang Surat Penetapan, Surat Keputusan, Surat Teguran, dan Surat Paksa yang diperlukan dalam pelaksanaan Peraturan Menteri Keuangan ini belum diatur dengan Peraturan Direktur Jenderal.
+</div></li>
+<li><span class="no">(2)</span><div class="tx">Kekurangan pembayaran bea masuk, cukai, pajak dalam rangka impor, dan/atau sanksi administrasi berupa denda yang tercantum dalam surat penetapan berupa SPKPBM dan SPSA yang diterbitkan setelah tanggal 15 Desember 2007 sampai dengan ditetapkannya Peraturan Menteri Keuangan ini dilunasi dalam jangka waktu sebagaimana dimaksud dalam Pasal 15.
+</div></li>
+</ol></div></details><details class="pasal" id="pasal-19" data-src="51/2008"><summary><span class="ptitle">Pasal 19</span><span class="badge c51">Naskah asli</span></summary><div class="pbody"><p>Pada saat Peraturan Menteri Keuangan ini mulai berlaku:</p>
+<ol class="angka">
+<li><span class="no">1.</span><div class="tx">Keputusan Menteri Keuangan Nomor 689/KMK.05/1996 tentang Tatacara Pengenaan Sanksi Administrasi Kepabeanan; dan
+</div></li>
+<li><span class="no">2.</span><div class="tx">Keputusan Menteri Keuangan Nomor 234/KMK.05/1996 tentang Tatacara Penagihan Piutang Bea Masuk, Cukai, Denda Administrasi, Bunga, dan Pajak Dalam Rangka Impor sebagaimana telah diubah dengan Keputusan Menteri Keuangan Nomor 22/KMK.01/1999,
+</div></li>
+</ol>
+<p>dicabut dan dinyatakan tidak berlaku.</p></div></details><details class="pasal" id="pasal-20" data-src="51/2008"><summary><span class="ptitle">Pasal 20</span><span class="badge c51">Naskah asli</span></summary><div class="pbody"><p>Peraturan Menteri Keuangan ini berlaku pada tanggal ditetapkan.</p></div></details></div></details>
+
+<div class="empty" id="empty">Tidak ada pasal yang cocok dengan pencarian.</div>
+
+<div class="closing">
+<p>Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Menteri Keuangan ini dengan penempatannya dalam Berita Negara Republik Indonesia.</p>
+<div class="sig">
+<div><b>PMK 51/PMK.04/2008</b><br>Ditetapkan di Jakarta, 11 April 2008<br>Menteri Keuangan, ttd.<br>SRI MULYANI INDRAWATI</div>
+<div><b>PMK 147/PMK.04/2009</b><br>Ditetapkan &amp; diundangkan di Jakarta, 4 September 2009<br>Menteri Keuangan: SRI MULYANI INDRAWATI<br>Menkumham: ANDI MATTALATTA</div>
+<div><b>PMK 122/PMK.04/2011</b><br>Ditetapkan &amp; diundangkan di Jakarta, 1 Agustus 2011<br>Menteri Keuangan: AGUS D.W. MARTOWARDOJO<br>Menkumham: PATRIALIS AKBAR</div>
+<div><b>PMK 61/PMK.04/2018</b><br>Ditetapkan 6 Juni 2018, diundangkan 21 Juni 2018<br>Menteri Keuangan: SRI MULYANI INDRAWATI<br>Dirjen PP Kemenkumham: WIDODO EKATJAHJANA</div>
+</div>
+</div>
+<p class="disc">Naskah konsolidasi tidak resmi, disusun dari salinan keempat PMK untuk memudahkan pembacaan. Untuk keperluan hukum, rujuk naskah resmi pada Berita Negara / jdih.kemenkeu.go.id.</p>
+</main>
+</div>
+
+<script>
+(function(){
+  const q=document.getElementById('q'), count=document.getElementById('count'), empty=document.getElementById('empty');
+  const pasals=[...document.querySelectorAll('details.pasal')];
+  const all=()=>[...document.querySelectorAll('main details')];
+  const textNodesOf=el=>{const w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,null);const a=[];let n;while(n=w.nextNode())a.push(n);return a;};
+  function clearMarks(){document.querySelectorAll('mark').forEach(m=>{const t=document.createTextNode(m.textContent);m.replaceWith(t);});document.querySelectorAll('main').forEach(m=>m.normalize());}
+  function highlight(el,re){let c=0;textNodesOf(el).forEach(n=>{const s=n.nodeValue;re.lastIndex=0;if(!re.test(s))return;re.lastIndex=0;const f=document.createDocumentFragment();let last=0,m;while((m=re.exec(s))){f.append(s.slice(last,m.index));const mk=document.createElement('mark');mk.textContent=m[0];f.append(mk);last=m.index+m[0].length;c++;if(!m[0].length)re.lastIndex++;}f.append(s.slice(last));n.replaceWith(f);});return c;}
+  const esc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+  let timer;
+  function run(){
+    clearMarks();
+    const v=q.value.trim();
+    document.querySelectorAll('.bab,.bagian,.pasal').forEach(e=>e.classList.remove('hide'));
+    empty.style.display='none';
+    if(!v){count.textContent='';return;}
+    const re=new RegExp(esc(v).replace(/\s+/g,'\\s+'),'gi');
+    let hitsP=0,hits=0;
+    pasals.forEach(p=>{
+      const t=p.textContent; re.lastIndex=0;
+      if(re.test(t)){p.classList.remove('hide');p.open=true;hitsP++;
+        p.querySelectorAll('details.old').forEach(o=>{re.lastIndex=0;if(re.test(o.textContent))o.open=true;});
+        hits+=highlight(p,re);}
+      else p.classList.add('hide');
+    });
+    document.querySelectorAll('.bagian,.bab').forEach(g=>{const vis=g.querySelector('.pasal:not(.hide)');g.classList.toggle('hide',!vis);if(vis)g.open=true;});
+    document.querySelectorAll('.info').forEach(i=>{re.lastIndex=0;if(re.test(i.textContent)){i.open=true;hits+=highlight(i,re);}});
+    count.textContent=hits+' hasil · '+hitsP+' pasal';
+    if(!hitsP)empty.style.display='block';
+  }
+  q.addEventListener('input',()=>{clearTimeout(timer);timer=setTimeout(run,180);});
+  q.addEventListener('keydown',e=>{if(e.key==='Enter'){const m=document.querySelector('mark');if(m)m.scrollIntoView({block:'center'});}});
+  document.getElementById('expand').onclick=()=>all().forEach(d=>{if(!d.classList.contains('old'))d.open=true;});
+  document.getElementById('collapse').onclick=()=>all().forEach(d=>{if(!d.classList.contains('bab'))d.open=false;});
+  document.getElementById('histToggle').onchange=e=>document.body.classList.toggle('nohist',!e.target.checked);
+  document.querySelectorAll('nav.toc a').forEach(a=>a.addEventListener('click',()=>{const t=document.querySelector(a.getAttribute('href'));if(!t)return;let p=t;while(p){if(p.tagName==='DETAILS')p.open=true;p=p.parentElement;}}));
+  function openHash(){const t=location.hash&&document.querySelector(location.hash);if(t){let p=t;while(p){if(p.tagName==='DETAILS')p.open=true;p=p.parentElement;}}}
+  window.addEventListener('hashchange',openHash);openHash();
+})();
+</script>
+</body>
+</html>
