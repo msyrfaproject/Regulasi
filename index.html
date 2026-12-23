@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kumpulan Regulasi</title>
+<style>
+  :root { --bg:#f5f3ee; --card:#fff; --ink:#222733; --mut:#5d6573; --line:#e0dcd2; --acc:#3b4cca; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#12151b; --card:#1a1f29; --ink:#e4e7ee; --mut:#9aa3b2; --line:#2a303c; --acc:#8d9bff; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 system-ui, sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:40px 20px; }
+  h1 { margin:0 0 16px; font-size:28px; line-height:1.25; }
+  h2 { margin:28px 0 8px; font-size:17px; color:var(--mut); }
+  input { width:100%; padding:12px 14px; font:inherit; color:inherit; background:var(--card); border:1px solid var(--line); border-radius:8px; }
+  input:focus-visible, a:focus-visible { outline:2px solid var(--acc); outline-offset:2px; }
+  a { display:block; margin:8px 0; padding:14px 16px; background:var(--card); border:1px solid var(--line); border-radius:8px; color:inherit; text-decoration:none; }
+  a:hover { border-color:var(--acc); }
+  b { display:block; color:var(--acc); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Kumpulan Regulasi</h1>
+  <input id="cari" type="search" placeholder="Cari nomor atau judul peraturan" aria-label="Cari peraturan">
+  <div id="daftar"></div>
+</main>
+<script>
+// ===== DAFTAR PERATURAN =====
+// Tambah peraturan: salin satu baris { ... }, lalu ganti isinya.
+// "file" harus sama persis dengan nama file di GitHub (huruf besar/kecil berpengaruh).
+const PERATURAN = [
+  { jenis: "Undang-Undang", nomor: "UU 17/2006 jo. UU 10/1995", judul: "Kepabeanan (Satu Naskah)", file: "UU_17_2006_Kepabeanan_Satu_Naskah.html" },
+];
+// ===== AKHIR DAFTAR =====
+
+const daftar = document.getElementById("daftar");
+const cari = document.getElementById("cari");
+function el(tag, teks) {
+  const e = document.createElement(tag);
+  e.textContent = teks;
+  return e;
+}
+function tampilkan() {
+  const kata = cari.value.toLowerCase().split(/\s+/).filter(Boolean);
+  const hasil = PERATURAN.filter(p => {
+    const teks = (p.jenis + " " + p.nomor + " " + p.judul).toLowerCase();
+    return kata.every(k => teks.includes(k));
+  });
+  daftar.replaceChildren();
+  for (const jenis of new Set(hasil.map(p => p.jenis))) {
+    daftar.append(el("h2", jenis));
+    for (const p of hasil.filter(x => x.jenis === jenis)) {
+      const a = document.createElement("a");
+      a.href = encodeURI(p.file);
+      a.append(el("b", p.nomor), el("span", p.judul));
+      daftar.append(a);
+    }
+  }
+  if (!hasil.length) daftar.append(el("p", "Tidak ada peraturan yang cocok."));
+}
+cari.addEventListener("input", tampilkan);
+tampilkan();
+</script>
+</body>
+</html>
