@@ -1,0 +1,1025 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GATT Valuation Agreement — EN / ID</title>
+<style>
+:root{
+  --bg:#f5f3ee; --paper:#fffdf8; --ink:#1f2328; --muted:#6a6f76; --line:#e3ded3;
+  --part:#1d3557; --art:#2a7f62; --note:#b86b00; --annex:#6b4c9a; --intro:#8a5a44;
+  --mark:#ffe27a;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+header{position:sticky;top:0;z-index:20;background:var(--part);color:#fff;box-shadow:0 2px 10px rgba(0,0,0,.18)}
+.hwrap{max-width:1400px;margin:0 auto;padding:10px 18px;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
+.ttl{flex:1 1 320px;min-width:0}
+.ttl h1{margin:0;font-size:18px;line-height:1.3;font-weight:650}
+.ttl small{display:block;opacity:.8;font-size:12.5px}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.seg{display:inline-flex;background:rgba(255,255,255,.12);border-radius:8px;padding:3px}
+.seg button{border:0;background:transparent;color:#fff;padding:6px 12px;border-radius:6px;cursor:pointer;font:600 13px/1 inherit}
+.seg button.on{background:#fff;color:var(--part)}
+.search{position:relative}
+.search input{width:240px;max-width:62vw;padding:8px 30px 8px 12px;border-radius:8px;border:0;font:14px inherit}
+.search .x{position:absolute;right:6px;top:50%;transform:translateY(-50%);border:0;background:none;cursor:pointer;color:#888;font-size:16px;display:none}
+.btn{border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;padding:6px 10px;border-radius:8px;cursor:pointer;font:13px inherit}
+.btn:hover{background:rgba(255,255,255,.12)}
+#hits{font-size:12.5px;opacity:.9;min-width:70px}
+.layout{max-width:1400px;margin:0 auto;display:grid;grid-template-columns:280px 1fr;gap:22px;padding:18px}
+nav{position:sticky;top:96px;align-self:start;max-height:calc(100vh - 110px);overflow:auto;font-size:13.5px;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:10px 8px}
+nav ul{list-style:none;margin:0;padding:0}
+nav li.tp>a{display:block;font-weight:700;margin:8px 4px 2px;padding:3px 6px;border-radius:5px;text-decoration:none}
+nav li.tp ul a{display:block;padding:3px 8px 3px 16px;color:var(--ink);text-decoration:none;border-radius:5px;line-height:1.35}
+nav li.tp ul a:hover{background:#efe9dc}
+nav .k-art>a{color:var(--part)} nav .k-note>a{color:var(--note)} nav .k-annex>a{color:var(--annex)} nav .k-intro>a{color:var(--intro)}
+nav li.dim{display:none}
+.notice{background:#fff6dd;border:1px solid #f0d78c;border-radius:10px;padding:10px 14px;font-size:13.5px;margin-bottom:16px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--muted);margin:-4px 0 14px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:5px}
+details>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px}
+details>summary::-webkit-details-marker{display:none}
+.chev{width:0;height:0;border-left:6px solid currentColor;border-top:5px solid transparent;border-bottom:5px solid transparent;transition:transform .15s;flex:none}
+details[open]>summary>.chev{transform:rotate(90deg)}
+.part{margin-bottom:16px;border-radius:12px;overflow:hidden;background:var(--paper);border:1px solid var(--line)}
+.part>summary{padding:12px 16px;color:#fff;font-weight:700;font-size:16.5px}
+.part.k-art>summary{background:var(--part)} .part.k-note>summary{background:var(--note)}
+.part.k-annex>summary{background:var(--annex)} .part.k-intro>summary{background:var(--intro)}
+.part .cnt{margin-left:auto;background:rgba(255,255,255,.22);border-radius:20px;padding:1px 9px;font-size:12px}
+.arts{padding:8px 10px 10px}
+.art{border:1px solid var(--line);border-left:5px solid var(--art);border-radius:8px;margin:8px 0;background:#fff}
+.art.k-note{border-left-color:var(--note)} .art.k-annex{border-left-color:var(--annex)} .art.k-intro{border-left-color:var(--intro)}
+.art>summary{padding:9px 12px;font-weight:650;color:var(--art)}
+.art.k-note>summary{color:var(--note)} .art.k-annex>summary{color:var(--annex)} .art.k-intro>summary{color:var(--intro)}
+.art>summary:hover{background:#faf7f0}
+.body{display:grid;gap:22px;padding:4px 18px 14px 18px;border-top:1px dashed var(--line)}
+.lab{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:10px 0 4px;display:none}
+.body p{margin:6px 0}
+.l0{} .l1{} .l1c{padding-left:26px} .l2{padding-left:26px} .l2c{padding-left:52px} .l3{padding-left:52px}
+.quote{padding:6px 12px;margin-left:26px!important;border-left:3px solid #ccc;font-style:italic;background:#faf8f3}
+b.num{color:var(--part);font-weight:700}
+h4.sub{margin:14px 0 4px;font-size:14.5px;color:var(--note);border-bottom:1px solid #f1e3cc;padding-bottom:2px}
+.k-annex h4.sub{color:var(--annex);border-color:#e6dcf2}
+.tw{overflow-x:auto;margin:8px 0 8px 26px}
+table{border-collapse:collapse;font-size:14px}
+th,td{border:1px solid var(--line);padding:5px 10px;text-align:left}
+th{background:#f3eee3}
+.links{margin-top:8px;display:flex;gap:14px;flex-wrap:wrap}
+a.jump{font-size:13px;color:var(--note);text-decoration:none;font-weight:600}
+.k-note a.jump{color:var(--art)}
+a.jump:hover{text-decoration:underline}
+mark{background:var(--mark);padding:0 1px;border-radius:2px}
+.hide{display:none!important}
+.empty{display:none;text-align:center;color:var(--muted);padding:30px}
+/* language modes */
+body.lang-id .en{display:none!important}
+body.lang-en .id{display:none!important}
+body.lang-both .body{grid-template-columns:1fr 1fr}
+body.lang-both .lab{display:block}
+body.lang-both .col.en{border-right:1px solid var(--line);padding-right:18px}
+body.lang-both summary .t.id::before{content:"  ·  ";color:var(--muted);font-weight:400}
+body.lang-both summary .t.id{font-weight:500;opacity:.85}
+body.lang-both nav .id{display:none}
+body.lang-both header .en,body.lang-both .notice .en,body.lang-both .legend .en,body.lang-both .empty .en{display:none}
+@media (max-width:980px){
+  .layout{grid-template-columns:1fr;padding:12px}
+  nav{display:none}
+  body.lang-both .body{grid-template-columns:1fr}
+  body.lang-both .col.en{border-right:0;padding-right:0;border-bottom:1px solid var(--line);padding-bottom:10px}
+}
+@media print{
+  header,nav,.notice{display:none} .layout{display:block}
+  details>.body,details>.arts{display:block!important}
+}
+</style>
+</head>
+<body class="lang-id">
+<header>
+  <div class="hwrap">
+    <div class="ttl">
+      <h1><span class="en">Agreement on Implementation of Article VII of GATT 1994</span><span class="id">Persetujuan Pelaksanaan Pasal VII GATT 1994</span></h1>
+      <small><span class="en">WTO Customs Valuation Agreement</span><span class="id">Persetujuan Penilaian Pabean WTO (GATT Valuation Agreement)</span></small>
+    </div>
+    <div class="ctrl">
+      <div class="seg" id="langSeg">
+        <button data-l="id" class="on">Indonesia</button>
+        <button data-l="en">English</button>
+        <button data-l="both">EN | ID</button>
+      </div>
+      <div class="search"><input id="q" type="text" placeholder="Cari / Search… (mis. royalti, Pasal 8)"><button class="x" id="qx" title="Hapus">✕</button></div>
+      <span id="hits"></span>
+      <button class="btn" id="expAll">Buka semua</button>
+      <button class="btn" id="colAll">Tutup semua</button>
+    </div>
+  </div>
+</header>
+<div class="layout">
+  <nav><ul id="toc"><li class='tp k-intro'><a href='#intro'><span class='en'>General Introductory Commentary &amp; Preamble</span><span class='id'>Komentar Pengantar Umum &amp; Pembukaan</span></a><ul><li><a href='#gic' data-t='gic'><span class='en'>General Introductory Commentary</span><span class='id'>Komentar Pengantar Umum</span></a></li><li><a href='#preamble' data-t='preamble'><span class='en'>Preamble</span><span class='id'>Pembukaan</span></a></li></ul></li>
+<li class='tp k-art'><a href='#p1'><span class='en'>Part I — Rules on Customs Valuation</span><span class='id'>Bagian I — Aturan Penilaian Pabean</span></a><ul><li><a href='#a1' data-t='a1'><span class='en'>Article 1 — Transaction Value</span><span class='id'>Pasal 1 — Nilai Transaksi</span></a></li><li><a href='#a2' data-t='a2'><span class='en'>Article 2 — Transaction Value of Identical Goods</span><span class='id'>Pasal 2 — Nilai Transaksi Barang Identik</span></a></li><li><a href='#a3' data-t='a3'><span class='en'>Article 3 — Transaction Value of Similar Goods</span><span class='id'>Pasal 3 — Nilai Transaksi Barang Serupa</span></a></li><li><a href='#a4' data-t='a4'><span class='en'>Article 4 — Order of Application of Articles 5 and 6</span><span class='id'>Pasal 4 — Urutan Penggunaan Pasal 5 dan Pasal 6</span></a></li><li><a href='#a5' data-t='a5'><span class='en'>Article 5 — Deductive Value</span><span class='id'>Pasal 5 — Nilai Deduksi</span></a></li><li><a href='#a6' data-t='a6'><span class='en'>Article 6 — Computed Value</span><span class='id'>Pasal 6 — Nilai Hasil Perhitungan (Computed Value)</span></a></li><li><a href='#a7' data-t='a7'><span class='en'>Article 7 — Fall-back Method</span><span class='id'>Pasal 7 — Metode Pengulangan (Fall-back)</span></a></li><li><a href='#a8' data-t='a8'><span class='en'>Article 8 — Adjustments to the Price</span><span class='id'>Pasal 8 — Penambahan (Penyesuaian) Harga</span></a></li><li><a href='#a9' data-t='a9'><span class='en'>Article 9 — Currency Conversion</span><span class='id'>Pasal 9 — Konversi Mata Uang</span></a></li><li><a href='#a10' data-t='a10'><span class='en'>Article 10 — Confidentiality</span><span class='id'>Pasal 10 — Kerahasiaan</span></a></li><li><a href='#a11' data-t='a11'><span class='en'>Article 11 — Right of Appeal</span><span class='id'>Pasal 11 — Hak Mengajukan Banding</span></a></li><li><a href='#a12' data-t='a12'><span class='en'>Article 12 — Publication</span><span class='id'>Pasal 12 — Publikasi</span></a></li><li><a href='#a13' data-t='a13'><span class='en'>Article 13 — Release of Goods Pending Final Value</span><span class='id'>Pasal 13 — Pengeluaran Barang Sebelum Nilai Final Ditetapkan</span></a></li><li><a href='#a14' data-t='a14'><span class='en'>Article 14 — Status of the Annexes</span><span class='id'>Pasal 14 — Kedudukan Lampiran</span></a></li><li><a href='#a15' data-t='a15'><span class='en'>Article 15 — Definitions</span><span class='id'>Pasal 15 — Definisi</span></a></li><li><a href='#a16' data-t='a16'><span class='en'>Article 16 — Explanation to the Importer</span><span class='id'>Pasal 16 — Penjelasan kepada Importir</span></a></li><li><a href='#a17' data-t='a17'><span class='en'>Article 17 — Right of Customs to Verify</span><span class='id'>Pasal 17 — Hak Pabean untuk Memeriksa Kebenaran</span></a></li></ul></li>
+<li class='tp k-art'><a href='#p2'><span class='en'>Part II — Administration, Consultations and Dispute Settlement</span><span class='id'>Bagian II — Administrasi, Konsultasi, dan Penyelesaian Sengketa</span></a><ul><li><a href='#a18' data-t='a18'><span class='en'>Article 18 — Institutions</span><span class='id'>Pasal 18 — Kelembagaan</span></a></li><li><a href='#a19' data-t='a19'><span class='en'>Article 19 — Consultations and Dispute Settlement</span><span class='id'>Pasal 19 — Konsultasi dan Penyelesaian Sengketa</span></a></li></ul></li>
+<li class='tp k-art'><a href='#p3'><span class='en'>Part III — Special and Differential Treatment</span><span class='id'>Bagian III — Perlakuan Khusus dan Berbeda</span></a><ul><li><a href='#a20' data-t='a20'><span class='en'>Article 20 — Developing Country Members</span><span class='id'>Pasal 20 — Negara Anggota Berkembang</span></a></li></ul></li>
+<li class='tp k-art'><a href='#p4'><span class='en'>Part IV — Final Provisions</span><span class='id'>Bagian IV — Ketentuan Penutup</span></a><ul><li><a href='#a21' data-t='a21'><span class='en'>Article 21 — Reservations</span><span class='id'>Pasal 21 — Reservasi</span></a></li><li><a href='#a22' data-t='a22'><span class='en'>Article 22 — National Legislation</span><span class='id'>Pasal 22 — Peraturan Nasional</span></a></li><li><a href='#a23' data-t='a23'><span class='en'>Article 23 — Review</span><span class='id'>Pasal 23 — Peninjauan</span></a></li><li><a href='#a24' data-t='a24'><span class='en'>Article 24 — Secretariat</span><span class='id'>Pasal 24 — Sekretariat</span></a></li></ul></li>
+<li class='tp k-note'><a href='#annex1'><span class='en'>Annex I — Interpretative Notes</span><span class='id'>Lampiran I — Catatan Interpretatif</span></a><ul><li><a href='#ng' data-t='ng'><span class='en'>General Note</span><span class='id'>Catatan Umum</span></a></li><li><a href='#n1' data-t='n1'><span class='en'>Note to Article 1</span><span class='id'>Catatan atas Pasal 1</span></a></li><li><a href='#n2' data-t='n2'><span class='en'>Note to Article 2</span><span class='id'>Catatan atas Pasal 2</span></a></li><li><a href='#n3' data-t='n3'><span class='en'>Note to Article 3</span><span class='id'>Catatan atas Pasal 3</span></a></li><li><a href='#n5' data-t='n5'><span class='en'>Note to Article 5</span><span class='id'>Catatan atas Pasal 5</span></a></li><li><a href='#n6' data-t='n6'><span class='en'>Note to Article 6</span><span class='id'>Catatan atas Pasal 6</span></a></li><li><a href='#n7' data-t='n7'><span class='en'>Note to Article 7</span><span class='id'>Catatan atas Pasal 7</span></a></li><li><a href='#n8' data-t='n8'><span class='en'>Note to Article 8</span><span class='id'>Catatan atas Pasal 8</span></a></li><li><a href='#n9' data-t='n9'><span class='en'>Note to Article 9</span><span class='id'>Catatan atas Pasal 9</span></a></li><li><a href='#n11' data-t='n11'><span class='en'>Note to Article 11</span><span class='id'>Catatan atas Pasal 11</span></a></li><li><a href='#n15' data-t='n15'><span class='en'>Note to Article 15</span><span class='id'>Catatan atas Pasal 15</span></a></li></ul></li>
+<li class='tp k-annex'><a href='#annex2'><span class='en'>Annex II — Technical Committee on Customs Valuation</span><span class='id'>Lampiran II — Komite Teknis Penilaian Pabean</span></a><ul><li><a href='#annex2body' data-t='annex2body'><span class='en'>Annex II — Full Text</span><span class='id'>Lampiran II — Isi Lengkap</span></a></li></ul></li>
+<li class='tp k-annex'><a href='#annex3'><span class='en'>Annex III</span><span class='id'>Lampiran III</span></a><ul><li><a href='#annex3body' data-t='annex3body'><span class='en'>Annex III — Full Text</span><span class='id'>Lampiran III — Isi Lengkap</span></a></li></ul></li></ul></nav>
+  <main>
+    <div class="notice"><span class="id"><b>Catatan:</b> Terjemahan Indonesia di sini sengaja ditulis dengan bahasa sederhana agar mudah dipahami, jadi <u>bukan terjemahan resmi</u>. Teks bahasa Inggris disusun sesuai naskah WTO; untuk keperluan hukum, cocokkan dengan naskah resmi WTO (<i>wto.org → Legal texts → Customs valuation</i>) dan terjemahan resmi dalam UU No. 7 Tahun 1994.</span><span class="en"><b>Note:</b> The Indonesian text is a plain-language rendering, not an official translation. The English text follows the WTO legal text; for legal use, check it against the official WTO version (<i>wto.org → Legal texts → Customs valuation</i>).</span></div>
+    <div class="legend">
+      <span><i style="background:var(--intro)"></i><span class="id">Pengantar</span><span class="en">Introduction</span></span>
+      <span><i style="background:var(--art)"></i><span class="id">Pasal</span><span class="en">Articles</span></span>
+      <span><i style="background:var(--note)"></i><span class="id">Catatan Interpretatif (Lampiran I)</span><span class="en">Interpretative Notes (Annex I)</span></span>
+      <span><i style="background:var(--annex)"></i><span class="id">Lampiran II & III</span><span class="en">Annexes II & III</span></span>
+    </div>
+    <div id="content">
+<details class="part k-intro" id="intro" open>
+  <summary><span class="chev"></span><span class="t en">General Introductory Commentary &amp; Preamble</span><span class="t id">Komentar Pengantar Umum &amp; Pembukaan</span><span class="cnt">2</span></summary>
+  <div class="arts">
+<details class="art k-intro" id="gic">
+  <summary><span class="chev"></span><span class="t en">General Introductory Commentary</span><span class="t id">Komentar Pengantar Umum</span></summary>
+  <div class="body">
+    <div class="col en"><div class="lab">English</div><p class='l1'><b class='num'>1.</b> The primary basis for customs value under this Agreement is &quot;transaction value&quot; as defined in Article 1. Article 1 is to be read together with Article 8 which provides, inter alia, for adjustments to the price actually paid or payable in cases where certain specific elements which are considered to form a part of the value for customs purposes are incurred by the buyer but are not included in the price actually paid or payable for the imported goods. Article 8 also provides for the inclusion in the transaction value of certain considerations which may pass from the buyer to the seller in the form of specified goods or services rather than in the form of money. Articles 2 through 7 provide methods of determining the customs value whenever it cannot be determined under the provisions of Article 1.</p>
+<p class='l1'><b class='num'>2.</b> Where the customs value cannot be determined under the provisions of Article 1 there should normally be a process of consultation between the customs administration and importer with a view to arriving at a basis of value under the provisions of Article 2 or 3. It may occur, for example, that the importer has information about the customs value of identical or similar imported goods which is not immediately available to the customs administration in the port of importation. On the other hand, the customs administration may have information about the customs value of identical or similar imported goods which is not readily available to the importer. A process of consultation between the two parties will enable information to be exchanged, subject to the requirements of commercial confidentiality, with a view to determining a proper basis of value for customs purposes.</p>
+<p class='l1'><b class='num'>3.</b> Articles 5 and 6 provide two bases for determining the customs value where it cannot be determined on the basis of the transaction value of the imported goods or of identical or similar imported goods. Under paragraph 1 of Article 5 the customs value is determined on the basis of the price at which the goods are sold in the condition as imported to an unrelated buyer in the country of importation. The importer also has the right to have goods which are further processed after importation valued under the provisions of Article 5 if the importer so requests. Under Article 6 the customs value is determined on the basis of the computed value. Both these methods present certain difficulties and because of this the importer is given the right, under the provisions of Article 4, to choose the order of application of the two methods.</p>
+<p class='l1'><b class='num'>4.</b> Article 7 sets out how to determine the customs value in cases where it cannot be determined under the provisions of any of the preceding Articles.</p><div class="links"></div></div>
+    <div class="col id"><div class="lab">Bahasa Indonesia (sederhana)</div><p class='l1'><b class='num'>1.</b> Dasar utama nilai pabean menurut Persetujuan ini adalah &quot;nilai transaksi&quot; seperti diatur dalam Pasal 1. Pasal 1 harus dibaca bersama Pasal 8. Pasal 8 mengatur penambahan pada harga yang sebenarnya dibayar atau yang seharusnya dibayar, yaitu untuk unsur-unsur tertentu yang dianggap bagian dari nilai pabean, yang ditanggung pembeli tetapi belum termasuk dalam harga barang impor. Pasal 8 juga mengatur bahwa &quot;imbalan&quot; dari pembeli kepada penjual yang tidak berbentuk uang, misalnya berupa barang atau jasa tertentu, ikut dimasukkan ke dalam nilai transaksi. Pasal 2 sampai Pasal 7 berisi metode lain untuk menentukan nilai pabean apabila nilai pabean tidak dapat ditentukan berdasarkan Pasal 1.</p>
+<p class='l1'><b class='num'>2.</b> Jika nilai pabean tidak dapat ditentukan berdasarkan Pasal 1, biasanya perlu ada konsultasi antara pabean dan importir untuk mencari dasar nilai menurut Pasal 2 atau Pasal 3. Misalnya, importir mungkin punya informasi tentang nilai pabean barang identik atau barang serupa yang belum dimiliki kantor pabean di pelabuhan. Sebaliknya, pabean mungkin punya informasi yang tidak dimiliki importir. Dengan konsultasi, kedua pihak dapat bertukar informasi, dengan tetap menjaga kerahasiaan dagang, agar dapat ditemukan dasar nilai pabean yang tepat.</p>
+<p class='l1'><b class='num'>3.</b> Pasal 5 dan Pasal 6 memberikan dua cara lain untuk menentukan nilai pabean, jika nilai tidak dapat ditentukan berdasarkan nilai transaksi barang itu sendiri atau nilai transaksi barang identik/serupa. Menurut Pasal 5 ayat 1, nilai pabean dihitung dari harga jual barang (dalam kondisi seperti saat diimpor) kepada pembeli yang tidak punya hubungan istimewa di negara pengimpor. Jika importir meminta, barang yang sudah diolah lebih lanjut setelah impor juga boleh dinilai berdasarkan Pasal 5. Menurut Pasal 6, nilai pabean dihitung berdasarkan nilai hasil perhitungan (computed value). Kedua metode ini sama-sama punya kesulitan, karena itu Pasal 4 memberi importir hak untuk memilih urutan penggunaan kedua metode tersebut.</p>
+<p class='l1'><b class='num'>4.</b> Pasal 7 mengatur cara menentukan nilai pabean apabila nilai pabean tidak dapat ditentukan dengan pasal-pasal sebelumnya.</p><div class="links"></div></div>
+  </div>
+</details>
+<details class="art k-intro" id="preamble">
+  <summary><span class="chev"></span><span class="t en">Preamble</span><span class="t id">Pembukaan</span></summary>
+  <div class="body">
+    <div class="col en"><div class="lab">English</div><p class='l0'>Members,</p>
+<p class='l0'>Having regard to the Multilateral Trade Negotiations;</p>
+<p class='l0'>Desiring to further the objectives of GATT 1994 and to secure additional benefits for the international trade of developing countries;</p>
+<p class='l0'>Recognizing the importance of the provisions of Article VII of GATT 1994 and desiring to elaborate rules for their application in order to provide greater uniformity and certainty in their implementation;</p>
+<p class='l0'>Recognizing the need for a fair, uniform and neutral system for the valuation of goods for customs purposes that precludes the use of arbitrary or fictitious customs values;</p>
+<p class='l0'>Recognizing that the basis for valuation of goods for customs purposes should, to the greatest extent possible, be the transaction value of the goods being valued;</p>
+<p class='l0'>Recognizing that customs value should be based on simple and equitable criteria consistent with commercial practices and that valuation procedures should be of general application without distinction between sources of supply;</p>
+<p class='l0'>Recognizing that valuation procedures should not be used to combat dumping;</p>
+<p class='l0'>Hereby agree as follows:</p><div class="links"></div></div>
+    <div class="col id"><div class="lab">Bahasa Indonesia (sederhana)</div><p class='l0'>Para Anggota,</p>
+<p class='l0'>Memperhatikan Perundingan Perdagangan Multilateral;</p>
+<p class='l0'>Ingin memajukan tujuan GATT 1994 dan memberi manfaat tambahan bagi perdagangan internasional negara-negara berkembang;</p>
+<p class='l0'>Menyadari pentingnya ketentuan Pasal VII GATT 1994 dan ingin menyusun aturan pelaksanaannya agar penerapannya lebih seragam dan lebih pasti;</p>
+<p class='l0'>Menyadari perlunya sistem penilaian pabean yang adil, seragam, dan netral, yang melarang penggunaan nilai pabean yang sewenang-wenang atau fiktif;</p>
+<p class='l0'>Menyadari bahwa dasar penilaian pabean sedapat mungkin adalah nilai transaksi dari barang yang dinilai;</p>
+<p class='l0'>Menyadari bahwa nilai pabean harus didasarkan pada kriteria yang sederhana dan adil, sesuai dengan praktik dagang, dan bahwa prosedur penilaian berlaku umum tanpa membedakan negara asal pemasok;</p>
+<p class='l0'>Menyadari bahwa prosedur penilaian pabean tidak boleh dipakai untuk melawan dumping;</p>
+<p class='l0'>Dengan ini menyepakati hal-hal berikut:</p><div class="links"></div></div>
+  </div>
+</details></div>
+</details>
+
+<details class="part k-art" id="p1" open>
+  <summary><span class="chev"></span><span class="t en">Part I — Rules on Customs Valuation</span><span class="t id">Bagian I — Aturan Penilaian Pabean</span><span class="cnt">17</span></summary>
+  <div class="arts">
+<details class="art k-art" id="a1" open>
+  <summary><span class="chev"></span><span class="t en">Article 1 — Transaction Value</span><span class="t id">Pasal 1 — Nilai Transaksi</span></summary>
+  <div class="body">
+    <div class="col en"><div class="lab">English</div><p class='l1'><b class='num'>1.</b> The customs value of imported goods shall be the transaction value, that is the price actually paid or payable for the goods when sold for export to the country of importation adjusted in accordance with the provisions of Article 8, provided:</p>
+<p class='l2'><b class='num'>(a)</b> that there are no restrictions as to the disposition or use of the goods by the buyer other than restrictions which:</p>
+<p class='l3'><b class='num'>(i)</b> are imposed or required by law or by the public authorities in the country of importation;</p>
+<p class='l3'><b class='num'>(ii)</b> limit the geographical area in which the goods may be resold; or</p>
+<p class='l3'><b class='num'>(iii)</b> do not substantially affect the value of the goods;</p>
+<p class='l2'><b class='num'>(b)</b> that the sale or price is not subject to some condition or consideration for which a value cannot be determined with respect to the goods being valued;</p>
+<p class='l2'><b class='num'>(c)</b> that no part of the proceeds of any subsequent resale, disposal or use of the goods by the buyer will accrue directly or indirectly to the seller, unless an appropriate adjustment can be made in accordance with the provisions of Article 8; and</p>
+<p class='l2'><b class='num'>(d)</b> that the buyer and seller are not related, or where the buyer and seller are related, that the transaction value is acceptable for customs purposes under the provisions of paragraph 2.</p>
+<p class='l1'><b class='num'>2.</b> <b class='num'>(a)</b> In determining whether the transaction value is acceptable for the purposes of paragraph 1, the fact that the buyer and the seller are related within the meaning of Article 15 shall not in itself be grounds for regarding the transaction value as unacceptable. In such case the circumstances surrounding the sale shall be examined and the transaction value shall be accepted provided that the relationship did not influence the price. If, in the light of information provided by the importer or otherwise, the customs administration has grounds for considering that the relationship influenced the price, it shall communicate its grounds to the importer and the importer shall be given a reasonable opportunity to respond. If the importer so requests, the communication of the grounds shall be in writing.</p>
+<p class='l2'><b class='num'>(b)</b> In a sale between related persons, the transaction value shall be accepted and the goods valued in accordance with the provisions of paragraph 1 whenever the importer demonstrates that such value closely approximates to one of the following occurring at or about the same time:</p>
+<p class='l3'><b class='num'>(i)</b> the transaction value in sales to unrelated buyers of identical or similar goods for export to the same country of importation;</p>
+<p class='l3'><b class='num'>(ii)</b> the customs value of identical or similar goods as determined under the provisions of Article 5;</p>
+<p class='l3'><b class='num'>(iii)</b> the customs value of identical or similar goods as determined under the provisions of Article 6;</p>
+<p class='l2c'>In applying the foregoing tests, due account shall be taken of demonstrated differences in commercial levels, quantity levels, the elements enumerated in Article 8 and costs incurred by the seller in sales in which the seller and the buyer are not related that are not incurred by the seller in sales in which the seller and the buyer are related.</p>
+<p class='l2'><b class='num'>(c)</b> The tests set forth in paragraph 2(b) are to be used at the initiative of the importer and only for comparison purposes. Substitute values may not be established under the provisions of paragraph 2(b).</p><div class="links"><a class='jump' href='#n1'>Interpretative note &rarr;</a></div></div>
+    <div class="col id"><div class="lab">Bahasa Indonesia (sederhana)</div><p class='l1'><b class='num'>1.</b> Nilai pabean barang impor adalah nilai transaksi, yaitu harga yang sebenarnya dibayar atau seharusnya dibayar untuk barang yang dijual untuk diekspor ke negara pengimpor, ditambah/disesuaikan menurut Pasal 8, dengan syarat:</p>
+<p class='l2'><b class='num'>(a)</b> tidak ada pembatasan bagi pembeli dalam memakai atau memperlakukan barang tersebut, kecuali pembatasan yang:</p>
+<p class='l3'><b class='num'>(i)</b> diwajibkan oleh undang-undang atau pemerintah di negara pengimpor;</p>
+<p class='l3'><b class='num'>(ii)</b> membatasi wilayah tempat barang boleh dijual kembali; atau</p>
+<p class='l3'><b class='num'>(iii)</b> tidak banyak memengaruhi nilai barang;</p>
+<p class='l2'><b class='num'>(b)</b> penjualan atau harganya tidak bergantung pada suatu syarat atau imbalan lain yang nilainya tidak dapat dihitung untuk barang yang dinilai;</p>
+<p class='l2'><b class='num'>(c)</b> tidak ada bagian dari hasil penjualan kembali, pengalihan, atau pemakaian barang oleh pembeli yang mengalir kembali kepada penjual, baik langsung maupun tidak langsung, kecuali jika jumlahnya dapat ditambahkan sesuai Pasal 8; dan</p>
+<p class='l2'><b class='num'>(d)</b> pembeli dan penjual tidak mempunyai hubungan istimewa, atau jika mempunyai hubungan istimewa, nilai transaksinya tetap dapat diterima menurut ayat 2.</p>
+<p class='l1'><b class='num'>2.</b> <b class='num'>(a)</b> Hubungan istimewa antara pembeli dan penjual (sesuai Pasal 15) tidak otomatis membuat nilai transaksi ditolak. Pabean harus memeriksa keadaan di sekitar penjualan itu, dan nilai transaksi tetap diterima jika hubungan istimewa tersebut tidak memengaruhi harga. Jika berdasarkan informasi dari importir atau sumber lain pabean punya alasan untuk menduga bahwa hubungan istimewa memengaruhi harga, pabean wajib memberitahukan alasannya kepada importir dan memberi kesempatan yang wajar kepada importir untuk menanggapi. Jika importir meminta, alasan itu harus diberikan secara tertulis.</p>
+<p class='l2'><b class='num'>(b)</b> Dalam penjualan antara pihak yang punya hubungan istimewa, nilai transaksi diterima jika importir dapat membuktikan bahwa nilainya sangat mendekati salah satu nilai berikut, pada waktu yang sama atau hampir sama:</p>
+<p class='l3'><b class='num'>(i)</b> nilai transaksi penjualan barang identik atau serupa kepada pembeli yang tidak punya hubungan istimewa, untuk diekspor ke negara pengimpor yang sama;</p>
+<p class='l3'><b class='num'>(ii)</b> nilai pabean barang identik atau serupa yang ditetapkan menurut Pasal 5;</p>
+<p class='l3'><b class='num'>(iii)</b> nilai pabean barang identik atau serupa yang ditetapkan menurut Pasal 6.</p>
+<p class='l2c'>Dalam melakukan uji pembanding di atas, perlu diperhitungkan perbedaan yang terbukti dalam hal tingkat perdagangan, jumlah barang, unsur-unsur dalam Pasal 8, dan biaya yang ditanggung penjual dalam penjualan ke pihak yang tidak berhubungan tetapi tidak ditanggung dalam penjualan ke pihak yang berhubungan.</p>
+<p class='l2'><b class='num'>(c)</b> Uji pembanding pada ayat 2(b) hanya dipakai atas inisiatif importir dan hanya sebagai pembanding. Ayat 2(b) tidak boleh dipakai untuk menetapkan nilai pengganti.</p><div class="links"><a class='jump' href='#n1'>Catatan interpretatif &rarr;</a></div></div>
+  </div>
+</details>
+<details class="art k-art" id="a2">
+  <summary><span class="chev"></span><span class="t en">Article 2 — Transaction Value of Identical Goods</span><span class="t id">Pasal 2 — Nilai Transaksi Barang Identik</span></summary>
+  <div class="body">
+    <div class="col en"><div class="lab">English</div><p class='l1'><b class='num'>1.</b> <b class='num'>(a)</b> If the customs value of the imported goods cannot be determined under the provisions of Article 1, the customs value shall be the transaction value of identical goods sold for export to the same country of importation and exported at or about the same time as the goods being valued.</p>
+<p class='l2'><b class='num'>(b)</b> In applying this Article, the transaction value of identical goods in a sale at the same commercial level and in substantially the same quantity as the goods being valued shall be used to determine the customs value. Where no such sale is found, the transaction value of identical goods sold at a different commercial level and/or in different quantities, adjusted to take account of differences attributable to commercial level and/or to quantity, shall be used, provided that such adjustments can be made on the basis of demonstrated evidence which clearly establishes the reasonableness and accuracy of the adjustment, whether the adjustment leads to an increase or a decrease in the value.</p>
+<p class='l1'><b class='num'>2.</b> Where the costs and charges referred to in paragraph 2 of Article 8 are included in the transaction value, an adjustment shall be made to take account of significant differences in such costs and charges between the imported goods and the identical goods in question arising from differences in distances and modes of transport.</p>
+<p class='l1'><b class='num'>3.</b> If, in applying this Article, more than one transaction value of identical goods is found, the lowest such value shall be used to determine the customs value of the imported goods.</p><div class="links"><a class='jump' href='#n2'>Interpretative note &rarr;</a></div></div>
+    <div class="col id"><div class="lab">Bahasa Indonesia (sederhana)</div><p class='l1'><b class='num'>1.</b> <b class='num'>(a)</b> Jika nilai pabean tidak dapat ditentukan berdasarkan Pasal 1, nilai pabean adalah nilai transaksi barang identik yang dijual untuk diekspor ke negara pengimpor yang sama dan diekspor pada waktu yang sama atau hampir sama dengan barang yang dinilai.</p>
+<p class='l2'><b class='num'>(b)</b> Yang dipakai terlebih dahulu adalah nilai transaksi barang identik pada tingkat perdagangan yang sama dan dengan jumlah yang kurang lebih sama. Jika tidak ada, boleh dipakai nilai transaksi barang identik pada tingkat perdagangan berbeda dan/atau jumlah berbeda, setelah disesuaikan untuk perbedaan tersebut, asalkan penyesuaian itu didukung bukti yang jelas bahwa penyesuaiannya wajar dan akurat, baik penyesuaian itu menaikkan maupun menurunkan nilai.</p>
+<p class='l1'><b class='num'>2.</b> Jika biaya-biaya dalam Pasal 8 ayat 2 (ongkos angkut, bongkar muat, asuransi) termasuk dalam nilai transaksi, perlu dilakukan penyesuaian untuk perbedaan biaya yang cukup besar antara barang impor dan barang identik pembanding, akibat perbedaan jarak dan moda angkutan.</p>
+<p class='l1'><b class='num'>3.</b> Jika ditemukan lebih dari satu nilai transaksi barang identik, yang dipakai adalah nilai yang paling rendah.</p><div class="links"><a class='jump' href='#n2'>Catatan interpretatif &rarr;</a></div></div>
+  </div>
+</details>
+<details class="art k-art" id="a3">
+  <summary><span class="chev"></span><span class="t en">Article 3 — Transaction Value of Similar Goods</span><span class="t id">Pasal 3 — Nilai Transaksi Barang Serupa</span></summary>
+  <div class="body">
+    <div class="col en"><div class="lab">English</div><p class='l1'><b class='num'>1.</b> <b class='num'>(a)</b> If the customs value of the imported goods cannot be determined under the provisions of Articles 1 and 2, the customs value shall be the transaction value of similar goods sold for export to the same country of importation and exported at or about the same time as the goods being valued.</p>
+<p class='l2'><b class='num'>(b)</b> In applying this Article, the transaction value of similar goods in a sale at the same commercial level and in substantially the same quantity as the goods being valued shall be used to determine the customs value. Where no such sale is found, the transaction value of similar goods sold at a different commercial level and/or in different quantities, adjusted to take account of differences attributable to commercial level and/or to quantity, shall be used, provided that such adjustments can be made on the basis of demonstrated evidence which clearly establishes the reasonableness and accuracy of the adjustment, whether the adjustment leads to an increase or a decrease in the value.</p>
+<p class='l1'><b class='num'>2.</b> Where the costs and charges referred to in paragraph 2 of Article 8 are included in the transaction value, an adjustment shall be made to take account of significant differences in such costs and charges between the imported goods and the similar goods in question arising from differences in distances and modes of transport.</p>
+<p class='l1'><b class='num'>3.</b> If, in applying this Article, more than one transaction value of similar goods is found, the lowest such value shall be used to determine the customs value of the imported goods.</p><div class="links"><a class='jump' href='#n3'>Interpretative note &rarr;</a></div></div>
+    <div class="col id"><div class="lab">Bahasa Indonesia (sederhana)</div><p class='l1'><b class='num'>1.</b> <b class='num'>(a)</b> Jika nilai pabean tidak dapat ditentukan berdasarkan Pasal 1 dan Pasal 2, nilai pabean adalah nilai transaksi barang serupa yang dijual untuk diekspor ke negara pengimpor yang sama dan diekspor pada waktu yang sama atau hampir sama dengan barang yang dinilai.</p>
+<p class='l2'><b class='num'>(b)</b> Yang dipakai terlebih dahulu adalah nilai transaksi barang serupa pada tingkat perdagangan yang sama dan dengan jumlah yang kurang lebih sama. Jika tidak ada, boleh dipakai nilai transaksi barang serupa pada tingkat perdagangan berbeda dan/atau jumlah berbeda, setelah disesuaikan untuk perbedaan tersebut, asalkan penyesuaian itu didukung bukti yang jelas bahwa penyesuaiannya wajar dan akurat, baik menaikkan maupun menurunkan nilai.</p>
+<p class='l1'><b class='num'>2.</b> Jika biaya-biaya dalam Pasal 8 ayat 2 termasuk dalam nilai transaksi, perlu dilakukan penyesuaian untuk perbedaan biaya yang cukup besar antara barang impor dan barang serupa pembanding, akibat perbedaan jarak dan moda angkutan.</p>
+<p class='l1'><b class='num'>3.</b> Jika ditemukan lebih dari satu nilai transaksi barang serupa, yang dipakai adalah nilai yang paling rendah.</p><div class="links"><a class='jump' href='#n3'>Catatan interpretatif &rarr;</a></div></div>
+  </div>
+</details>
+<details class="art k-art" id="a4">
+  <summary><span class="chev"></span><span class="t en">Article 4 — Order of Application of Articles 5 and 6</span><span class="t id">Pasal 4 — Urutan Penggunaan Pasal 5 dan Pasal 6</span></summary>
+  <div class="body">
+    <div class="col en"><div class="lab">English</div><p class='l0'>If the customs value of the imported goods cannot be determined under the provisions of Articles 1, 2 and 3, the customs value shall be determined under the provisions of Article 5 or, when the customs value cannot be determined under that Article, under the provisions of Article 6 except that, at the request of the importer, the order of application of Articles 5 and 6 shall be reversed.</p><div class="links"></div></div>
+    <div class="col id"><div class="lab">Bahasa Indonesia (sederhana)</div><p class='l0'>Jika nilai pabean tidak dapat ditentukan berdasarkan Pasal 1, 2, dan 3, nilai pabean ditentukan berdasarkan Pasal 5. Jika dengan Pasal 5 pun tidak bisa, dipakai Pasal 6. Namun, jika importir meminta, urutan Pasal 5 dan Pasal 6 boleh dibalik (Pasal 6 dulu, baru Pasal 5).</p><div class="links"></div></div>
+  </div>
+</details>
+<details class="art k-art" id="a5">
+  <summary><span class="chev"></span><span class="t en">Article 5 — Deductive Value</span><span class="t id">Pasal 5 — Nilai Deduksi</span></summary>
+  <div class="body">
+    <div class="col en"><div class="lab">English</div><p class='l1'><b class='num'>1.</b> <b class='num'>(a)</b> If the imported goods or identical or similar imported goods are sold in the country of importation in the condition as imported, the customs value of the imported goods under the provisions of this Article shall be based on the unit price at which the imported goods or identical or similar imported goods are so sold in the greatest aggregate quantity, at or about the time of the importation of the goods being valued, to persons who are not related to the persons from whom they buy such goods, subject to deductions for the following:</p>
+<p class='l3'><b class='num'>(i)</b> either the commissions usually paid or agreed to be paid or the additions usually made for profit and general expenses in connection with sales in such country of imported goods of the same class or kind;</p>
+<p class='l3'><b class='num'>(ii)</b> the usual costs of transport and insurance and associated costs incurred within the country of importation;</p>
+<p class='l3'><b class='num'>(iii)</b> where appropriate, the costs and charges referred to in paragraph 2 of Article 8; and</p>
+<p class='l3'><b class='num'>(iv)</b> the customs duties and other national taxes payable in the country of importation by reason of the importation or sale of the goods.</p>
+<p class='l2'><b class='num'>(b)</b> If neither the imported goods nor identical nor similar imported goods are sold at or about the time of importation of the goods being valued, the customs value shall, subject otherwise to the provisions of paragraph 1(a), be based on the unit price at which the imported goods or identical or similar imported goods are sold in the country of importation in the condition as imported at the earliest date after the importation of the goods being valued but before the expiration of 90 days after such importation.</p>
+<p class='l1'><b class='num'>2.</b> If neither the imported goods nor identical nor similar imported goods are sold in the country of importation in the condition as imported, then, if the importer so requests, the customs value shall be based on the unit price at which the imported goods, after further processing, are sold in the greatest aggregate quantity to persons in the country of importation who are not related to the persons from whom they buy such goods, due allowance being made for the value added by such processing and the deductions provided for in paragraph 1(a).</p><div class="links"><a class='jump' href='#n5'>Interpretative note &rarr;</a></div></div>
+    <div class="col id"><div class="lab">Bahasa Indonesia (sederhana)</div><p class='l1'><b class='num'>1.</b> <b class='num'>(a)</b> Jika barang impor, atau barang identik/serupa yang diimpor, dijual di negara pengimpor dalam kondisi seperti saat diimpor, nilai pabean dihitung dari harga satuan dengan jumlah penjualan terbanyak, pada waktu yang sama atau hampir sama dengan waktu impor, kepada pembeli yang tidak punya hubungan istimewa dengan penjualnya. Dari harga itu dikurangi:</p>
+<p class='l3'><b class='num'>(i)</b> komisi yang biasa dibayar atau disepakati, ATAU tambahan untuk keuntungan dan biaya umum yang biasa berlaku dalam penjualan barang impor dari golongan atau jenis yang sama di negara tersebut;</p>
+<p class='l3'><b class='num'>(ii)</b> biaya angkut, asuransi, dan biaya terkait yang biasa dikeluarkan di dalam negara pengimpor;</p>
+<p class='l3'><b class='num'>(iii)</b> jika relevan, biaya-biaya dalam Pasal 8 ayat 2; dan</p>
+<p class='l3'><b class='num'>(iv)</b> bea masuk dan pajak dalam negeri lainnya yang terutang karena impor atau penjualan barang tersebut.</p>
+<p class='l2'><b class='num'>(b)</b> Jika tidak ada penjualan pada waktu yang sama atau hampir sama dengan waktu impor, nilai pabean (dengan tetap memakai aturan pada huruf a) dihitung dari harga satuan penjualan paling awal setelah impor, tetapi sebelum lewat 90 hari sejak tanggal impor.</p>
+<p class='l1'><b class='num'>2.</b> Jika barang impor atau barang identik/serupa tidak dijual dalam kondisi seperti saat diimpor, maka atas permintaan importir, nilai pabean dapat dihitung dari harga satuan barang setelah diolah lebih lanjut, dengan jumlah penjualan terbanyak, kepada pembeli yang tidak punya hubungan istimewa. Harga itu dikurangi nilai tambah dari pengolahan dan dikurangi pula unsur-unsur pada ayat 1(a).</p><div class="links"><a class='jump' href='#n5'>Catatan interpretatif &rarr;</a></div></div>
+  </div>
+</details>
+<details class="art k-art" id="a6">
+  <summary><span class="chev"></span><span class="t en">Article 6 — Computed Value</span><span class="t id">Pasal 6 — Nilai Hasil Perhitungan (Computed Value)</span></summary>
+  <div class="body">
+    <div class="col en"><div class="lab">English</div><p class='l1'><b class='num'>1.</b> The customs value of imported goods under the provisions of this Article shall be based on a computed value. Computed value shall consist of the sum of:</p>
+<p class='l2'><b class='num'>(a)</b> the cost or value of materials and fabrication or other processing employed in producing the imported goods;</p>
+<p class='l2'><b class='num'>(b)</b> an amount for profit and general expenses equal to that usually reflected in sales of goods of the same class or kind as the goods being valued which are made by producers in the country of exportation for export to the country of importation;</p>
+<p class='l2'><b class='num'>(c)</b> the cost or value of all other expenses necessary to reflect the valuation option chosen by the Member under paragraph 2 of Article 8.</p>
+<p class='l1'><b class='num'>2.</b> No Member may require or compel any person not resident in its own territory to produce for examination, or to allow access to, any account or other record for the purposes of determining a computed value. However, information supplied by the producer of the goods for the purposes of determining the customs value under the provisions of this Article may be verified in another country by the authorities of the country of importation with the agreement of the producer and provided they give sufficient advance notice to the government of the country in question and the latter does not object to the investigation.</p><div class="links"><a class='jump' href='#n6'>Interpretative note &rarr;</a></div></div>
+    <div class="col id"><div class="lab">Bahasa Indonesia (sederhana)</div><p class='l1'><b class='num'>1.</b> Menurut pasal ini, nilai pabean didasarkan pada nilai hasil perhitungan. Nilai ini adalah jumlah dari:</p>
+<p class='l2'><b class='num'>(a)</b> biaya atau nilai bahan baku dan biaya pembuatan atau pengolahan lain untuk memproduksi barang impor;</p>
+<p class='l2'><b class='num'>(b)</b> jumlah untuk keuntungan dan biaya umum, sebesar yang biasa berlaku dalam penjualan barang dari golongan atau jenis yang sama oleh produsen di negara pengekspor untuk diekspor ke negara pengimpor;</p>
+<p class='l2'><b class='num'>(c)</b> biaya atau nilai semua pengeluaran lain yang diperlukan sesuai pilihan negara anggota menurut Pasal 8 ayat 2 (misalnya ongkos angkut dan asuransi sampai pelabuhan impor).</p>
+<p class='l1'><b class='num'>2.</b> Tidak ada negara anggota yang boleh mewajibkan orang yang tidak tinggal di wilayahnya untuk menyerahkan atau membuka pembukuan atau catatannya demi menghitung nilai ini. Namun, informasi yang diberikan produsen boleh diperiksa (diverifikasi) di negara lain oleh otoritas negara pengimpor, asalkan produsen setuju, pemerintah negara tersebut diberi tahu cukup lama sebelumnya, dan pemerintah itu tidak keberatan.</p><div class="links"><a class='jump' href='#n6'>Catatan interpretatif &rarr;</a></div></div>
+  </div>
+</details>
+<details class="art k-art" id="a7">
+  <summary><span class="chev"></span><span class="t en">Article 7 — Fall-back Method</span><span class="t id">Pasal 7 — Metode Pengulangan (Fall-back)</span></summary>
+  <div class="body">
+    <div class="col en"><div class="lab">English</div><p class='l1'><b class='num'>1.</b> If the customs value of the imported goods cannot be determined under the provisions of Articles 1 through 6, inclusive, the customs value shall be determined using reasonable means consistent with the principles and general provisions of this Agreement and of Article VII of GATT 1994 and on the basis of data available in the country of importation.</p>
+<p class='l1'><b class='num'>2.</b> No customs value shall be determined under the provisions of this Article on the basis of:</p>
+<p class='l2'><b class='num'>(a)</b> the selling price in the country of importation of goods produced in such country;</p>
+<p class='l2'><b class='num'>(b)</b> a system which provides for the acceptance for customs purposes of the higher of two alternative values;</p>
+<p class='l2'><b class='num'>(c)</b> the price of goods on the domestic market of the country of exportation;</p>
+<p class='l2'><b class='num'>(d)</b> the cost of production other than computed values which have been determined for identical or similar goods in accordance with the provisions of Article 6;</p>
+<p class='l2'><b class='num'>(e)</b> the price of the goods for export to a country other than the country of importation;</p>
+<p class='l2'><b class='num'>(f)</b> minimum customs values; or</p>
+<p class='l2'><b class='num'>(g)</b> arbitrary or fictitious values.</p>
+<p class='l1'><b class='num'>3.</b> If the importer so requests, the importer shall be informed in writing of the customs value determined under the provisions of this Article and the method used to determine such value.</p><div class="links"><a class='jump' href='#n7'>Interpretative note &rarr;</a></div></div>
+    <div class="col id"><div class="lab">Bahasa Indonesia (sederhana)</div><p class='l1'><b class='num'>1.</b> Jika nilai pabean tidak dapat ditentukan dengan Pasal 1 sampai Pasal 6, nilai pabean ditentukan dengan cara yang wajar, yang sesuai dengan prinsip dan ketentuan umum Persetujuan ini serta Pasal VII GATT 1994, berdasarkan data yang tersedia di negara pengimpor.</p>
+<p class='l1'><b class='num'>2.</b> Dalam pasal ini, nilai pabean TIDAK BOLEH ditetapkan berdasarkan:</p>
+<p class='l2'><b class='num'>(a)</b> harga jual di negara pengimpor untuk barang yang diproduksi di negara itu sendiri;</p>
+<p class='l2'><b class='num'>(b)</b> sistem yang memilih nilai tertinggi dari dua nilai alternatif;</p>
+<p class='l2'><b class='num'>(c)</b> harga barang di pasar dalam negeri negara pengekspor;</p>
+<p class='l2'><b class='num'>(d)</b> biaya produksi, selain nilai hasil perhitungan yang sudah ditetapkan untuk barang identik/serupa menurut Pasal 6;</p>
+<p class='l2'><b class='num'>(e)</b> harga ekspor barang ke negara lain selain negara pengimpor;</p>
+<p class='l2'><b class='num'>(f)</b> nilai pabean minimum; atau</p>
+<p class='l2'><b class='num'>(g)</b> nilai yang sewenang-wenang atau fiktif.</p>
+<p class='l1'><b class='num'>3.</b> Jika importir meminta, pabean wajib memberi tahu secara tertulis nilai pabean yang ditetapkan menurut pasal ini dan metode yang digunakan.</p><div class="links"><a class='jump' href='#n7'>Catatan interpretatif &rarr;</a></div></div>
+  </div>
+</details>
+<details class="art k-art" id="a8">
+  <summary><span class="chev"></span><span class="t en">Article 8 — Adjustments to the Price</span><span class="t id">Pasal 8 — Penambahan (Penyesuaian) Harga</span></summary>
+  <div class="body">
+    <div class="col en"><div class="lab">English</div><p class='l1'><b class='num'>1.</b> In determining the customs value under the provisions of Article 1, there shall be added to the price actually paid or payable for the imported goods:</p>
+<p class='l2'><b class='num'>(a)</b> the following, to the extent that they are incurred by the buyer but are not included in the price actually paid or payable for the goods:</p>
+<p class='l3'><b class='num'>(i)</b> commissions and brokerage, except buying commissions;</p>
+<p class='l3'><b class='num'>(ii)</b> the cost of containers which are treated as being one for customs purposes with the goods in question;</p>
+<p class='l3'><b class='num'>(iii)</b> the cost of packing whether for labour or materials;</p>
+<p class='l2'><b class='num'>(b)</b> the value, apportioned as appropriate, of the following goods and services where supplied directly or indirectly by the buyer free of charge or at reduced cost for use in connection with the production and sale for export of the imported goods, to the extent that such value has not been included in the price actually paid or payable:</p>
+<p class='l3'><b class='num'>(i)</b> materials, components, parts and similar items incorporated in the imported goods;</p>
+<p class='l3'><b class='num'>(ii)</b> tools, dies, moulds and similar items used in the production of the imported goods;</p>
+<p class='l3'><b class='num'>(iii)</b> materials consumed in the production of the imported goods;</p>
+<p class='l3'><b class='num'>(iv)</b> engineering, development, artwork, design work, and plans and sketches, undertaken elsewhere than in the country of importation and necessary for the production of the imported goods;</p>
+<p class='l2'><b class='num'>(c)</b> royalties and licence fees related to the goods being valued that the buyer must pay, either directly or indirectly, as a condition of sale of the goods being valued, to the extent that such royalties and fees are not included in the price actually paid or payable;</p>
+<p class='l2'><b class='num'>(d)</b> the value of any part of the proceeds of any subsequent resale, disposal or use of the imported goods that accrues directly or indirectly to the seller.</p>
+<p class='l1'><b class='num'>2.</b> In framing its legislation, each Member shall provide for the inclusion in or the exclusion from the customs value, in whole or in part, of the following:</p>
+<p class='l2'><b class='num'>(a)</b> the cost of transport of the imported goods to the port or place of importation;</p>
+<p class='l2'><b class='num'>(b)</b> loading, unloading and handling charges associated with the transport of the imported goods to the port or place of importation; and</p>
+<p class='l2'><b class='num'>(c)</b> the cost of insurance.</p>
+<p class='l1'><b class='num'>3.</b> Additions to the price actually paid or payable shall be made under this Article only on the basis of objective and quantifiable data.</p>
+<p class='l1'><b class='num'>4.</b> No additions shall be made to the price actually paid or payable in determining the customs value except as provided in this Article.</p><div class="links"><a class='jump' href='#n8'>Interpretative note &rarr;</a></div></div>
+    <div class="col id"><div class="lab">Bahasa Indonesia (sederhana)</div><p class='l1'><b class='num'>1.</b> Dalam menentukan nilai pabean berdasarkan Pasal 1, harga yang sebenarnya dibayar atau seharusnya dibayar harus DITAMBAH dengan:</p>
+<p class='l2'><b class='num'>(a)</b> biaya berikut, sepanjang ditanggung pembeli tetapi belum termasuk dalam harga barang:</p>
+<p class='l3'><b class='num'>(i)</b> komisi dan jasa perantara (brokerage), kecuali komisi pembelian (buying commission);</p>
+<p class='l3'><b class='num'>(ii)</b> biaya kemasan/kontainer yang dianggap satu kesatuan dengan barang untuk keperluan pabean;</p>
+<p class='l3'><b class='num'>(iii)</b> biaya pengepakan, baik upah maupun bahannya;</p>
+<p class='l2'><b class='num'>(b)</b> nilai barang dan jasa berikut (dibagi secara wajar), jika diberikan oleh pembeli secara cuma-cuma atau dengan harga lebih murah untuk produksi dan penjualan ekspor barang impor, sepanjang belum termasuk dalam harga:</p>
+<p class='l3'><b class='num'>(i)</b> bahan, komponen, suku cadang, dan sejenisnya yang menyatu dalam barang impor;</p>
+<p class='l3'><b class='num'>(ii)</b> perkakas, cetakan (dies, moulds), dan sejenisnya yang dipakai untuk memproduksi barang impor;</p>
+<p class='l3'><b class='num'>(iii)</b> bahan yang habis terpakai dalam produksi barang impor;</p>
+<p class='l3'><b class='num'>(iv)</b> rekayasa teknik, pengembangan, karya seni, desain, rencana, dan sketsa yang dikerjakan di luar negara pengimpor dan diperlukan untuk produksi barang impor;</p>
+<p class='l2'><b class='num'>(c)</b> royalti dan biaya lisensi yang terkait dengan barang yang dinilai, yang wajib dibayar pembeli (langsung atau tidak langsung) sebagai syarat penjualan barang tersebut, sepanjang belum termasuk dalam harga;</p>
+<p class='l2'><b class='num'>(d)</b> nilai bagian dari hasil penjualan kembali, pengalihan, atau pemakaian barang impor yang mengalir kembali kepada penjual, baik langsung maupun tidak langsung.</p>
+<p class='l1'><b class='num'>2.</b> Dalam menyusun peraturan nasionalnya, setiap negara anggota harus menentukan apakah biaya berikut dimasukkan atau tidak dimasukkan ke dalam nilai pabean, seluruhnya atau sebagian:</p>
+<p class='l2'><b class='num'>(a)</b> ongkos angkut barang sampai pelabuhan atau tempat impor;</p>
+<p class='l2'><b class='num'>(b)</b> biaya muat, bongkar, dan penanganan yang terkait dengan pengangkutan barang sampai pelabuhan atau tempat impor; dan</p>
+<p class='l2'><b class='num'>(c)</b> biaya asuransi.</p>
+<p class='l1'><b class='num'>3.</b> Penambahan pada harga menurut pasal ini hanya boleh dilakukan berdasarkan data yang objektif dan dapat dihitung.</p>
+<p class='l1'><b class='num'>4.</b> Tidak boleh ada penambahan lain pada harga, selain yang diatur dalam pasal ini.</p><div class="links"><a class='jump' href='#n8'>Catatan interpretatif &rarr;</a></div></div>
+  </div>
+</details>
+<details class="art k-art" id="a9">
+  <summary><span class="chev"></span><span class="t en">Article 9 — Currency Conversion</span><span class="t id">Pasal 9 — Konversi Mata Uang</span></summary>
+  <div class="body">
+    <div class="col en"><div class="lab">English</div><p class='l1'><b class='num'>1.</b> Where the conversion of currency is necessary for the determination of the customs value, the rate of exchange to be used shall be that duly published by the competent authorities of the country of importation concerned and shall reflect as effectively as possible, in respect of the period covered by each such document of publication, the current value of such currency in commercial transactions in terms of the currency of the country of importation.</p>
+<p class='l1'><b class='num'>2.</b> The conversion rate to be used shall be that in effect at the time of exportation or the time of importation, as provided by each Member.</p><div class="links"><a class='jump' href='#n9'>Interpretative note &rarr;</a></div></div>
+    <div class="col id"><div class="lab">Bahasa Indonesia (sederhana)</div><p class='l1'><b class='num'>1.</b> Jika untuk menentukan nilai pabean perlu konversi mata uang, kurs yang dipakai adalah kurs yang resmi diumumkan oleh otoritas berwenang di negara pengimpor. Kurs itu harus sedapat mungkin mencerminkan nilai mata uang tersebut dalam transaksi dagang pada periode yang bersangkutan.</p>
+<p class='l1'><b class='num'>2.</b> Kurs yang dipakai adalah kurs yang berlaku pada saat ekspor atau saat impor, sesuai ketentuan masing-masing negara anggota.</p><div class="links"><a class='jump' href='#n9'>Catatan interpretatif &rarr;</a></div></div>
+  </div>
+</details>
+<details class="art k-art" id="a10">
+  <summary><span class="chev"></span><span class="t en">Article 10 — Confidentiality</span><span class="t id">Pasal 10 — Kerahasiaan</span></summary>
+  <div class="body">
+    <div class="col en"><div class="lab">English</div><p class='l0'>All information which is by nature confidential or which is provided on a confidential basis for the purposes of customs valuation shall be treated as strictly confidential by the authorities concerned who shall not disclose it without the specific permission of the person or government providing such information, except to the extent that it may be required to be disclosed in the context of judicial proceedings.</p><div class="links"></div></div>
+    <div class="col id"><div class="lab">Bahasa Indonesia (sederhana)</div><p class='l0'>Semua informasi yang sifatnya rahasia, atau yang diberikan secara rahasia untuk keperluan penilaian pabean, wajib dijaga kerahasiaannya oleh otoritas terkait. Informasi itu tidak boleh dibuka tanpa izin khusus dari orang atau pemerintah yang memberikannya, kecuali jika harus dibuka dalam proses pengadilan.</p><div class="links"></div></div>
+  </div>
+</details>
+<details class="art k-art" id="a11">
+  <summary><span class="chev"></span><span class="t en">Article 11 — Right of Appeal</span><span class="t id">Pasal 11 — Hak Mengajukan Banding</span></summary>
+  <div class="body">
+    <div class="col en"><div class="lab">English</div><p class='l1'><b class='num'>1.</b> The legislation of each Member shall provide in regard to a determination of customs value for the right of appeal, without penalty, by the importer or any other person liable for the payment of the duty.</p>
+<p class='l1'><b class='num'>2.</b> An initial right of appeal without penalty may be to an authority within the customs administration or to an independent body, but the legislation of each Member shall provide for the right of appeal without penalty to a judicial authority.</p>
+<p class='l1'><b class='num'>3.</b> Notice of the decision on appeal shall be given to the appellant and the reasons for such decision shall be provided in writing. The appellant shall also be informed of any rights of further appeal.</p><div class="links"><a class='jump' href='#n11'>Interpretative note &rarr;</a></div></div>
+    <div class="col id"><div class="lab">Bahasa Indonesia (sederhana)</div><p class='l1'><b class='num'>1.</b> Peraturan setiap negara anggota wajib memberi hak kepada importir atau orang lain yang wajib membayar bea untuk mengajukan keberatan/banding atas penetapan nilai pabean, tanpa dikenai sanksi.</p>
+<p class='l1'><b class='num'>2.</b> Upaya hukum pertama boleh diajukan ke instansi di dalam pabean atau ke lembaga independen, tetapi peraturan negara anggota wajib menyediakan hak banding tanpa sanksi ke lembaga peradilan.</p>
+<p class='l1'><b class='num'>3.</b> Putusan banding harus diberitahukan kepada pemohon, dengan alasan yang tertulis. Pemohon juga harus diberi tahu jika masih ada upaya hukum lanjutan.</p><div class="links"><a class='jump' href='#n11'>Catatan interpretatif &rarr;</a></div></div>
+  </div>
+</details>
+<details class="art k-art" id="a12">
+  <summary><span class="chev"></span><span class="t en">Article 12 — Publication</span><span class="t id">Pasal 12 — Publikasi</span></summary>
+  <div class="body">
+    <div class="col en"><div class="lab">English</div><p class='l0'>Laws, regulations, judicial decisions and administrative rulings of general application giving effect to this Agreement shall be published in conformity with Article X of GATT 1994 by the country of importation concerned.</p><div class="links"></div></div>
+    <div class="col id"><div class="lab">Bahasa Indonesia (sederhana)</div><p class='l0'>Undang-undang, peraturan, putusan pengadilan, dan keputusan administratif yang berlaku umum untuk melaksanakan Persetujuan ini wajib diumumkan oleh negara pengimpor sesuai Pasal X GATT 1994.</p><div class="links"></div></div>
+  </div>
+</details>
+<details class="art k-art" id="a13">
+  <summary><span class="chev"></span><span class="t en">Article 13 — Release of Goods Pending Final Value</span><span class="t id">Pasal 13 — Pengeluaran Barang Sebelum Nilai Final Ditetapkan</span></summary>
+  <div class="body">
+    <div class="col en"><div class="lab">English</div><p class='l0'>If, in the course of determining the customs value of imported goods, it becomes necessary to delay the final determination of such customs value, the importer of the goods shall nevertheless be able to withdraw them from customs if, where so required, the importer provides sufficient guarantee in the form of a surety, a deposit or some other appropriate instrument, covering the ultimate payment of customs duties for which the goods may be liable. The legislation of each Member shall make provisions for such circumstances.</p><div class="links"></div></div>
+    <div class="col id"><div class="lab">Bahasa Indonesia (sederhana)</div><p class='l0'>Jika penetapan akhir nilai pabean perlu ditunda, importir tetap boleh mengeluarkan barangnya dari kawasan pabean, asalkan (jika diminta) importir menyerahkan jaminan yang cukup, misalnya jaminan bank/asuransi (surety), uang tunai (deposit), atau bentuk lain yang sesuai, untuk menutup bea yang mungkin terutang nantinya. Setiap negara anggota wajib mengatur hal ini dalam peraturannya.</p><div class="links"></div></div>
+  </div>
+</details>
+<details class="art k-art" id="a14">
+  <summary><span class="chev"></span><span class="t en">Article 14 — Status of the Annexes</span><span class="t id">Pasal 14 — Kedudukan Lampiran</span></summary>
+  <div class="body">
+    <div class="col en"><div class="lab">English</div><p class='l0'>The notes at Annex I to this Agreement form an integral part of this Agreement and the Articles of this Agreement are to be read and applied in conjunction with their respective notes. Annexes II and III also form an integral part of this Agreement.</p><div class="links"></div></div>
+    <div class="col id"><div class="lab">Bahasa Indonesia (sederhana)</div><p class='l0'>Catatan dalam Lampiran I adalah bagian yang tidak terpisahkan dari Persetujuan ini. Setiap pasal harus dibaca dan diterapkan bersama catatannya masing-masing. Lampiran II dan III juga merupakan bagian yang tidak terpisahkan dari Persetujuan ini.</p><div class="links"></div></div>
+  </div>
+</details>
+<details class="art k-art" id="a15">
+  <summary><span class="chev"></span><span class="t en">Article 15 — Definitions</span><span class="t id">Pasal 15 — Definisi</span></summary>
+  <div class="body">
+    <div class="col en"><div class="lab">English</div><p class='l1'><b class='num'>1.</b> In this Agreement:</p>
+<p class='l2'><b class='num'>(a)</b> &quot;customs value of imported goods&quot; means the value of goods for the purposes of levying ad valorem duties of customs on imported goods;</p>
+<p class='l2'><b class='num'>(b)</b> &quot;country of importation&quot; means country or customs territory of importation; and</p>
+<p class='l2'><b class='num'>(c)</b> &quot;produced&quot; includes grown, manufactured and mined.</p>
+<p class='l1'><b class='num'>2.</b> In this Agreement:</p>
+<p class='l2'><b class='num'>(a)</b> &quot;identical goods&quot; means goods which are the same in all respects, including physical characteristics, quality and reputation. Minor differences in appearance would not preclude goods otherwise conforming to the definition from being regarded as identical;</p>
+<p class='l2'><b class='num'>(b)</b> &quot;similar goods&quot; means goods which, although not alike in all respects, have like characteristics and like component materials which enable them to perform the same functions and to be commercially interchangeable. The quality of the goods, their reputation and the existence of a trademark are among the factors to be considered in determining whether goods are similar;</p>
+<p class='l2'><b class='num'>(c)</b> the terms &quot;identical goods&quot; and &quot;similar goods&quot; do not include, as the case may be, goods which incorporate or reflect engineering, development, artwork, design work, and plans and sketches for which no adjustment has been made under paragraph 1(b)(iv) of Article 8 because such elements were undertaken in the country of importation;</p>
+<p class='l2'><b class='num'>(d)</b> goods shall not be regarded as &quot;identical goods&quot; or &quot;similar goods&quot; unless they were produced in the same country as the goods being valued;</p>
+<p class='l2'><b class='num'>(e)</b> goods produced by a different person shall be taken into account only when there are no identical goods or similar goods, as the case may be, produced by the same person as the goods being valued.</p>
+<p class='l1'><b class='num'>3.</b> In this Agreement &quot;goods of the same class or kind&quot; means goods which fall within a group or range of goods produced by a particular industry or industry sector, and includes identical or similar goods.</p>
+<p class='l1'><b class='num'>4.</b> For the purposes of this Agreement, persons shall be deemed to be related only if:</p>
+<p class='l2'><b class='num'>(a)</b> they are officers or directors of one another&#x27;s businesses;</p>
+<p class='l2'><b class='num'>(b)</b> they are legally recognized partners in business;</p>
+<p class='l2'><b class='num'>(c)</b> they are employer and employee;</p>
+<p class='l2'><b class='num'>(d)</b> any person directly or indirectly owns, controls or holds 5 per cent or more of the outstanding voting stock or shares of both of them;</p>
+<p class='l2'><b class='num'>(e)</b> one of them directly or indirectly controls the other;</p>
+<p class='l2'><b class='num'>(f)</b> both of them are directly or indirectly controlled by a third person;</p>
+<p class='l2'><b class='num'>(g)</b> together they directly or indirectly control a third person; or</p>
+<p class='l2'><b class='num'>(h)</b> they are members of the same family.</p>
+<p class='l1'><b class='num'>5.</b> Persons who are associated in business with one another in that one is the sole agent, sole distributor or sole concessionaire, however described, of the other shall be deemed to be related for the purposes of this Agreement if they fall within the criteria of paragraph 4.</p><div class="links"><a class='jump' href='#n15'>Interpretative note &rarr;</a></div></div>
+    <div class="col id"><div class="lab">Bahasa Indonesia (sederhana)</div><p class='l1'><b class='num'>1.</b> Dalam Persetujuan ini:</p>
+<p class='l2'><b class='num'>(a)</b> &quot;nilai pabean barang impor&quot; adalah nilai barang yang dipakai untuk menghitung bea masuk ad valorem (bea yang dihitung berdasarkan persentase dari nilai barang);</p>
+<p class='l2'><b class='num'>(b)</b> &quot;negara pengimpor&quot; adalah negara atau daerah pabean tempat barang diimpor; dan</p>
+<p class='l2'><b class='num'>(c)</b> &quot;diproduksi&quot; mencakup ditanam, dibuat/dipabrikasi, dan ditambang.</p>
+<p class='l1'><b class='num'>2.</b> Dalam Persetujuan ini:</p>
+<p class='l2'><b class='num'>(a)</b> &quot;barang identik&quot; adalah barang yang sama dalam segala hal, termasuk sifat fisik, mutu, dan reputasinya. Perbedaan kecil pada tampilan tidak membuat barang itu dianggap tidak identik;</p>
+<p class='l2'><b class='num'>(b)</b> &quot;barang serupa&quot; adalah barang yang tidak sama persis, tetapi punya ciri dan bahan penyusun yang mirip sehingga dapat menjalankan fungsi yang sama dan dapat saling menggantikan secara komersial. Mutu barang, reputasinya, dan adanya merek dagang termasuk faktor yang dipertimbangkan;</p>
+<p class='l2'><b class='num'>(c)</b> &quot;barang identik&quot; dan &quot;barang serupa&quot; tidak mencakup barang yang mengandung rekayasa teknik, pengembangan, karya seni, desain, rencana, dan sketsa yang tidak ditambahkan menurut Pasal 8 ayat 1(b)(iv) karena dikerjakan di negara pengimpor;</p>
+<p class='l2'><b class='num'>(d)</b> barang hanya dapat dianggap identik atau serupa jika diproduksi di negara yang sama dengan barang yang dinilai;</p>
+<p class='l2'><b class='num'>(e)</b> barang buatan produsen lain hanya dipakai jika tidak ada barang identik atau serupa yang dibuat oleh produsen yang sama dengan barang yang dinilai.</p>
+<p class='l1'><b class='num'>3.</b> &quot;Barang dari golongan atau jenis yang sama&quot; adalah barang yang termasuk dalam kelompok barang yang dihasilkan oleh suatu industri atau sektor industri tertentu, termasuk barang identik atau serupa.</p>
+<p class='l1'><b class='num'>4.</b> Para pihak dianggap mempunyai hubungan istimewa HANYA jika:</p>
+<p class='l2'><b class='num'>(a)</b> mereka saling menjadi pejabat atau direktur di perusahaan pihak lainnya;</p>
+<p class='l2'><b class='num'>(b)</b> mereka adalah mitra usaha yang diakui secara hukum;</p>
+<p class='l2'><b class='num'>(c)</b> mereka adalah pemberi kerja dan pekerja;</p>
+<p class='l2'><b class='num'>(d)</b> ada pihak yang secara langsung atau tidak langsung memiliki, menguasai, atau memegang 5% atau lebih saham dengan hak suara pada kedua pihak tersebut;</p>
+<p class='l2'><b class='num'>(e)</b> salah satu pihak menguasai pihak lainnya, langsung atau tidak langsung;</p>
+<p class='l2'><b class='num'>(f)</b> keduanya dikuasai oleh pihak ketiga, langsung atau tidak langsung;</p>
+<p class='l2'><b class='num'>(g)</b> bersama-sama mereka menguasai pihak ketiga, langsung atau tidak langsung; atau</p>
+<p class='l2'><b class='num'>(h)</b> mereka adalah anggota keluarga yang sama.</p>
+<p class='l1'><b class='num'>5.</b> Pihak yang terhubung dalam usaha sebagai agen tunggal, distributor tunggal, atau pemegang konsesi tunggal (apa pun sebutannya) dianggap mempunyai hubungan istimewa hanya jika memenuhi salah satu kriteria pada ayat 4.</p><div class="links"><a class='jump' href='#n15'>Catatan interpretatif &rarr;</a></div></div>
+  </div>
+</details>
+<details class="art k-art" id="a16">
+  <summary><span class="chev"></span><span class="t en">Article 16 — Explanation to the Importer</span><span class="t id">Pasal 16 — Penjelasan kepada Importir</span></summary>
+  <div class="body">
+    <div class="col en"><div class="lab">English</div><p class='l0'>Upon written request, the importer shall have the right to an explanation in writing from the customs administration of the country of importation as to how the customs value of the importer&#x27;s goods was determined.</p><div class="links"></div></div>
+    <div class="col id"><div class="lab">Bahasa Indonesia (sederhana)</div><p class='l0'>Jika meminta secara tertulis, importir berhak mendapat penjelasan tertulis dari pabean tentang bagaimana nilai pabean barangnya ditetapkan.</p><div class="links"></div></div>
+  </div>
+</details>
+<details class="art k-art" id="a17">
+  <summary><span class="chev"></span><span class="t en">Article 17 — Right of Customs to Verify</span><span class="t id">Pasal 17 — Hak Pabean untuk Memeriksa Kebenaran</span></summary>
+  <div class="body">
+    <div class="col en"><div class="lab">English</div><p class='l0'>Nothing in this Agreement shall be construed as restricting or calling into question the rights of customs administrations to satisfy themselves as to the truth or accuracy of any statement, document or declaration presented for customs valuation purposes.</p><div class="links"></div></div>
+    <div class="col id"><div class="lab">Bahasa Indonesia (sederhana)</div><p class='l0'>Tidak ada ketentuan dalam Persetujuan ini yang membatasi atau mempersoalkan hak pabean untuk memastikan kebenaran atau ketepatan setiap pernyataan, dokumen, atau pemberitahuan yang diserahkan untuk keperluan penilaian pabean.</p><div class="links"></div></div>
+  </div>
+</details></div>
+</details>
+
+<details class="part k-art" id="p2" open>
+  <summary><span class="chev"></span><span class="t en">Part II — Administration, Consultations and Dispute Settlement</span><span class="t id">Bagian II — Administrasi, Konsultasi, dan Penyelesaian Sengketa</span><span class="cnt">2</span></summary>
+  <div class="arts">
+<details class="art k-art" id="a18">
+  <summary><span class="chev"></span><span class="t en">Article 18 — Institutions</span><span class="t id">Pasal 18 — Kelembagaan</span></summary>
+  <div class="body">
+    <div class="col en"><div class="lab">English</div><p class='l1'><b class='num'>1.</b> There shall be established under this Agreement a Committee on Customs Valuation (referred to in this Agreement as &quot;the Committee&quot;) composed of representatives from each of the Members. The Committee shall elect its own Chairman and shall normally meet once a year, or as is otherwise envisaged by the relevant provisions of this Agreement, for the purpose of affording Members the opportunity to consult on matters relating to the administration of the customs valuation system by any Member as it might affect the operation of this Agreement or the furtherance of its objectives and carrying out such other responsibilities as may be assigned to it by the Members. The WTO Secretariat shall act as the secretariat to the Committee.</p>
+<p class='l1'><b class='num'>2.</b> There shall be established a Technical Committee on Customs Valuation (referred to in this Agreement as &quot;the Technical Committee&quot;) under the auspices of the Customs Co-operation Council (referred to in this Agreement as &quot;the CCC&quot;), which shall carry out the responsibilities described in Annex II to this Agreement and shall operate in accordance with the rules of procedure contained therein.</p><div class="links"></div></div>
+    <div class="col id"><div class="lab">Bahasa Indonesia (sederhana)</div><p class='l1'><b class='num'>1.</b> Dibentuk Komite Penilaian Pabean (&quot;Komite&quot;) yang beranggotakan wakil dari setiap negara anggota. Komite memilih ketuanya sendiri dan biasanya bersidang setahun sekali (atau sesuai ketentuan lain dalam Persetujuan ini). Tujuannya adalah memberi kesempatan kepada negara anggota untuk berkonsultasi tentang pelaksanaan sistem penilaian pabean di suatu negara yang dapat memengaruhi jalannya Persetujuan ini, serta menjalankan tugas lain yang diberikan para anggota. Sekretariat WTO bertindak sebagai sekretariat Komite.</p>
+<p class='l1'><b class='num'>2.</b> Dibentuk pula Komite Teknis Penilaian Pabean (&quot;Komite Teknis&quot;) di bawah naungan Dewan Kerja Sama Pabean (Customs Co-operation Council/&quot;CCC&quot;, sekarang World Customs Organization/WCO). Komite Teknis menjalankan tugas yang diuraikan dalam Lampiran II dan bekerja menurut tata tertib dalam lampiran tersebut.</p><div class="links"></div></div>
+  </div>
+</details>
+<details class="art k-art" id="a19">
+  <summary><span class="chev"></span><span class="t en">Article 19 — Consultations and Dispute Settlement</span><span class="t id">Pasal 19 — Konsultasi dan Penyelesaian Sengketa</span></summary>
+  <div class="body">
+    <div class="col en"><div class="lab">English</div><p class='l1'><b class='num'>1.</b> Except as otherwise provided herein, the Dispute Settlement Understanding is applicable to consultations and the settlement of disputes under this Agreement.</p>
+<p class='l1'><b class='num'>2.</b> If any Member considers that any benefit accruing to it, directly or indirectly, under this Agreement is being nullified or impaired, or that the achievement of any objective of this Agreement is being impeded, as a result of the actions of another Member or of other Members, it may, with a view to reaching a mutually satisfactory solution of this matter, request consultations with the Member or Members in question. Each Member shall afford sympathetic consideration to any request from another Member for consultations.</p>
+<p class='l1'><b class='num'>3.</b> The Technical Committee shall provide, upon request, advice and assistance to Members engaged in consultations.</p>
+<p class='l1'><b class='num'>4.</b> At the request of a party to the dispute, or on its own initiative, a panel established to examine a dispute relating to the provisions of this Agreement may request the Technical Committee to carry out an examination of any questions requiring technical consideration. The panel shall determine the terms of reference of the Technical Committee for the particular dispute and set a time period for receipt of the report of the Technical Committee. The panel shall take into consideration the report of the Technical Committee. In the event that the Technical Committee is unable to reach consensus on a matter referred to it pursuant to this paragraph, the panel should afford the parties to the dispute an opportunity to present their views on the matter to the panel.</p>
+<p class='l1'><b class='num'>5.</b> Confidential information provided to the panel shall not be disclosed without formal authorization from the person, body or authority providing such information. Where such information is requested from the panel but release of such information by the panel is not authorized, a non-confidential summary of this information, authorized by the person, body or authority providing the information, shall be provided.</p><div class="links"></div></div>
+    <div class="col id"><div class="lab">Bahasa Indonesia (sederhana)</div><p class='l1'><b class='num'>1.</b> Kecuali diatur lain, konsultasi dan penyelesaian sengketa dalam Persetujuan ini mengikuti Dispute Settlement Understanding (Kesepahaman Penyelesaian Sengketa WTO).</p>
+<p class='l1'><b class='num'>2.</b> Jika suatu negara anggota merasa manfaat yang seharusnya diterimanya dari Persetujuan ini hilang atau berkurang, atau tujuan Persetujuan ini terhambat, karena tindakan negara anggota lain, negara tersebut dapat meminta konsultasi dengan negara yang bersangkutan untuk mencari solusi yang memuaskan kedua pihak. Setiap negara anggota wajib menanggapi permintaan konsultasi dengan baik.</p>
+<p class='l1'><b class='num'>3.</b> Jika diminta, Komite Teknis memberi saran dan bantuan kepada negara-negara yang sedang berkonsultasi.</p>
+<p class='l1'><b class='num'>4.</b> Atas permintaan salah satu pihak yang bersengketa atau atas inisiatifnya sendiri, panel sengketa dapat meminta Komite Teknis memeriksa masalah yang bersifat teknis. Panel menentukan lingkup tugas Komite Teknis dan batas waktu laporannya, lalu mempertimbangkan laporan tersebut. Jika Komite Teknis tidak mencapai kesepakatan bulat, panel sebaiknya memberi kesempatan kepada para pihak untuk menyampaikan pandangannya kepada panel.</p>
+<p class='l1'><b class='num'>5.</b> Informasi rahasia yang diberikan kepada panel tidak boleh dibuka tanpa izin resmi dari pemberi informasi. Jika informasi itu diminta tetapi tidak diizinkan untuk dibuka, harus diberikan ringkasan yang tidak rahasia, yang disetujui oleh pemberi informasi.</p><div class="links"></div></div>
+  </div>
+</details></div>
+</details>
+
+<details class="part k-art" id="p3" open>
+  <summary><span class="chev"></span><span class="t en">Part III — Special and Differential Treatment</span><span class="t id">Bagian III — Perlakuan Khusus dan Berbeda</span><span class="cnt">1</span></summary>
+  <div class="arts">
+<details class="art k-art" id="a20">
+  <summary><span class="chev"></span><span class="t en">Article 20 — Developing Country Members</span><span class="t id">Pasal 20 — Negara Anggota Berkembang</span></summary>
+  <div class="body">
+    <div class="col en"><div class="lab">English</div><p class='l1'><b class='num'>1.</b> Developing country Members not party to the Agreement on Implementation of Article VII of the General Agreement on Tariffs and Trade done on 12 April 1979 may delay application of the provisions of this Agreement for a period not exceeding five years from the date of entry into force of the WTO Agreement for such Members. Developing country Members who choose to delay application of this Agreement shall notify the Director-General of the WTO accordingly.</p>
+<p class='l1'><b class='num'>2.</b> In addition to paragraph 1, developing country Members not party to the Agreement on Implementation of Article VII of the General Agreement on Tariffs and Trade done on 12 April 1979 may delay application of paragraph 2(b)(iii) of Article 1 and Article 6 for a period not exceeding three years following their application of all other provisions of this Agreement. Developing country Members that choose to delay application of the provisions specified in this paragraph shall notify the Director-General of the WTO accordingly.</p>
+<p class='l1'><b class='num'>3.</b> Developed country Members shall furnish, on mutually agreed terms, technical assistance to developing country Members that so request. On this basis developed country Members shall draw up programmes of technical assistance which may include, inter alia, training of personnel, assistance in preparing implementation measures, access to sources of information regarding customs valuation methodology, and advice on the application of the provisions of this Agreement.</p><div class="links"><a class='jump' href='#annex3'>Interpretative note &rarr;</a></div></div>
+    <div class="col id"><div class="lab">Bahasa Indonesia (sederhana)</div><p class='l1'><b class='num'>1.</b> Negara anggota berkembang yang belum menjadi pihak dalam Persetujuan Pelaksanaan Pasal VII GATT tanggal 12 April 1979 boleh menunda penerapan Persetujuan ini paling lama 5 tahun sejak Persetujuan WTO berlaku bagi negara tersebut. Negara yang memilih menunda wajib memberitahu Direktur Jenderal WTO.</p>
+<p class='l1'><b class='num'>2.</b> Selain itu, negara berkembang tersebut boleh menunda penerapan Pasal 1 ayat 2(b)(iii) dan Pasal 6 paling lama 3 tahun setelah menerapkan seluruh ketentuan lainnya. Negara yang memilih menunda juga wajib memberitahu Direktur Jenderal WTO.</p>
+<p class='l1'><b class='num'>3.</b> Negara anggota maju wajib memberikan bantuan teknis kepada negara berkembang yang memintanya, dengan syarat yang disepakati bersama. Untuk itu negara maju menyusun program bantuan teknis, antara lain pelatihan pegawai, bantuan menyiapkan aturan pelaksanaan, akses ke sumber informasi tentang metode penilaian pabean, dan saran tentang penerapan Persetujuan ini.</p><div class="links"><a class='jump' href='#annex3'>Catatan interpretatif &rarr;</a></div></div>
+  </div>
+</details></div>
+</details>
+
+<details class="part k-art" id="p4" open>
+  <summary><span class="chev"></span><span class="t en">Part IV — Final Provisions</span><span class="t id">Bagian IV — Ketentuan Penutup</span><span class="cnt">4</span></summary>
+  <div class="arts">
+<details class="art k-art" id="a21">
+  <summary><span class="chev"></span><span class="t en">Article 21 — Reservations</span><span class="t id">Pasal 21 — Reservasi</span></summary>
+  <div class="body">
+    <div class="col en"><div class="lab">English</div><p class='l0'>Reservations may not be entered in respect of any of the provisions of this Agreement without the consent of the other Members.</p><div class="links"></div></div>
+    <div class="col id"><div class="lab">Bahasa Indonesia (sederhana)</div><p class='l0'>Tidak boleh ada reservasi (pengecualian sepihak) atas ketentuan Persetujuan ini tanpa persetujuan negara anggota lainnya.</p><div class="links"></div></div>
+  </div>
+</details>
+<details class="art k-art" id="a22">
+  <summary><span class="chev"></span><span class="t en">Article 22 — National Legislation</span><span class="t id">Pasal 22 — Peraturan Nasional</span></summary>
+  <div class="body">
+    <div class="col en"><div class="lab">English</div><p class='l1'><b class='num'>1.</b> Each Member shall ensure, not later than the date of application of the provisions of this Agreement for it, the conformity of its laws, regulations and administrative procedures with the provisions of this Agreement.</p>
+<p class='l1'><b class='num'>2.</b> Each Member shall inform the Committee of any changes in its laws and regulations relevant to this Agreement and in the administration of such laws and regulations.</p><div class="links"></div></div>
+    <div class="col id"><div class="lab">Bahasa Indonesia (sederhana)</div><p class='l1'><b class='num'>1.</b> Paling lambat pada tanggal Persetujuan ini mulai berlaku baginya, setiap negara anggota wajib memastikan undang-undang, peraturan, dan prosedur administrasinya sudah sesuai dengan Persetujuan ini.</p>
+<p class='l1'><b class='num'>2.</b> Setiap negara anggota wajib memberitahu Komite setiap perubahan undang-undang dan peraturan yang terkait dengan Persetujuan ini, termasuk perubahan cara pelaksanaannya.</p><div class="links"></div></div>
+  </div>
+</details>
+<details class="art k-art" id="a23">
+  <summary><span class="chev"></span><span class="t en">Article 23 — Review</span><span class="t id">Pasal 23 — Peninjauan</span></summary>
+  <div class="body">
+    <div class="col en"><div class="lab">English</div><p class='l0'>The Committee shall review annually the implementation and operation of this Agreement taking into account the objectives thereof. The Committee shall annually inform the Council for Trade in Goods of developments during the period covered by such reviews.</p><div class="links"></div></div>
+    <div class="col id"><div class="lab">Bahasa Indonesia (sederhana)</div><p class='l0'>Setiap tahun Komite meninjau pelaksanaan Persetujuan ini dengan memperhatikan tujuannya, lalu melaporkan perkembangannya kepada Dewan Perdagangan Barang (Council for Trade in Goods).</p><div class="links"></div></div>
+  </div>
+</details>
+<details class="art k-art" id="a24">
+  <summary><span class="chev"></span><span class="t en">Article 24 — Secretariat</span><span class="t id">Pasal 24 — Sekretariat</span></summary>
+  <div class="body">
+    <div class="col en"><div class="lab">English</div><p class='l0'>This Agreement shall be serviced by the WTO Secretariat except in regard to those responsibilities specifically assigned to the Technical Committee, which will be serviced by the CCC Secretariat.</p><div class="links"></div></div>
+    <div class="col id"><div class="lab">Bahasa Indonesia (sederhana)</div><p class='l0'>Persetujuan ini dilayani oleh Sekretariat WTO, kecuali tugas-tugas Komite Teknis, yang dilayani oleh Sekretariat CCC (WCO).</p><div class="links"></div></div>
+  </div>
+</details></div>
+</details>
+
+<details class="part k-note" id="annex1" open>
+  <summary><span class="chev"></span><span class="t en">Annex I — Interpretative Notes</span><span class="t id">Lampiran I — Catatan Interpretatif</span><span class="cnt">11</span></summary>
+  <div class="arts">
+<details class="art k-note" id="ng">
+  <summary><span class="chev"></span><span class="t en">General Note</span><span class="t id">Catatan Umum</span></summary>
+  <div class="body">
+    <div class="col en"><div class="lab">English</div><h4 class='sub'>Sequential Application of Valuation Methods</h4>
+<p class='l1'><b class='num'>1.</b> Articles 1 through 7 define how the customs value of imported goods is to be determined under the provisions of this Agreement. The methods of valuation are set out in a sequential order of application. The primary method for customs valuation is defined in Article 1 and imported goods are to be valued in accordance with the provisions of this Article whenever the conditions prescribed therein are fulfilled.</p>
+<p class='l1'><b class='num'>2.</b> Where the customs value cannot be determined under the provisions of Article 1, it is to be determined by proceeding sequentially through the succeeding Articles to the first such Article under which the customs value can be determined. Except as provided in Article 4, it is only when the customs value cannot be determined under the provisions of a particular Article that the provisions of the next Article in the sequence can be used.</p>
+<p class='l1'><b class='num'>3.</b> If the importer does not request that the order of Articles 5 and 6 be reversed, the normal order of the sequence is to be followed. If the importer does so request but it then proves impossible to determine the customs value under the provisions of Article 6, the customs value is to be determined under the provisions of Article 5, if it can be so determined.</p>
+<p class='l1'><b class='num'>4.</b> Where the customs value cannot be determined under the provisions of Articles 1 through 6 it is to be determined under the provisions of Article 7.</p>
+<h4 class='sub'>Use of Generally Accepted Accounting Principles</h4>
+<p class='l1'><b class='num'>1.</b> &quot;Generally accepted accounting principles&quot; refers to the recognized consensus or substantial authoritative support within a country at a particular time as to which economic resources and obligations should be recorded as assets and liabilities, which changes in assets and liabilities should be recorded, how the assets and liabilities and changes in them should be measured, what information should be disclosed and how it should be disclosed, and which financial statements should be prepared. These standards may be broad guidelines of general application as well as detailed practices and procedures.</p>
+<p class='l1'><b class='num'>2.</b> For the purposes of this Agreement, the customs administration of each Member shall utilize information prepared in a manner consistent with generally accepted accounting principles in the country which is appropriate for the Article in question. For example, the determination of usual profit and general expenses under the provisions of Article 5 would be carried out utilizing information prepared in a manner consistent with generally accepted accounting principles of the country of importation. On the other hand, the determination of usual profit and general expenses under the provisions of Article 6 would be carried out utilizing information prepared in a manner consistent with generally accepted accounting principles of the country of production. As a further example, the determination of an element provided for in paragraph 1(b)(ii) of Article 8 undertaken in the country of importation would be carried out utilizing information in a manner consistent with the generally accepted accounting principles of that country.</p><div class="links"></div></div>
+    <div class="col id"><div class="lab">Bahasa Indonesia (sederhana)</div><h4 class='sub'>Penggunaan Metode Penilaian Secara Berurutan</h4>
+<p class='l1'><b class='num'>1.</b> Pasal 1 sampai Pasal 7 mengatur cara menentukan nilai pabean. Metode-metode itu dipakai secara berurutan. Metode utama ada di Pasal 1, dan barang impor harus dinilai dengan Pasal 1 setiap kali syarat-syaratnya terpenuhi.</p>
+<p class='l1'><b class='num'>2.</b> Jika nilai pabean tidak dapat ditentukan dengan Pasal 1, dipakai pasal berikutnya secara berurutan sampai ditemukan pasal pertama yang dapat dipakai. Kecuali yang diatur dalam Pasal 4, pasal berikutnya baru boleh dipakai jika pasal sebelumnya benar-benar tidak dapat dipakai.</p>
+<p class='l1'><b class='num'>3.</b> Jika importir tidak meminta urutan Pasal 5 dan Pasal 6 dibalik, dipakai urutan normal. Jika importir meminta dibalik tetapi Pasal 6 ternyata tidak dapat dipakai, nilai pabean ditentukan dengan Pasal 5, jika memungkinkan.</p>
+<p class='l1'><b class='num'>4.</b> Jika nilai pabean tidak dapat ditentukan dengan Pasal 1 sampai Pasal 6, dipakai Pasal 7.</p>
+<h4 class='sub'>Penggunaan Prinsip Akuntansi yang Berlaku Umum</h4>
+<p class='l1'><b class='num'>1.</b> &quot;Prinsip akuntansi yang berlaku umum&quot; adalah standar yang diakui atau didukung secara luas di suatu negara pada waktu tertentu tentang: sumber daya dan kewajiban apa yang dicatat sebagai aset dan utang, perubahan apa yang dicatat, bagaimana mengukurnya, informasi apa yang harus diungkapkan dan bagaimana caranya, serta laporan keuangan apa yang harus dibuat. Standar ini bisa berupa pedoman umum maupun praktik dan prosedur yang rinci.</p>
+<p class='l1'><b class='num'>2.</b> Pabean setiap negara anggota memakai informasi yang disusun sesuai prinsip akuntansi yang berlaku di negara yang relevan dengan pasal yang dipakai. Contoh: untuk Pasal 5 (keuntungan dan biaya umum), dipakai prinsip akuntansi negara pengimpor. Untuk Pasal 6, dipakai prinsip akuntansi negara tempat barang diproduksi. Contoh lain: untuk unsur Pasal 8 ayat 1(b)(ii) yang dikerjakan di negara pengimpor, dipakai prinsip akuntansi negara pengimpor.</p><div class="links"></div></div>
+  </div>
+</details>
+<details class="art k-note" id="n1">
+  <summary><span class="chev"></span><span class="t en">Note to Article 1</span><span class="t id">Catatan atas Pasal 1</span></summary>
+  <div class="body">
+    <div class="col en"><div class="lab">English</div><h4 class='sub'>Price Actually Paid or Payable</h4>
+<p class='l1'><b class='num'>1.</b> The price actually paid or payable is the total payment made or to be made by the buyer to or for the benefit of the seller for the imported goods. The payment need not necessarily take the form of a transfer of money. Payment may be made by way of letters of credit or negotiable instruments. Payment may be made directly or indirectly. An example of an indirect payment would be the settlement by the buyer, whether in whole or in part, of a debt owed by the seller.</p>
+<p class='l1'><b class='num'>2.</b> Activities undertaken by the buyer on the buyer&#x27;s own account, other than those for which an adjustment is provided in Article 8, are not considered to be an indirect payment to the seller, even though they might be regarded as of benefit to the seller. The costs of such activities shall not, therefore, be added to the price actually paid or payable in determining the customs value.</p>
+<p class='l1'><b class='num'>3.</b> The customs value shall not include the following charges or costs, provided that they are distinguished from the price actually paid or payable for the imported goods:</p>
+<p class='l2'><b class='num'>(a)</b> charges for construction, erection, assembly, maintenance or technical assistance, undertaken after importation on imported goods such as industrial plant, machinery or equipment;</p>
+<p class='l2'><b class='num'>(b)</b> the cost of transport after importation;</p>
+<p class='l2'><b class='num'>(c)</b> duties and taxes of the country of importation.</p>
+<p class='l1'><b class='num'>4.</b> The price actually paid or payable refers to the price for the imported goods. Thus the flow of dividends or other payments from the buyer to the seller that do not relate to the imported goods are not part of the customs value.</p>
+<h4 class='sub'>Paragraph 1(a)(iii)</h4>
+<p class='l0'>Among restrictions which would not render a price actually paid or payable unacceptable are restrictions which do not substantially affect the value of the goods. An example of such restrictions would be the case where a seller requires a buyer of automobiles not to sell or exhibit them prior to a fixed date which represents the beginning of a model year.</p>
+<h4 class='sub'>Paragraph 1(b)</h4>
+<p class='l1'><b class='num'>1.</b> If the sale or price is subject to some condition or consideration for which a value cannot be determined with respect to the goods being valued, the transaction value shall not be acceptable for customs purposes. Some examples of this include:</p>
+<p class='l2'><b class='num'>(a)</b> the seller establishes the price of the imported goods on condition that the buyer will also buy other goods in specified quantities;</p>
+<p class='l2'><b class='num'>(b)</b> the price of the imported goods is dependent upon the price or prices at which the buyer of the imported goods sells other goods to the seller of the imported goods;</p>
+<p class='l2'><b class='num'>(c)</b> the price is established on the basis of a form of payment extraneous to the imported goods, such as where the imported goods are semi-finished goods which have been provided by the seller on condition that the seller will receive a specified quantity of the finished goods.</p>
+<p class='l1'><b class='num'>2.</b> However, conditions or considerations relating to the production or marketing of the imported goods shall not result in rejection of the transaction value. For example, the fact that the buyer furnishes the seller with engineering and plans undertaken in the country of importation shall not result in rejection of the transaction value for the purposes of Article 1. Likewise, if the buyer undertakes on the buyer&#x27;s own account, even though by agreement with the seller, activities relating to the marketing of the imported goods, the value of these activities is not part of the customs value nor shall such activities result in rejection of the transaction value.</p>
+<h4 class='sub'>Paragraph 2</h4>
+<p class='l1'><b class='num'>1.</b> Paragraphs 2(a) and 2(b) provide different means of establishing the acceptability of a transaction value.</p>
+<p class='l1'><b class='num'>2.</b> Paragraph 2(a) provides that where the buyer and the seller are related, the circumstances surrounding the sale shall be examined and the transaction value shall be accepted as the customs value provided that the relationship did not influence the price. It is not intended that there should be an examination of the circumstances in all cases where the buyer and the seller are related. Such examination will only be required where there are doubts about the acceptability of the price. Where the customs administration have no doubts about the acceptability of the price, it should be accepted without requesting further information from the importer. For example, the customs administration may have previously examined the relationship, or it may already have detailed information concerning the buyer and the seller, and may already be satisfied from such examination or information that the relationship did not influence the price.</p>
+<p class='l1'><b class='num'>3.</b> Where the customs administration is unable to accept the transaction value without further inquiry, it should give the importer an opportunity to supply such further detailed information as may be necessary to enable it to examine the circumstances surrounding the sale. In this context, the customs administration should be prepared to examine relevant aspects of the transaction, including the way in which the buyer and seller organize their commercial relations and the way in which the price in question was arrived at, in order to determine whether the relationship influenced the price. Where it can be shown that the buyer and seller, although related under the provisions of Article 15, buy from and sell to each other as if they were not related, this would demonstrate that the price had not been influenced by the relationship. As an example of this, if the price had been settled in a manner consistent with the normal pricing practices of the industry in question or with the way the seller settles prices for sales to buyers who are not related to the seller, this would demonstrate that the price had not been influenced by the relationship. As a further example, where it is shown that the price is adequate to ensure recovery of all costs plus a profit which is representative of the firm&#x27;s overall profit realized over a representative period of time (e.g. on an annual basis) in sales of goods of the same class or kind, this would demonstrate that the price had not been influenced.</p>
+<p class='l1'><b class='num'>4.</b> Paragraph 2(b) provides an opportunity for the importer to demonstrate that the transaction value closely approximates to a &quot;test&quot; value previously accepted by the customs administration and is therefore acceptable under the provisions of Article 1. Where a test under paragraph 2(b) is met, it is not necessary to examine the question of influence under paragraph 2(a). If the customs administration has already sufficient information to be satisfied, without further detailed inquiries, that one of the tests provided in paragraph 2(b) has been met, there is no reason for it to require the importer to demonstrate that the test can be met. In paragraph 2(b) the term &quot;unrelated buyers&quot; means buyers who are not related to the seller in any particular case.</p>
+<h4 class='sub'>Paragraph 2(b)</h4>
+<p class='l0'>A number of factors must be taken into consideration in determining whether one value &quot;closely approximates&quot; to another value. These factors include the nature of the imported goods, the nature of the industry itself, the season in which the goods are imported, and, whether the difference in values is commercially significant. Since these factors may vary from case to case, it would be impossible to apply a uniform standard such as a fixed percentage, in each case. For example, a small difference in value in a case involving one type of goods could be unacceptable while a large difference in a case involving another type of goods might be acceptable in determining whether the transaction value closely approximates to the &quot;test&quot; values set forth in paragraph 2(b) of Article 1.</p><div class="links"><a class='jump' href='#a1'>&larr; Back to Article 1</a></div></div>
+    <div class="col id"><div class="lab">Bahasa Indonesia (sederhana)</div><h4 class='sub'>Harga yang Sebenarnya Dibayar atau Seharusnya Dibayar</h4>
+<p class='l1'><b class='num'>1.</b> Harga yang sebenarnya dibayar atau seharusnya dibayar adalah seluruh pembayaran yang sudah atau akan dilakukan pembeli kepada penjual, atau untuk kepentingan penjual, atas barang impor. Pembayaran tidak harus berupa transfer uang; bisa melalui letter of credit (L/C) atau surat berharga. Pembayaran bisa langsung atau tidak langsung. Contoh pembayaran tidak langsung: pembeli melunasi (seluruh atau sebagian) utang penjual kepada pihak lain.</p>
+<p class='l1'><b class='num'>2.</b> Kegiatan yang dilakukan pembeli atas biaya dan kepentingannya sendiri (selain yang diatur dalam Pasal 8) tidak dianggap pembayaran tidak langsung kepada penjual, meskipun kegiatan itu mungkin menguntungkan penjual. Karena itu, biaya kegiatan tersebut tidak ditambahkan ke nilai pabean.</p>
+<p class='l1'><b class='num'>3.</b> Biaya-biaya berikut TIDAK termasuk nilai pabean, asalkan dipisahkan dengan jelas dari harga barang impor:</p>
+<p class='l2'><b class='num'>(a)</b> biaya konstruksi, pendirian, perakitan, pemeliharaan, atau bantuan teknis yang dilakukan setelah impor, misalnya untuk pabrik, mesin, atau peralatan;</p>
+<p class='l2'><b class='num'>(b)</b> ongkos angkut setelah barang diimpor;</p>
+<p class='l2'><b class='num'>(c)</b> bea dan pajak di negara pengimpor.</p>
+<p class='l1'><b class='num'>4.</b> Harga yang dimaksud adalah harga untuk barang impor. Jadi aliran dividen atau pembayaran lain dari pembeli kepada penjual yang tidak berhubungan dengan barang impor tidak termasuk nilai pabean.</p>
+<h4 class='sub'>Ayat 1(a)(iii)</h4>
+<p class='l0'>Pembatasan yang tidak banyak memengaruhi nilai barang tidak membuat harga ditolak. Contoh: penjual mobil mensyaratkan pembeli tidak menjual atau memamerkan mobil sebelum tanggal tertentu, yaitu awal tahun model baru.</p>
+<h4 class='sub'>Ayat 1(b)</h4>
+<p class='l1'><b class='num'>1.</b> Jika penjualan atau harga bergantung pada syarat atau imbalan yang nilainya tidak dapat dihitung untuk barang yang dinilai, nilai transaksi tidak dapat diterima. Contohnya:</p>
+<p class='l2'><b class='num'>(a)</b> penjual menetapkan harga barang dengan syarat pembeli juga membeli barang lain dalam jumlah tertentu;</p>
+<p class='l2'><b class='num'>(b)</b> harga barang impor bergantung pada harga barang lain yang dijual pembeli kepada penjual;</p>
+<p class='l2'><b class='num'>(c)</b> harga ditetapkan berdasarkan bentuk pembayaran di luar barang impor, misalnya barang impor berupa barang setengah jadi yang diberikan penjual dengan syarat penjual akan menerima sejumlah tertentu barang jadinya.</p>
+<p class='l1'><b class='num'>2.</b> Namun, syarat atau imbalan yang berkaitan dengan produksi atau pemasaran barang impor tidak membuat nilai transaksi ditolak. Contoh: pembeli memberikan kepada penjual rancangan teknis dan rencana yang dibuat di negara pengimpor — ini tidak membuat nilai transaksi ditolak. Begitu juga jika pembeli, atas biayanya sendiri (walaupun berdasarkan kesepakatan dengan penjual), melakukan kegiatan pemasaran barang impor — nilai kegiatan itu tidak masuk nilai pabean dan tidak membuat nilai transaksi ditolak.</p>
+<h4 class='sub'>Ayat 2</h4>
+<p class='l1'><b class='num'>1.</b> Ayat 2(a) dan 2(b) memberikan cara yang berbeda untuk menguji apakah nilai transaksi dapat diterima.</p>
+<p class='l1'><b class='num'>2.</b> Menurut ayat 2(a), jika pembeli dan penjual punya hubungan istimewa, keadaan di sekitar penjualan diperiksa dan nilai transaksi diterima jika hubungan itu tidak memengaruhi harga. Pemeriksaan ini TIDAK harus dilakukan pada setiap kasus hubungan istimewa, tetapi hanya jika ada keraguan tentang harganya. Jika pabean tidak ragu, harga harus diterima tanpa meminta informasi tambahan. Misalnya, pabean sudah pernah memeriksa hubungan itu atau sudah memiliki informasi rinci tentang pembeli dan penjual, dan sudah yakin bahwa hubungan itu tidak memengaruhi harga.</p>
+<p class='l1'><b class='num'>3.</b> Jika pabean tidak dapat menerima nilai transaksi tanpa pemeriksaan lebih lanjut, pabean harus memberi kesempatan kepada importir untuk memberikan informasi tambahan. Pabean perlu memeriksa aspek-aspek transaksi yang relevan, termasuk cara pembeli dan penjual mengatur hubungan dagangnya dan cara harga itu ditetapkan. Jika terbukti bahwa pembeli dan penjual, walaupun punya hubungan istimewa, berjual beli seolah-olah tidak punya hubungan, berarti harga tidak dipengaruhi. Contoh: harga ditetapkan sesuai praktik harga normal di industri tersebut, atau sama dengan cara penjual menetapkan harga kepada pembeli yang tidak punya hubungan istimewa. Contoh lain: harga cukup untuk menutup seluruh biaya ditambah keuntungan yang mencerminkan keuntungan keseluruhan perusahaan dalam periode yang representatif (misalnya per tahun) untuk barang dari golongan atau jenis yang sama.</p>
+<p class='l1'><b class='num'>4.</b> Ayat 2(b) memberi kesempatan kepada importir untuk membuktikan bahwa nilai transaksinya sangat mendekati &quot;nilai uji&quot; (test value) yang sebelumnya sudah diterima pabean, sehingga dapat diterima menurut Pasal 1. Jika salah satu uji pada ayat 2(b) terpenuhi, tidak perlu lagi diperiksa soal pengaruh harga menurut ayat 2(a). Jika pabean sudah punya cukup informasi bahwa salah satu uji terpenuhi, importir tidak perlu diminta membuktikannya. &quot;Pembeli yang tidak berhubungan&quot; berarti pembeli yang tidak punya hubungan istimewa dengan penjual dalam kasus tersebut.</p>
+<h4 class='sub'>Ayat 2(b)</h4>
+<p class='l0'>Untuk menilai apakah suatu nilai &quot;sangat mendekati&quot; nilai lain, perlu dipertimbangkan beberapa faktor: sifat barangnya, sifat industrinya, musim saat barang diimpor, dan apakah selisih nilainya signifikan secara komersial. Karena faktor-faktor ini berbeda-beda di tiap kasus, tidak mungkin memakai satu standar seragam seperti persentase tetap. Misalnya, selisih kecil pada satu jenis barang bisa tidak dapat diterima, sedangkan selisih besar pada jenis barang lain mungkin masih dapat diterima.</p><div class="links"><a class='jump' href='#a1'>&larr; Kembali ke Pasal 1</a></div></div>
+  </div>
+</details>
+<details class="art k-note" id="n2">
+  <summary><span class="chev"></span><span class="t en">Note to Article 2</span><span class="t id">Catatan atas Pasal 2</span></summary>
+  <div class="body">
+    <div class="col en"><div class="lab">English</div><p class='l1'><b class='num'>1.</b> In applying Article 2, the customs administration shall, wherever possible, use a sale of identical goods at the same commercial level and in substantially the same quantities as the goods being valued. Where no such sale is found, a sale of identical goods that takes place under any one of the following three conditions may be used:</p>
+<p class='l2'><b class='num'>(a)</b> a sale at the same commercial level but in different quantities;</p>
+<p class='l2'><b class='num'>(b)</b> a sale at a different commercial level but in substantially the same quantities; or</p>
+<p class='l2'><b class='num'>(c)</b> a sale at a different commercial level and in different quantities.</p>
+<p class='l1'><b class='num'>2.</b> Having found a sale under any one of these three conditions adjustments will then be made, as the case may be, for:</p>
+<p class='l2'><b class='num'>(a)</b> quantity factors only;</p>
+<p class='l2'><b class='num'>(b)</b> commercial level factors only; or</p>
+<p class='l2'><b class='num'>(c)</b> both commercial level and quantity factors.</p>
+<p class='l1'><b class='num'>3.</b> The expression &quot;and/or&quot; allows the flexibility to use the sales and make the necessary adjustments in any one of the three conditions described above.</p>
+<p class='l1'><b class='num'>4.</b> For the purposes of Article 2, the transaction value of identical imported goods means a customs value, adjusted as provided for in paragraphs 1(b) and 2 of Article 2, which has already been accepted under Article 1.</p>
+<p class='l1'><b class='num'>5.</b> A condition for adjustment because of different commercial levels or different quantities is that such adjustment, whether it leads to an increase or a decrease in the value, be made only on the basis of demonstrated evidence that clearly establishes the reasonableness and accuracy of the adjustments, e.g. valid price lists containing prices referring to different levels or different quantities. As an example of this, if the imported goods being valued consist of a shipment of 10 units and the only identical imported goods for which a transaction value exists involved a sale of 500 units, and it is recognized that the seller grants quantity discounts, the required adjustment may be accomplished by resorting to the seller&#x27;s price list and using that price applicable to a sale of 10 units. This does not require that a sale had to have been made in quantities of 10 as long as the price list has been established as being bona fide through sales at other quantities. In the absence of such an objective measure, however, the determination of a customs value under the provisions of Article 2 is not appropriate.</p><div class="links"><a class='jump' href='#a2'>&larr; Back to Article 2</a></div></div>
+    <div class="col id"><div class="lab">Bahasa Indonesia (sederhana)</div><p class='l1'><b class='num'>1.</b> Dalam menerapkan Pasal 2, sedapat mungkin pabean memakai penjualan barang identik pada tingkat perdagangan yang sama dan jumlah yang kurang lebih sama. Jika tidak ada, boleh dipakai penjualan barang identik dalam salah satu dari tiga kondisi berikut:</p>
+<p class='l2'><b class='num'>(a)</b> tingkat perdagangan sama, jumlah berbeda;</p>
+<p class='l2'><b class='num'>(b)</b> tingkat perdagangan berbeda, jumlah kurang lebih sama; atau</p>
+<p class='l2'><b class='num'>(c)</b> tingkat perdagangan berbeda dan jumlah berbeda.</p>
+<p class='l1'><b class='num'>2.</b> Setelah ditemukan penjualan dalam salah satu kondisi itu, dilakukan penyesuaian untuk:</p>
+<p class='l2'><b class='num'>(a)</b> faktor jumlah saja;</p>
+<p class='l2'><b class='num'>(b)</b> faktor tingkat perdagangan saja; atau</p>
+<p class='l2'><b class='num'>(c)</b> keduanya.</p>
+<p class='l1'><b class='num'>3.</b> Kata &quot;dan/atau&quot; memberi keleluasaan untuk memakai penjualan dalam salah satu dari tiga kondisi di atas beserta penyesuaiannya.</p>
+<p class='l1'><b class='num'>4.</b> Untuk Pasal 2, nilai transaksi barang identik adalah nilai pabean yang sudah diterima berdasarkan Pasal 1, lalu disesuaikan menurut Pasal 2 ayat 1(b) dan ayat 2.</p>
+<p class='l1'><b class='num'>5.</b> Penyesuaian karena perbedaan tingkat perdagangan atau jumlah (baik menaikkan maupun menurunkan nilai) hanya boleh dilakukan berdasarkan bukti yang jelas, misalnya daftar harga resmi yang mencantumkan harga untuk tingkat atau jumlah berbeda. Contoh: barang yang dinilai berjumlah 10 unit, sedangkan satu-satunya data barang identik adalah penjualan 500 unit, dan diketahui penjual memberi diskon jumlah. Penyesuaian dapat dilakukan dengan melihat daftar harga penjual untuk pembelian 10 unit. Tidak harus pernah ada penjualan 10 unit, asalkan daftar harga itu terbukti benar dipakai dalam penjualan dengan jumlah lain. Jika tidak ada ukuran objektif seperti itu, Pasal 2 tidak tepat untuk dipakai.</p><div class="links"><a class='jump' href='#a2'>&larr; Kembali ke Pasal 2</a></div></div>
+  </div>
+</details>
+<details class="art k-note" id="n3">
+  <summary><span class="chev"></span><span class="t en">Note to Article 3</span><span class="t id">Catatan atas Pasal 3</span></summary>
+  <div class="body">
+    <div class="col en"><div class="lab">English</div><p class='l1'><b class='num'>1.</b> In applying Article 3, the customs administration shall, wherever possible, use a sale of similar goods at the same commercial level and in substantially the same quantities as the goods being valued. Where no such sale is found, a sale of similar goods that takes place under any one of the following three conditions may be used:</p>
+<p class='l2'><b class='num'>(a)</b> a sale at the same commercial level but in different quantities;</p>
+<p class='l2'><b class='num'>(b)</b> a sale at a different commercial level but in substantially the same quantities; or</p>
+<p class='l2'><b class='num'>(c)</b> a sale at a different commercial level and in different quantities.</p>
+<p class='l1'><b class='num'>2.</b> Having found a sale under any one of these three conditions adjustments will then be made, as the case may be, for:</p>
+<p class='l2'><b class='num'>(a)</b> quantity factors only;</p>
+<p class='l2'><b class='num'>(b)</b> commercial level factors only; or</p>
+<p class='l2'><b class='num'>(c)</b> both commercial level and quantity factors.</p>
+<p class='l1'><b class='num'>3.</b> The expression &quot;and/or&quot; allows the flexibility to use the sales and make the necessary adjustments in any one of the three conditions described above.</p>
+<p class='l1'><b class='num'>4.</b> For the purpose of Article 3, the transaction value of similar imported goods means a customs value, adjusted as provided for in paragraphs 1(b) and 2 of Article 3, which has already been accepted under Article 1.</p>
+<p class='l1'><b class='num'>5.</b> A condition for adjustment because of different commercial levels or different quantities is that such adjustment, whether it leads to an increase or a decrease in the value, be made only on the basis of demonstrated evidence that clearly establishes the reasonableness and accuracy of the adjustment, e.g. valid price lists containing prices referring to different levels or different quantities. As an example of this, if the imported goods being valued consist of a shipment of 10 units and the only similar imported goods for which a transaction value exists involved a sale of 500 units, and it is recognized that the seller grants quantity discounts, the required adjustment may be accomplished by resorting to the seller&#x27;s price list and using that price applicable to a sale of 10 units. This does not require that a sale had to have been made in quantities of 10 as long as the price list has been established as being bona fide through sales at other quantities. In the absence of such an objective measure, however, the determination of a customs value under the provisions of Article 3 is not appropriate.</p><div class="links"><a class='jump' href='#a3'>&larr; Back to Article 3</a></div></div>
+    <div class="col id"><div class="lab">Bahasa Indonesia (sederhana)</div><p class='l1'><b class='num'>1.</b> Dalam menerapkan Pasal 3, sedapat mungkin pabean memakai penjualan barang serupa pada tingkat perdagangan yang sama dan jumlah yang kurang lebih sama. Jika tidak ada, boleh dipakai penjualan barang serupa dalam salah satu dari tiga kondisi berikut:</p>
+<p class='l2'><b class='num'>(a)</b> tingkat perdagangan sama, jumlah berbeda;</p>
+<p class='l2'><b class='num'>(b)</b> tingkat perdagangan berbeda, jumlah kurang lebih sama; atau</p>
+<p class='l2'><b class='num'>(c)</b> tingkat perdagangan berbeda dan jumlah berbeda.</p>
+<p class='l1'><b class='num'>2.</b> Setelah ditemukan penjualan dalam salah satu kondisi itu, dilakukan penyesuaian untuk:</p>
+<p class='l2'><b class='num'>(a)</b> faktor jumlah saja;</p>
+<p class='l2'><b class='num'>(b)</b> faktor tingkat perdagangan saja; atau</p>
+<p class='l2'><b class='num'>(c)</b> keduanya.</p>
+<p class='l1'><b class='num'>3.</b> Kata &quot;dan/atau&quot; memberi keleluasaan untuk memakai penjualan dalam salah satu dari tiga kondisi di atas beserta penyesuaiannya.</p>
+<p class='l1'><b class='num'>4.</b> Untuk Pasal 3, nilai transaksi barang serupa adalah nilai pabean yang sudah diterima berdasarkan Pasal 1, lalu disesuaikan menurut Pasal 3 ayat 1(b) dan ayat 2.</p>
+<p class='l1'><b class='num'>5.</b> Penyesuaian karena perbedaan tingkat perdagangan atau jumlah hanya boleh dilakukan berdasarkan bukti yang jelas, misalnya daftar harga resmi. Contoh: barang yang dinilai 10 unit, sedangkan data barang serupa hanya penjualan 500 unit, dan penjual memberi diskon jumlah. Penyesuaian dapat memakai daftar harga penjual untuk 10 unit, asalkan daftar harga itu terbukti benar dipakai. Jika tidak ada ukuran objektif seperti itu, Pasal 3 tidak tepat untuk dipakai.</p><div class="links"><a class='jump' href='#a3'>&larr; Kembali ke Pasal 3</a></div></div>
+  </div>
+</details>
+<details class="art k-note" id="n5">
+  <summary><span class="chev"></span><span class="t en">Note to Article 5</span><span class="t id">Catatan atas Pasal 5</span></summary>
+  <div class="body">
+    <div class="col en"><div class="lab">English</div><p class='l1'><b class='num'>1.</b> The term &quot;unit price at which ... goods are sold in the greatest aggregate quantity&quot; means the price at which the greatest number of units is sold in sales to persons who are not related to the persons from whom they buy such goods at the first commercial level after importation at which such sales take place.</p>
+<p class='l1'><b class='num'>2.</b> As an example of this, goods are sold from a price list which grants favourable unit prices for purchases made in larger quantities.</p>
+<div class='tw'><table><thead><tr><th>Sale quantity</th><th>Unit price</th><th>Number of sales</th><th>Total quantity sold at each price</th></tr></thead><tbody><tr><td>1-10 units</td><td>100</td><td>10 sales of 5 units; 5 sales of 3 units</td><td>65</td></tr><tr><td>11-25 units</td><td>95</td><td>5 sales of 11 units</td><td>55</td></tr><tr><td>over 25 units</td><td>90</td><td>1 sale of 30 units; 1 sale of 50 units</td><td>80</td></tr></tbody></table></div>
+<p class='l1c'>The greatest number of units sold at a price is 80; therefore, the unit price in the greatest aggregate quantity is 90.</p>
+<p class='l1'><b class='num'>3.</b> As another example of this, two sales occur. In the first sale 500 units are sold at a price of 95 currency units each. In the second sale 400 units are sold at a price of 90 currency units each. In this example, the greatest number of units sold at a particular price is 500; therefore, the unit price in the greatest aggregate quantity is 95.</p>
+<p class='l1'><b class='num'>4.</b> A third example would be the following situation where various quantities are sold at various prices.</p>
+<p class='l2'><b class='num'>(a)</b> Sales</p>
+<div class='tw'><table><thead><tr><th>Sale quantity</th><th>Unit price</th></tr></thead><tbody><tr><td>40 units</td><td>100</td></tr><tr><td>30 units</td><td>90</td></tr><tr><td>15 units</td><td>100</td></tr><tr><td>50 units</td><td>95</td></tr><tr><td>25 units</td><td>105</td></tr><tr><td>35 units</td><td>90</td></tr><tr><td>5 units</td><td>100</td></tr></tbody></table></div>
+<p class='l2'><b class='num'>(b)</b> Totals</p>
+<div class='tw'><table><thead><tr><th>Total quantity sold</th><th>Unit price</th></tr></thead><tbody><tr><td>65</td><td>90</td></tr><tr><td>50</td><td>95</td></tr><tr><td>60</td><td>100</td></tr><tr><td>25</td><td>105</td></tr></tbody></table></div>
+<p class='l1c'>In this example, the greatest number of units sold at a particular price is 65; therefore, the unit price in the greatest aggregate quantity is 90.</p>
+<p class='l1'><b class='num'>5.</b> Any sale in the importing country, as described in paragraph 1 above, to a person who supplies directly or indirectly free of charge or at reduced cost for use in connection with the production and sale for export of the imported goods any of the elements specified in paragraph 1(b) of Article 8, should not be taken into account in establishing the unit price for the purposes of Article 5.</p>
+<p class='l1'><b class='num'>6.</b> It should be noted that &quot;profit and general expenses&quot; referred to in paragraph 1 of Article 5 should be taken as a whole. The figure for the purposes of this deduction should be determined on the basis of information supplied by or on behalf of the importer unless the importer&#x27;s figures are inconsistent with those obtaining in sales in the country of importation of imported goods of the same class or kind. Where the importer&#x27;s figures are inconsistent with such figures, the amount for profit and general expenses may be based upon relevant information other than that supplied by or on behalf of the importer.</p>
+<p class='l1'><b class='num'>7.</b> The &quot;general expenses&quot; include the direct and indirect costs of marketing the goods in question.</p>
+<p class='l1'><b class='num'>8.</b> Local taxes payable by reason of the sale of the goods for which a deduction is not made under the provisions of paragraph 1(a)(iv) of Article 5 shall be deducted under the provisions of paragraph 1(a)(i) of Article 5.</p>
+<p class='l1'><b class='num'>9.</b> In determining either the commissions or the usual profits and general expenses under the provisions of paragraph 1 of Article 5, the question whether certain goods are &quot;of the same class or kind&quot; as other goods must be determined on a case-by-case basis by reference to the circumstances involved. Sales in the country of importation of the narrowest group or range of imported goods of the same class or kind, which includes the goods being valued, for which the necessary information can be provided, should be examined. For the purposes of Article 5, &quot;goods of the same class or kind&quot; includes goods imported from the same country as the goods being valued as well as goods imported from other countries.</p>
+<p class='l1'><b class='num'>10.</b> For the purposes of paragraph 1(b) of Article 5, the &quot;earliest date&quot; shall be the date by which sales of the imported goods or of identical or similar imported goods are made in sufficient quantity to establish the unit price.</p>
+<p class='l1'><b class='num'>11.</b> Where the method in paragraph 2 of Article 5 is used, deductions made for the value added by further processing shall be based on objective and quantifiable data relating to the cost of such work. Accepted industry formulas, recipes, methods of construction, and other industry practices would form the basis of the calculations.</p>
+<p class='l1'><b class='num'>12.</b> It is recognized that the method of valuation provided for in paragraph 2 of Article 5 would normally not be applicable when, as a result of the further processing, the imported goods lose their identity. However, there can be instances where, although the identity of the imported goods is lost, the value added by the processing can be determined accurately without unreasonable difficulty. On the other hand, there can also be instances where the imported goods maintain their identity but form such a minor element in the goods sold in the country of importation that the use of this valuation method would be unjustified. In view of the above, each situation of this type must be considered on a case-by-case basis.</p><div class="links"><a class='jump' href='#a5'>&larr; Back to Article 5</a></div></div>
+    <div class="col id"><div class="lab">Bahasa Indonesia (sederhana)</div><p class='l1'><b class='num'>1.</b> &quot;Harga satuan dengan jumlah penjualan terbanyak&quot; adalah harga yang paling banyak unitnya terjual, dalam penjualan kepada pembeli yang tidak punya hubungan istimewa, pada tingkat perdagangan pertama setelah impor.</p>
+<p class='l1'><b class='num'>2.</b> Contoh: barang dijual dengan daftar harga yang memberi harga lebih murah untuk pembelian dalam jumlah besar.</p>
+<div class='tw'><table><thead><tr><th>Jumlah per penjualan</th><th>Harga satuan</th><th>Banyaknya penjualan</th><th>Total unit terjual pada harga itu</th></tr></thead><tbody><tr><td>1-10 unit</td><td>100</td><td>10 kali @5 unit; 5 kali @3 unit</td><td>65</td></tr><tr><td>11-25 unit</td><td>95</td><td>5 kali @11 unit</td><td>55</td></tr><tr><td>di atas 25 unit</td><td>90</td><td>1 kali 30 unit; 1 kali 50 unit</td><td>80</td></tr></tbody></table></div>
+<p class='l1c'>Unit terbanyak yang terjual pada satu harga adalah 80, jadi harga satuan dengan jumlah terbanyak adalah 90.</p>
+<p class='l1'><b class='num'>3.</b> Contoh lain: ada dua penjualan. Penjualan pertama 500 unit @95. Penjualan kedua 400 unit @90. Unit terbanyak pada satu harga adalah 500, jadi harga satuannya 95.</p>
+<p class='l1'><b class='num'>4.</b> Contoh ketiga: berbagai jumlah dijual dengan berbagai harga.</p>
+<p class='l2'><b class='num'>(a)</b> Penjualan</p>
+<div class='tw'><table><thead><tr><th>Jumlah</th><th>Harga satuan</th></tr></thead><tbody><tr><td>40 unit</td><td>100</td></tr><tr><td>30 unit</td><td>90</td></tr><tr><td>15 unit</td><td>100</td></tr><tr><td>50 unit</td><td>95</td></tr><tr><td>25 unit</td><td>105</td></tr><tr><td>35 unit</td><td>90</td></tr><tr><td>5 unit</td><td>100</td></tr></tbody></table></div>
+<p class='l2'><b class='num'>(b)</b> Total</p>
+<div class='tw'><table><thead><tr><th>Total unit terjual</th><th>Harga satuan</th></tr></thead><tbody><tr><td>65</td><td>90</td></tr><tr><td>50</td><td>95</td></tr><tr><td>60</td><td>100</td></tr><tr><td>25</td><td>105</td></tr></tbody></table></div>
+<p class='l1c'>Unit terbanyak pada satu harga adalah 65, jadi harga satuannya 90.</p>
+<p class='l1'><b class='num'>5.</b> Penjualan di negara pengimpor kepada pihak yang memberikan (cuma-cuma atau dengan harga murah) unsur-unsur dalam Pasal 8 ayat 1(b) untuk produksi barang impor, tidak boleh dipakai dalam menghitung harga satuan menurut Pasal 5.</p>
+<p class='l1'><b class='num'>6.</b> &quot;Keuntungan dan biaya umum&quot; dalam Pasal 5 ayat 1 dihitung sebagai satu kesatuan. Angkanya diambil dari informasi importir, kecuali jika angka importir tidak sesuai dengan angka yang lazim dalam penjualan barang impor dari golongan atau jenis yang sama di negara pengimpor. Jika tidak sesuai, boleh dipakai informasi relevan dari sumber lain.</p>
+<p class='l1'><b class='num'>7.</b> &quot;Biaya umum&quot; mencakup biaya langsung dan tidak langsung untuk memasarkan barang tersebut.</p>
+<p class='l1'><b class='num'>8.</b> Pajak daerah yang terutang karena penjualan barang, yang tidak dikurangkan berdasarkan Pasal 5 ayat 1(a)(iv), dikurangkan berdasarkan Pasal 5 ayat 1(a)(i).</p>
+<p class='l1'><b class='num'>9.</b> Apakah suatu barang termasuk &quot;golongan atau jenis yang sama&quot; ditentukan kasus per kasus. Yang diperiksa adalah penjualan kelompok barang impor yang paling sempit (yang mencakup barang yang dinilai) yang datanya tersedia. Untuk Pasal 5, &quot;barang dari golongan atau jenis yang sama&quot; mencakup barang yang diimpor dari negara yang sama maupun dari negara lain.</p>
+<p class='l1'><b class='num'>10.</b> Untuk Pasal 5 ayat 1(b), &quot;tanggal paling awal&quot; adalah tanggal ketika penjualan barang impor atau barang identik/serupa sudah cukup banyak untuk menetapkan harga satuan.</p>
+<p class='l1'><b class='num'>11.</b> Jika dipakai metode Pasal 5 ayat 2, pengurangan untuk nilai tambah pengolahan harus berdasarkan data objektif dan dapat dihitung tentang biaya pengolahan. Dasar perhitungannya dapat berupa rumus industri yang diakui, resep, metode konstruksi, dan praktik industri lainnya.</p>
+<p class='l1'><b class='num'>12.</b> Metode Pasal 5 ayat 2 biasanya tidak dapat dipakai jika barang impor kehilangan identitasnya setelah diolah. Tetapi ada kasus di mana walaupun identitasnya hilang, nilai tambahnya tetap dapat dihitung dengan akurat tanpa kesulitan berarti. Sebaliknya, ada kasus di mana barang impor masih dikenali tetapi porsinya sangat kecil dalam barang jadi, sehingga metode ini tidak layak dipakai. Karena itu, setiap kasus harus dinilai satu per satu.</p><div class="links"><a class='jump' href='#a5'>&larr; Kembali ke Pasal 5</a></div></div>
+  </div>
+</details>
+<details class="art k-note" id="n6">
+  <summary><span class="chev"></span><span class="t en">Note to Article 6</span><span class="t id">Catatan atas Pasal 6</span></summary>
+  <div class="body">
+    <div class="col en"><div class="lab">English</div><p class='l1'><b class='num'>1.</b> As a general rule, customs value is determined under this Agreement on the basis of information readily available in the country of importation. In order to determine a computed value, however, it may be necessary to examine the costs of producing the goods being valued and other information which has to be obtained from outside the country of importation. Furthermore, in most cases the producer of the goods will be outside the jurisdiction of the authorities of the country of importation. The use of the computed value method will generally be limited to those cases where the buyer and seller are related, and the producer is prepared to supply to the authorities of the country of importation the necessary costings and to provide facilities for any subsequent verification which may be necessary.</p>
+<p class='l1'><b class='num'>2.</b> The &quot;cost or value&quot; referred to in paragraph 1(a) of Article 6 is to be determined on the basis of information relating to the production of the goods being valued supplied by or on behalf of the producer. It is to be based upon the commercial accounts of the producer, provided that such accounts are consistent with the generally accepted accounting principles applied in the country where the goods are produced.</p>
+<p class='l1'><b class='num'>3.</b> The &quot;cost or value&quot; shall include the cost of elements specified in paragraphs 1(a)(ii) and (iii) of Article 8. It shall also include the value, apportioned as appropriate under the provisions of the relevant note to Article 8, of any element specified in paragraph 1(b) of Article 8 which has been supplied directly or indirectly by the buyer for use in connection with the production of the imported goods. The value of the elements specified in paragraph 1(b)(iv) of Article 8 which are undertaken in the country of importation shall be included only to the extent that such elements are charged to the producer. It is to be understood that no cost or value of the elements referred to in this paragraph shall be counted twice in determining the computed value.</p>
+<p class='l1'><b class='num'>4.</b> The &quot;amount for profit and general expenses&quot; referred to in paragraph 1(b) of Article 6 is to be determined on the basis of information supplied by or on behalf of the producer unless the producer&#x27;s figures are inconsistent with those usually reflected in sales of goods of the same class or kind as the goods being valued which are made by producers in the country of exportation for export to the country of importation.</p>
+<p class='l1'><b class='num'>5.</b> It should be noted in this context that the &quot;amount for profit and general expenses&quot; has to be taken as a whole. It follows that if, in any particular case, the producer&#x27;s profit figure is low and the producer&#x27;s general expenses are high, the producer&#x27;s profit and general expenses taken together may nevertheless be consistent with that usually reflected in sales of goods of the same class or kind. Such a situation might occur, for example, if a product were being launched in the country of importation and the producer accepted a nil or low profit to offset high general expenses associated with the launch. Where the producer can demonstrate that it is taking a low profit on its sales of the imported goods because of particular commercial circumstances, the producer&#x27;s actual profit figures should be taken into account provided that the producer has valid commercial reasons to justify them and the producer&#x27;s pricing policy reflects usual pricing policies in the branch of industry concerned. Such a situation might occur, for example, where producers have been forced to lower prices temporarily because of an unforeseeable drop in demand, or where they sell goods to complement a range of goods being produced in the country of importation and accept a low profit to maintain competitivity. Where the producer&#x27;s own figures for profit and general expenses are not consistent with those usually reflected in sales of goods of the same class or kind as the goods being valued which are made by producers in the country of exportation for export to the country of importation, the amount for profit and general expenses may be based upon relevant information other than that supplied by or on behalf of the producer of the goods.</p>
+<p class='l1'><b class='num'>6.</b> Where information other than that supplied by or on behalf of the producer is used for the purposes of determining a computed value, the authorities of the importing country shall inform the importer, if the latter so requests, of the source of such information, the data used and the calculations based upon such data, subject to the provisions of Article 10.</p>
+<p class='l1'><b class='num'>7.</b> The &quot;general expenses&quot; referred to in paragraph 1(b) of Article 6 covers the direct and indirect costs of producing and selling the goods for export which are not included under paragraph 1(a) of Article 6.</p>
+<p class='l1'><b class='num'>8.</b> Whether certain goods are &quot;of the same class or kind&quot; as other goods must be determined on a case-by-case basis with reference to the circumstances involved. In determining the usual profits and general expenses under the provisions of Article 6, sales for export to the country of importation of the narrowest group or range of goods, which includes the goods being valued, for which the necessary information can be provided, should be examined. For the purposes of Article 6, &quot;goods of the same class or kind&quot; must be from the same country as the goods being valued.</p><div class="links"><a class='jump' href='#a6'>&larr; Back to Article 6</a></div></div>
+    <div class="col id"><div class="lab">Bahasa Indonesia (sederhana)</div><p class='l1'><b class='num'>1.</b> Pada umumnya nilai pabean ditentukan dengan informasi yang mudah didapat di negara pengimpor. Namun, untuk nilai hasil perhitungan, mungkin perlu diperiksa biaya produksi dan informasi lain dari luar negara pengimpor. Selain itu, produsen biasanya berada di luar wilayah hukum negara pengimpor. Karena itu, metode ini umumnya hanya dipakai jika pembeli dan penjual punya hubungan istimewa dan produsen bersedia memberikan rincian biaya kepada pabean negara pengimpor serta bersedia diverifikasi.</p>
+<p class='l1'><b class='num'>2.</b> &quot;Biaya atau nilai&quot; pada Pasal 6 ayat 1(a) ditentukan dari informasi produksi yang diberikan oleh atau atas nama produsen, berdasarkan pembukuan produsen, asalkan pembukuan itu sesuai dengan prinsip akuntansi yang berlaku di negara tempat barang diproduksi.</p>
+<p class='l1'><b class='num'>3.</b> &quot;Biaya atau nilai&quot; mencakup biaya unsur Pasal 8 ayat 1(a)(ii) dan (iii) (kemasan dan pengepakan). Juga mencakup nilai unsur Pasal 8 ayat 1(b) yang diberikan pembeli untuk produksi barang impor, yang dibagi secara wajar. Nilai unsur Pasal 8 ayat 1(b)(iv) yang dikerjakan di negara pengimpor hanya dimasukkan sepanjang dibebankan kepada produsen. Tidak boleh ada biaya yang dihitung dua kali.</p>
+<p class='l1'><b class='num'>4.</b> &quot;Jumlah untuk keuntungan dan biaya umum&quot; pada Pasal 6 ayat 1(b) ditentukan dari informasi produsen, kecuali jika angka produsen tidak sesuai dengan angka yang lazim dalam penjualan barang dari golongan atau jenis yang sama oleh produsen di negara pengekspor untuk diekspor ke negara pengimpor.</p>
+<p class='l1'><b class='num'>5.</b> Keuntungan dan biaya umum dihitung sebagai satu kesatuan. Jadi, jika keuntungan produsen rendah tetapi biaya umumnya tinggi, jumlah keduanya mungkin tetap sesuai dengan yang lazim. Contoh: produk baru diluncurkan di negara pengimpor dan produsen menerima keuntungan nol atau kecil untuk menutup biaya peluncuran yang tinggi. Jika produsen dapat membuktikan bahwa keuntungannya rendah karena keadaan komersial tertentu, angka keuntungan sebenarnya dapat dipakai, asalkan alasan komersialnya sah dan kebijakan harganya sesuai praktik yang lazim di industri tersebut. Contoh: produsen terpaksa menurunkan harga sementara karena permintaan turun tak terduga, atau menjual barang pelengkap untuk produk yang dibuat di negara pengimpor dengan keuntungan rendah agar tetap bersaing. Jika angka produsen tidak sesuai dengan yang lazim, boleh dipakai informasi relevan dari sumber lain.</p>
+<p class='l1'><b class='num'>6.</b> Jika dipakai informasi dari selain produsen, pabean negara pengimpor wajib memberi tahu importir (jika diminta) sumber informasi, data yang dipakai, dan perhitungannya, dengan tetap menjaga kerahasiaan sesuai Pasal 10.</p>
+<p class='l1'><b class='num'>7.</b> &quot;Biaya umum&quot; pada Pasal 6 ayat 1(b) mencakup biaya langsung dan tidak langsung untuk memproduksi dan menjual barang untuk ekspor yang belum termasuk dalam Pasal 6 ayat 1(a).</p>
+<p class='l1'><b class='num'>8.</b> Apakah suatu barang termasuk &quot;golongan atau jenis yang sama&quot; ditentukan kasus per kasus. Untuk Pasal 6, yang diperiksa adalah penjualan ekspor ke negara pengimpor dari kelompok barang paling sempit (yang mencakup barang yang dinilai) yang datanya tersedia. Untuk Pasal 6, barang dari golongan atau jenis yang sama harus berasal dari negara yang sama dengan barang yang dinilai.</p><div class="links"><a class='jump' href='#a6'>&larr; Kembali ke Pasal 6</a></div></div>
+  </div>
+</details>
+<details class="art k-note" id="n7">
+  <summary><span class="chev"></span><span class="t en">Note to Article 7</span><span class="t id">Catatan atas Pasal 7</span></summary>
+  <div class="body">
+    <div class="col en"><div class="lab">English</div><p class='l1'><b class='num'>1.</b> Customs values determined under the provisions of Article 7 should, to the greatest extent possible, be based on previously determined customs values.</p>
+<p class='l1'><b class='num'>2.</b> The methods of valuation to be employed under Article 7 should be those laid down in Articles 1 through 6 but a reasonable flexibility in the application of such methods would be in conformity with the aims and provisions of Article 7.</p>
+<p class='l1'><b class='num'>3.</b> Some examples of reasonable flexibility are as follows:</p>
+<p class='l2'><b class='num'>(a)</b> Identical goods — the requirement that the identical goods should be exported at or about the same time as the goods being valued could be flexibly interpreted; identical imported goods produced in a country other than the country of exportation of the goods being valued could be the basis for customs valuation; customs values of identical imported goods already determined under the provisions of Articles 5 and 6 could be used.</p>
+<p class='l2'><b class='num'>(b)</b> Similar goods — the requirement that the similar goods should be exported at or about the same time as the goods being valued could be flexibly interpreted; similar imported goods produced in a country other than the country of exportation of the goods being valued could be the basis for customs valuation; customs values of similar imported goods already determined under the provisions of Articles 5 and 6 could be used.</p>
+<p class='l2'><b class='num'>(c)</b> Deductive method — the requirement that the goods shall have been sold in the &quot;condition as imported&quot; in paragraph 1(a) of Article 5 could be flexibly interpreted; the &quot;90 days&quot; requirement could be administered flexibly.</p><div class="links"><a class='jump' href='#a7'>&larr; Back to Article 7</a></div></div>
+    <div class="col id"><div class="lab">Bahasa Indonesia (sederhana)</div><p class='l1'><b class='num'>1.</b> Nilai pabean menurut Pasal 7 sedapat mungkin didasarkan pada nilai pabean yang sudah pernah ditetapkan sebelumnya.</p>
+<p class='l1'><b class='num'>2.</b> Metode yang dipakai dalam Pasal 7 tetap metode Pasal 1 sampai Pasal 6, tetapi boleh diterapkan dengan keleluasaan yang wajar.</p>
+<p class='l1'><b class='num'>3.</b> Contoh keleluasaan yang wajar:</p>
+<p class='l2'><b class='num'>(a)</b> Barang identik — syarat &quot;diekspor pada waktu yang sama atau hampir sama&quot; boleh ditafsirkan lebih longgar; barang identik dari negara selain negara pengekspor boleh dipakai; nilai pabean barang identik yang ditetapkan dengan Pasal 5 dan 6 boleh dipakai.</p>
+<p class='l2'><b class='num'>(b)</b> Barang serupa — syarat waktu ekspor boleh ditafsirkan lebih longgar; barang serupa dari negara lain boleh dipakai; nilai pabean barang serupa yang ditetapkan dengan Pasal 5 dan 6 boleh dipakai.</p>
+<p class='l2'><b class='num'>(c)</b> Metode deduksi — syarat &quot;dalam kondisi seperti saat diimpor&quot; pada Pasal 5 ayat 1(a) boleh ditafsirkan lebih longgar; batas &quot;90 hari&quot; boleh diterapkan secara fleksibel.</p><div class="links"><a class='jump' href='#a7'>&larr; Kembali ke Pasal 7</a></div></div>
+  </div>
+</details>
+<details class="art k-note" id="n8">
+  <summary><span class="chev"></span><span class="t en">Note to Article 8</span><span class="t id">Catatan atas Pasal 8</span></summary>
+  <div class="body">
+    <div class="col en"><div class="lab">English</div><h4 class='sub'>Paragraph 1(a)(i)</h4>
+<p class='l0'>The term &quot;buying commissions&quot; means fees paid by an importer to the importer&#x27;s agent for the service of representing the importer abroad in the purchase of the goods being valued.</p>
+<h4 class='sub'>Paragraph 1(b)(ii)</h4>
+<p class='l1'><b class='num'>1.</b> There are two factors involved in the apportionment of the elements specified in paragraph 1(b)(ii) of Article 8 to the imported goods — the value of the element itself and the way in which that value is to be apportioned to the imported goods. The apportionment of these elements should be made in a reasonable manner appropriate to the circumstances and in accordance with generally accepted accounting principles.</p>
+<p class='l1'><b class='num'>2.</b> Concerning the value of the element, if the importer acquires the element from a seller not related to the importer at a given cost, the value of the element is that cost. If the element was produced by the importer or by a person related to the importer, its value would be the cost of producing it. If the element had been previously used by the importer, regardless of whether it had been acquired or produced by such importer, the original cost of acquisition or production would have to be adjusted downward to reflect its use in order to arrive at the value of the element.</p>
+<p class='l1'><b class='num'>3.</b> Once a value has been determined for the element, it is necessary to apportion that value to the imported goods. Various possibilities exist. For example, the value might be apportioned to the first shipment if the importer wishes to pay duty on the entire value at one time. As another example, the importer may request that the value be apportioned over the number of units produced up to the time of the first shipment. As a further example, the importer may request that the value be apportioned over the entire anticipated production where contracts or firm commitments exist for that production. The method of apportionment used will depend upon the documentation provided by the importer.</p>
+<p class='l1'><b class='num'>4.</b> As an illustration of the above, an importer provides the producer with a mould to be used in the production of the imported goods and contracts with the producer to buy 10,000 units. By the time of arrival of the first shipment of 1,000 units, the producer has already produced 4,000 units. The importer may request the customs administration to apportion the value of the mould over 1,000 units, 4,000 units or 10,000 units.</p>
+<h4 class='sub'>Paragraph 1(b)(iv)</h4>
+<p class='l1'><b class='num'>1.</b> Additions for the elements specified in paragraph 1(b)(iv) of Article 8 should be based on objective and quantifiable data. In order to minimize the burden for both the importer and customs administration in determining the values to be added, data readily available in the buyer&#x27;s commercial record system should be used in so far as possible.</p>
+<p class='l1'><b class='num'>2.</b> For those elements supplied by the buyer which were purchased or leased by the buyer, the addition would be the cost of the purchase or the lease. No addition shall be made for those elements available in the public domain, other than the cost of obtaining copies of them.</p>
+<p class='l1'><b class='num'>3.</b> The ease with which it may be possible to calculate the values to be added will depend on a particular firm&#x27;s structure and management practice, as well as its accounting methods.</p>
+<p class='l1'><b class='num'>4.</b> For example, it is possible that a firm which imports a variety of products from several countries maintains the records of its design centre outside the country of importation in such a way as to show accurately the costs attributable to a given product. In such cases, a direct adjustment may appropriately be made under the provisions of Article 8.</p>
+<p class='l1'><b class='num'>5.</b> In another case, a firm may carry the cost of the design centre outside the country of importation as a general overhead expense without allocation to specific products. In this instance, an appropriate adjustment could be made under the provisions of Article 8 with respect to the imported goods by apportioning total design centre costs over total production benefiting from the design centre and adding such apportioned cost on a unit basis to imports.</p>
+<p class='l1'><b class='num'>6.</b> Variations in the above circumstances will, of course, require different factors to be considered in determining the proper method of allocation.</p>
+<p class='l1'><b class='num'>7.</b> In cases where the production of the element in question involves a number of countries and over a period of time, the adjustment should be limited to the value actually added to that element outside the country of importation.</p>
+<h4 class='sub'>Paragraph 1(c)</h4>
+<p class='l1'><b class='num'>1.</b> The royalties and licence fees referred to in paragraph 1(c) of Article 8 may include, among other things, payments in respect to patents, trademarks and copyrights. However, the charges for the right to reproduce the imported goods in the country of importation shall not be added to the price actually paid or payable for the imported goods in determining the customs value.</p>
+<p class='l1'><b class='num'>2.</b> Payments made by the buyer for the right to distribute or resell the imported goods shall not be added to the price actually paid or payable for the imported goods if such payments are not a condition of the sale for export to the country of importation of the imported goods.</p>
+<h4 class='sub'>Paragraph 3</h4>
+<p class='l0'>Where objective and quantifiable data do not exist with regard to the additions required to be made under the provisions of Article 8, the transaction value cannot be determined under the provisions of Article 1. As an illustration of this, a royalty is paid on the basis of the price in a sale in the importing country of a litre of a particular product that was imported by the kilogram and made up into a solution after importation. If the royalty is based partially on the imported goods and partially on other factors which have nothing to do with the imported goods (such as when the imported goods are mixed with domestic ingredients and are no longer separately identifiable, or when the royalty cannot be distinguished from special financial arrangements between the buyer and the seller), it would be inappropriate to attempt to make an addition for the royalty. However, if the amount of this royalty is based only on the imported goods and can be readily quantified, an addition to the price actually paid or payable can be made.</p><div class="links"><a class='jump' href='#a8'>&larr; Back to Article 8</a></div></div>
+    <div class="col id"><div class="lab">Bahasa Indonesia (sederhana)</div><h4 class='sub'>Ayat 1(a)(i)</h4>
+<p class='quote'>&quot;Komisi pembelian&quot; (buying commission) adalah imbalan yang dibayar importir kepada agennya sendiri atas jasa mewakili importir di luar negeri dalam membeli barang yang dinilai. Komisi ini TIDAK ditambahkan ke nilai pabean.</p>
+<h4 class='sub'>Ayat 1(b)(ii)</h4>
+<p class='l1'><b class='num'>1.</b> Ada dua hal dalam membebankan unsur Pasal 8 ayat 1(b)(ii) (perkakas, cetakan, dan sejenisnya) ke barang impor: berapa nilai unsur itu, dan bagaimana nilai itu dibagi ke barang impor. Pembagiannya harus wajar, sesuai keadaan, dan sesuai prinsip akuntansi yang berlaku umum.</p>
+<p class='l1'><b class='num'>2.</b> Tentang nilainya: jika importir membeli unsur itu dari penjual yang tidak berhubungan, nilainya adalah harga belinya. Jika dibuat sendiri oleh importir atau pihak yang berhubungan, nilainya adalah biaya pembuatannya. Jika unsur itu sudah pernah dipakai importir sebelumnya, biaya awalnya harus dikurangi untuk mencerminkan pemakaian tersebut.</p>
+<p class='l1'><b class='num'>3.</b> Setelah nilainya diketahui, nilai itu dibagi ke barang impor. Ada beberapa cara, misalnya: seluruh nilai dibebankan ke pengiriman pertama jika importir ingin membayar bea sekaligus; dibagi ke jumlah unit yang diproduksi sampai pengiriman pertama; atau dibagi ke seluruh rencana produksi jika ada kontrak atau komitmen yang pasti. Cara yang dipakai bergantung pada dokumen yang diberikan importir.</p>
+<p class='l1'><b class='num'>4.</b> Contoh: importir memberikan cetakan (mould) kepada produsen dan berkontrak membeli 10.000 unit. Saat pengiriman pertama sebanyak 1.000 unit tiba, produsen sudah membuat 4.000 unit. Importir boleh meminta pabean membagi nilai cetakan itu ke 1.000 unit, 4.000 unit, atau 10.000 unit.</p>
+<h4 class='sub'>Ayat 1(b)(iv)</h4>
+<p class='l1'><b class='num'>1.</b> Penambahan untuk unsur Pasal 8 ayat 1(b)(iv) (desain, rekayasa, dan sejenisnya) harus berdasarkan data objektif dan dapat dihitung. Agar tidak memberatkan importir maupun pabean, sedapat mungkin dipakai data yang sudah ada dalam pembukuan pembeli.</p>
+<p class='l1'><b class='num'>2.</b> Untuk unsur yang dibeli atau disewa oleh pembeli, nilai tambahannya adalah harga beli atau sewanya. Unsur yang tersedia bebas untuk umum (public domain) tidak ditambahkan, kecuali biaya untuk memperoleh salinannya.</p>
+<p class='l1'><b class='num'>3.</b> Mudah atau sulitnya menghitung nilai tambahan bergantung pada struktur, cara pengelolaan, dan metode akuntansi perusahaan.</p>
+<p class='l1'><b class='num'>4.</b> Contoh: perusahaan yang mengimpor berbagai produk dari beberapa negara mencatat biaya pusat desainnya (di luar negara pengimpor) secara rinci per produk. Dalam hal ini, penambahan dapat langsung dilakukan berdasarkan Pasal 8.</p>
+<p class='l1'><b class='num'>5.</b> Contoh lain: perusahaan mencatat biaya pusat desain di luar negeri sebagai biaya umum (overhead) tanpa dirinci per produk. Dalam hal ini, penambahan dapat dilakukan dengan membagi total biaya pusat desain ke seluruh produksi yang memanfaatkannya, lalu menambahkannya per unit ke barang impor.</p>
+<p class='l1'><b class='num'>6.</b> Keadaan yang berbeda tentu memerlukan pertimbangan yang berbeda untuk menentukan cara pembagian yang tepat.</p>
+<p class='l1'><b class='num'>7.</b> Jika pembuatan unsur tersebut melibatkan beberapa negara dalam jangka waktu tertentu, penambahan hanya sebesar nilai yang benar-benar ditambahkan di luar negara pengimpor.</p>
+<h4 class='sub'>Ayat 1(c)</h4>
+<p class='l1'><b class='num'>1.</b> Royalti dan biaya lisensi pada Pasal 8 ayat 1(c) dapat mencakup, antara lain, pembayaran untuk paten, merek dagang, dan hak cipta. Namun, biaya untuk hak memperbanyak/mereproduksi barang impor di negara pengimpor TIDAK ditambahkan ke nilai pabean.</p>
+<p class='l1'><b class='num'>2.</b> Pembayaran pembeli untuk hak mendistribusikan atau menjual kembali barang impor TIDAK ditambahkan, jika pembayaran itu bukan syarat penjualan barang untuk diekspor ke negara pengimpor.</p>
+<h4 class='sub'>Ayat 3</h4>
+<p class='l0'>Jika tidak ada data yang objektif dan dapat dihitung untuk penambahan menurut Pasal 8, nilai transaksi tidak dapat ditentukan berdasarkan Pasal 1. Contoh: royalti dibayar berdasarkan harga jual per liter suatu produk di negara pengimpor, padahal barangnya diimpor per kilogram lalu dijadikan larutan setelah impor. Jika royalti itu sebagian didasarkan pada barang impor dan sebagian pada faktor lain yang tidak berhubungan dengan barang impor (misalnya barang impor dicampur bahan lokal sehingga tidak dapat dipisahkan lagi, atau royalti tidak dapat dibedakan dari pengaturan keuangan khusus antara pembeli dan penjual), maka tidak tepat untuk menambahkan royalti tersebut. Tetapi jika royalti hanya didasarkan pada barang impor dan mudah dihitung, royalti dapat ditambahkan ke harga.</p><div class="links"><a class='jump' href='#a8'>&larr; Kembali ke Pasal 8</a></div></div>
+  </div>
+</details>
+<details class="art k-note" id="n9">
+  <summary><span class="chev"></span><span class="t en">Note to Article 9</span><span class="t id">Catatan atas Pasal 9</span></summary>
+  <div class="body">
+    <div class="col en"><div class="lab">English</div><p class='l0'>For the purposes of Article 9, &quot;time of importation&quot; may include the time of entry for customs purposes.</p><div class="links"><a class='jump' href='#a9'>&larr; Back to Article 9</a></div></div>
+    <div class="col id"><div class="lab">Bahasa Indonesia (sederhana)</div><p class='l0'>Untuk Pasal 9, &quot;saat impor&quot; dapat mencakup saat barang diberitahukan (didaftarkan) untuk keperluan pabean.</p><div class="links"><a class='jump' href='#a9'>&larr; Kembali ke Pasal 9</a></div></div>
+  </div>
+</details>
+<details class="art k-note" id="n11">
+  <summary><span class="chev"></span><span class="t en">Note to Article 11</span><span class="t id">Catatan atas Pasal 11</span></summary>
+  <div class="body">
+    <div class="col en"><div class="lab">English</div><p class='l1'><b class='num'>1.</b> Article 11 provides the importer with a right to appeal against a valuation determination made by the customs administration for the goods being valued. Appeal may first be to a higher level in the customs administration, but the importer shall have the right in the final instance to appeal to the judiciary.</p>
+<p class='l1'><b class='num'>2.</b> &quot;Without penalty&quot; means that the importer shall not be subject to a fine or threat of fine merely because the importer chose to exercise the right of appeal. Payment of normal court costs and lawyers&#x27; fees shall not be considered to be a fine.</p>
+<p class='l1'><b class='num'>3.</b> However, nothing in Article 11 shall prevent a Member from requiring full payment of assessed customs duties prior to an appeal.</p><div class="links"><a class='jump' href='#a11'>&larr; Back to Article 11</a></div></div>
+    <div class="col id"><div class="lab">Bahasa Indonesia (sederhana)</div><p class='l1'><b class='num'>1.</b> Pasal 11 memberi importir hak untuk mengajukan keberatan/banding atas penetapan nilai pabean. Upaya pertama boleh ke tingkat yang lebih tinggi di dalam pabean, tetapi pada akhirnya importir berhak mengajukan banding ke lembaga peradilan.</p>
+<p class='l1'><b class='num'>2.</b> &quot;Tanpa sanksi&quot; berarti importir tidak boleh didenda atau diancam denda hanya karena menggunakan hak bandingnya. Biaya perkara dan biaya pengacara yang wajar tidak dianggap denda.</p>
+<p class='l1'><b class='num'>3.</b> Namun, Pasal 11 tidak melarang negara anggota mewajibkan pelunasan bea yang ditetapkan sebelum banding diajukan.</p><div class="links"><a class='jump' href='#a11'>&larr; Kembali ke Pasal 11</a></div></div>
+  </div>
+</details>
+<details class="art k-note" id="n15">
+  <summary><span class="chev"></span><span class="t en">Note to Article 15</span><span class="t id">Catatan atas Pasal 15</span></summary>
+  <div class="body">
+    <div class="col en"><div class="lab">English</div><h4 class='sub'>Paragraph 4</h4>
+<p class='l0'>For the purposes of Article 15, the term &quot;persons&quot; includes a legal person, where appropriate.</p>
+<h4 class='sub'>Paragraph 4(e)</h4>
+<p class='l0'>For the purposes of this Agreement, one person shall be deemed to control another when the former is legally or operationally in a position to exercise restraint or direction over the latter.</p><div class="links"><a class='jump' href='#a15'>&larr; Back to Article 15</a></div></div>
+    <div class="col id"><div class="lab">Bahasa Indonesia (sederhana)</div><h4 class='sub'>Ayat 4</h4>
+<p class='l0'>Untuk Pasal 15, kata &quot;pihak/orang&quot; juga mencakup badan hukum, jika sesuai.</p>
+<h4 class='sub'>Ayat 4(e)</h4>
+<p class='l0'>Satu pihak dianggap &quot;menguasai&quot; pihak lain jika secara hukum atau secara operasional pihak pertama dapat membatasi atau mengarahkan pihak kedua.</p><div class="links"><a class='jump' href='#a15'>&larr; Kembali ke Pasal 15</a></div></div>
+  </div>
+</details></div>
+</details>
+
+<details class="part k-annex" id="annex2" open>
+  <summary><span class="chev"></span><span class="t en">Annex II — Technical Committee on Customs Valuation</span><span class="t id">Lampiran II — Komite Teknis Penilaian Pabean</span><span class="cnt">1</span></summary>
+  <div class="arts">
+<details class="art k-annex" id="annex2body">
+  <summary><span class="chev"></span><span class="t en">Annex II — Full Text</span><span class="t id">Lampiran II — Isi Lengkap</span></summary>
+  <div class="body">
+    <div class="col en"><div class="lab">English</div><p class='l1'><b class='num'>1.</b> In accordance with Article 18 of this Agreement, the Technical Committee shall be established under the auspices of the CCC with a view to ensuring, at the technical level, uniformity in interpretation and application of this Agreement.</p>
+<h4 class='sub'>Responsibilities</h4>
+<p class='l1'><b class='num'>2.</b> The responsibilities of the Technical Committee shall include the following:</p>
+<p class='l2'><b class='num'>(a)</b> to examine specific technical problems arising in the day-to-day administration of the customs valuation systems of Members and to give advisory opinions on appropriate solutions based upon the facts presented;</p>
+<p class='l2'><b class='num'>(b)</b> to study, as requested, valuation laws, procedures and practices as they relate to this Agreement and to prepare reports on the results of such studies;</p>
+<p class='l2'><b class='num'>(c)</b> to prepare and circulate annual reports on the technical aspects of the operation and status of this Agreement;</p>
+<p class='l2'><b class='num'>(d)</b> to furnish such information and advice on any matters concerning the valuation of imported goods for customs purposes as may be requested by any Member or the Committee. Such information and advice may take the form of advisory opinions, commentaries or explanatory notes;</p>
+<p class='l2'><b class='num'>(e)</b> to facilitate, as requested, technical assistance to Members with a view to furthering the international acceptance of this Agreement;</p>
+<p class='l2'><b class='num'>(f)</b> to carry out an examination of a matter referred to it by a panel under Article 19 of this Agreement; and</p>
+<p class='l2'><b class='num'>(g)</b> to exercise such other responsibilities as the Committee may assign to it.</p>
+<h4 class='sub'>General</h4>
+<p class='l1'><b class='num'>3.</b> The Technical Committee shall attempt to conclude its work on specific matters, especially those referred to it by Members, the Committee or a panel, in a reasonably short period of time. As provided in paragraph 4 of Article 19, a panel shall set a specific time period for receipt of a report of the Technical Committee and the Technical Committee shall provide its report within that period.</p>
+<p class='l1'><b class='num'>4.</b> The Technical Committee shall be assisted as appropriate in its activities by the CCC Secretariat.</p>
+<h4 class='sub'>Representation</h4>
+<p class='l1'><b class='num'>5.</b> Each Member shall have the right to be represented on the Technical Committee. Each Member may nominate one delegate and one or more alternates to be its representatives on the Technical Committee. Such a Member so represented on the Technical Committee is referred to in this Annex as a &quot;member of the Technical Committee&quot;. Representatives of members of the Technical Committee may be assisted by advisers. The WTO Secretariat may also attend such meetings with observer status.</p>
+<p class='l1'><b class='num'>6.</b> Members of the CCC which are not Members of the WTO may be represented at meetings of the Technical Committee by one delegate and one or more alternates. Such representatives shall attend meetings of the Technical Committee as observers.</p>
+<p class='l1'><b class='num'>7.</b> Subject to the approval of the Chairman of the Technical Committee, the Secretary-General of the CCC (referred to in this Annex as &quot;the Secretary-General&quot;) may invite representatives of governments which are neither Members of the WTO nor members of the CCC and representatives of international governmental and trade organizations to attend meetings of the Technical Committee as observers.</p>
+<p class='l1'><b class='num'>8.</b> Nominations of delegates, alternates and advisers to meetings of the Technical Committee shall be made to the Secretary-General.</p>
+<h4 class='sub'>Technical Committee Meetings</h4>
+<p class='l1'><b class='num'>9.</b> The Technical Committee shall meet as necessary but at least two times a year. The date of each meeting shall be fixed by the Technical Committee at its preceding session. The date of the meeting may be varied either at the request of any member of the Technical Committee concurred in by a simple majority of the members of the Technical Committee or, in cases requiring urgent attention, at the request of the Chairman. Notwithstanding the provisions in sentence 1 of this paragraph, the Technical Committee shall meet as necessary to consider matters referred to it by a panel under the provisions of Article 19 of this Agreement.</p>
+<p class='l1'><b class='num'>10.</b> The meetings of the Technical Committee shall be held at the headquarters of the CCC unless otherwise decided.</p>
+<p class='l1'><b class='num'>11.</b> The Secretary-General shall inform all members of the Technical Committee and those included under paragraphs 6 and 7 at least 30 days in advance, except in urgent cases, of the opening date of each session of the Technical Committee.</p>
+<h4 class='sub'>Agenda</h4>
+<p class='l1'><b class='num'>12.</b> A provisional agenda for each session shall be drawn up by the Secretary-General and circulated to the members of the Technical Committee and to those included under paragraphs 6 and 7 at least 30 days in advance of the session, except in urgent cases. This agenda shall comprise all items whose inclusion has been approved by the Technical Committee during its preceding session, all items included by the Chairman on his own initiative, and all items whose inclusion has been requested by the Secretary-General, by the Committee or by any member of the Technical Committee.</p>
+<p class='l1'><b class='num'>13.</b> The Technical Committee shall determine its agenda at the opening of each session. During the session the agenda may be altered at any time by the Technical Committee.</p>
+<h4 class='sub'>Officers and Conduct of Business</h4>
+<p class='l1'><b class='num'>14.</b> The Technical Committee shall elect from among the delegates of its members a Chairman and one or more Vice-Chairmen. The Chairman and Vice-Chairmen shall each hold office for a period of one year. The retiring Chairman and Vice-Chairmen are eligible for re-election. The mandate of a Chairman or Vice-Chairman who no longer represents a member of the Technical Committee shall lapse automatically.</p>
+<p class='l1'><b class='num'>15.</b> If the Chairman is absent from any meeting or part thereof, a Vice-Chairman shall preside. In that event, the latter shall have the same powers and duties as the Chairman.</p>
+<p class='l1'><b class='num'>16.</b> The Chairman of the meeting shall participate in the proceedings of the Technical Committee as such and not as the representative of a member of the Technical Committee.</p>
+<p class='l1'><b class='num'>17.</b> In addition to exercising the other powers conferred upon him by these rules, the Chairman shall declare the opening and closing of each meeting, direct the discussion, accord the right to speak, and, pursuant to these rules, have control over the proceedings. The Chairman may also call a speaker to order if his remarks are not relevant.</p>
+<p class='l1'><b class='num'>18.</b> During discussion of any matter a delegation may raise a point of order. In this event, the Chairman shall immediately state his ruling. If this ruling is challenged, the Chairman shall submit it to the meeting for decision and it shall stand unless overruled.</p>
+<p class='l1'><b class='num'>19.</b> The Secretary-General, or officers of the CCC Secretariat designated by him, shall perform the secretarial work of the meetings of the Technical Committee.</p>
+<h4 class='sub'>Quorum and Voting</h4>
+<p class='l1'><b class='num'>20.</b> Representatives of a simple majority of the members of the Technical Committee shall constitute a quorum.</p>
+<p class='l1'><b class='num'>21.</b> Each member of the Technical Committee shall have one vote. A decision of the Technical Committee shall be taken by a majority comprising at least two thirds of the members present. Regardless of the outcome of the vote on a particular matter, the Technical Committee shall be free to make a full report to the Committee and to the CCC on that matter indicating the different views expressed in the relevant discussions. Notwithstanding the above provisions of this paragraph, on matters referred to it by a panel, the Technical Committee shall take decisions by consensus. Where no agreement is reached in the Technical Committee on the question referred to it by a panel, the Technical Committee shall provide a report detailing the facts of the matter and indicating the views of the members.</p>
+<h4 class='sub'>Languages and Records</h4>
+<p class='l1'><b class='num'>22.</b> The official languages of the Technical Committee shall be English, French and Spanish. Speeches or statements made in any of these three languages shall be immediately translated into the other official languages unless all delegations agree to dispense with translation. Speeches or statements made in any other language shall be translated into English, French and Spanish, subject to the same conditions, but in that event the delegation concerned shall provide the translation into English, French or Spanish. Only English, French and Spanish shall be used for the official documents of the Technical Committee. Memoranda and correspondence for the consideration of the Technical Committee must be presented in one of the official languages.</p>
+<p class='l1'><b class='num'>23.</b> The Technical Committee shall draw up a report of all its sessions and, if the Chairman considers it necessary, minutes or summary records of its meetings. The Chairman or a person designated by the Chairman shall report on the work of the Technical Committee at each meeting of the Committee and at each meeting of the CCC.</p><div class="links"></div></div>
+    <div class="col id"><div class="lab">Bahasa Indonesia (sederhana)</div><p class='l1'><b class='num'>1.</b> Sesuai Pasal 18, Komite Teknis dibentuk di bawah naungan CCC (sekarang WCO) agar penafsiran dan penerapan Persetujuan ini seragam di tingkat teknis.</p>
+<h4 class='sub'>Tugas</h4>
+<p class='l1'><b class='num'>2.</b> Tugas Komite Teknis antara lain:</p>
+<p class='l2'><b class='num'>(a)</b> membahas masalah teknis tertentu dalam pelaksanaan sehari-hari sistem penilaian pabean negara anggota, dan memberi pendapat (advisory opinion) tentang penyelesaiannya berdasarkan fakta yang diajukan;</p>
+<p class='l2'><b class='num'>(b)</b> jika diminta, mempelajari undang-undang, prosedur, dan praktik penilaian yang berkaitan dengan Persetujuan ini, lalu membuat laporannya;</p>
+<p class='l2'><b class='num'>(c)</b> membuat dan menyebarkan laporan tahunan tentang aspek teknis pelaksanaan dan status Persetujuan ini;</p>
+<p class='l2'><b class='num'>(d)</b> memberikan informasi dan saran tentang penilaian pabean jika diminta oleh negara anggota atau Komite, dalam bentuk pendapat (advisory opinion), komentar (commentary), atau catatan penjelasan (explanatory note);</p>
+<p class='l2'><b class='num'>(e)</b> jika diminta, memfasilitasi bantuan teknis kepada negara anggota agar Persetujuan ini makin diterima secara internasional;</p>
+<p class='l2'><b class='num'>(f)</b> memeriksa masalah yang dirujuk oleh panel sengketa menurut Pasal 19; dan</p>
+<p class='l2'><b class='num'>(g)</b> menjalankan tugas lain yang diberikan Komite.</p>
+<h4 class='sub'>Umum</h4>
+<p class='l1'><b class='num'>3.</b> Komite Teknis berusaha menyelesaikan pekerjaannya dalam waktu yang cukup singkat, terutama untuk masalah yang diajukan negara anggota, Komite, atau panel. Sesuai Pasal 19 ayat 4, panel menetapkan batas waktu laporan dan Komite Teknis wajib menyerahkan laporan dalam batas waktu itu.</p>
+<p class='l1'><b class='num'>4.</b> Komite Teknis dibantu oleh Sekretariat CCC sesuai kebutuhan.</p>
+<h4 class='sub'>Keterwakilan</h4>
+<p class='l1'><b class='num'>5.</b> Setiap negara anggota berhak diwakili di Komite Teknis, dengan satu delegasi dan satu atau lebih wakil pengganti. Negara yang diwakili disebut &quot;anggota Komite Teknis&quot;. Wakil-wakilnya boleh didampingi penasihat. Sekretariat WTO boleh hadir sebagai pengamat.</p>
+<p class='l1'><b class='num'>6.</b> Anggota CCC yang bukan anggota WTO boleh diwakili oleh satu delegasi dan satu atau lebih wakil pengganti, tetapi hanya sebagai pengamat.</p>
+<p class='l1'><b class='num'>7.</b> Dengan persetujuan Ketua Komite Teknis, Sekretaris Jenderal CCC dapat mengundang wakil pemerintah yang bukan anggota WTO maupun CCC, serta wakil organisasi internasional dan organisasi perdagangan, untuk hadir sebagai pengamat.</p>
+<p class='l1'><b class='num'>8.</b> Penunjukan delegasi, wakil pengganti, dan penasihat disampaikan kepada Sekretaris Jenderal.</p>
+<h4 class='sub'>Sidang Komite Teknis</h4>
+<p class='l1'><b class='num'>9.</b> Komite Teknis bersidang sesuai kebutuhan, paling sedikit dua kali setahun. Tanggal sidang ditetapkan pada sidang sebelumnya, dan dapat diubah atas permintaan anggota yang disetujui mayoritas sederhana, atau atas permintaan Ketua untuk hal mendesak. Komite Teknis juga bersidang jika diperlukan untuk membahas masalah yang dirujuk panel menurut Pasal 19.</p>
+<p class='l1'><b class='num'>10.</b> Sidang diadakan di kantor pusat CCC, kecuali diputuskan lain.</p>
+<p class='l1'><b class='num'>11.</b> Sekretaris Jenderal memberitahukan tanggal pembukaan sidang paling lambat 30 hari sebelumnya kepada semua anggota dan pengamat (ayat 6 dan 7), kecuali dalam keadaan mendesak.</p>
+<h4 class='sub'>Agenda</h4>
+<p class='l1'><b class='num'>12.</b> Sekretaris Jenderal menyusun agenda sementara dan mengirimkannya paling lambat 30 hari sebelum sidang (kecuali mendesak). Agenda berisi hal-hal yang disetujui pada sidang sebelumnya, hal-hal yang dimasukkan Ketua, dan hal-hal yang diminta oleh Sekretaris Jenderal, Komite, atau anggota Komite Teknis.</p>
+<p class='l1'><b class='num'>13.</b> Komite Teknis menetapkan agendanya pada pembukaan sidang dan dapat mengubahnya kapan saja selama sidang.</p>
+<h4 class='sub'>Pimpinan dan Jalannya Sidang</h4>
+<p class='l1'><b class='num'>14.</b> Komite Teknis memilih seorang Ketua dan satu atau lebih Wakil Ketua dari para delegasi. Masa jabatannya satu tahun dan dapat dipilih kembali. Jabatan otomatis berakhir jika orang tersebut tidak lagi mewakili anggota Komite Teknis.</p>
+<p class='l1'><b class='num'>15.</b> Jika Ketua tidak hadir, Wakil Ketua memimpin dengan wewenang dan tugas yang sama.</p>
+<p class='l1'><b class='num'>16.</b> Ketua sidang bertindak sebagai ketua, bukan sebagai wakil negaranya.</p>
+<p class='l1'><b class='num'>17.</b> Ketua membuka dan menutup sidang, memimpin diskusi, memberi kesempatan bicara, dan mengendalikan jalannya sidang. Ketua dapat menegur pembicara yang menyimpang dari topik.</p>
+<p class='l1'><b class='num'>18.</b> Delegasi boleh mengajukan interupsi tata tertib (point of order). Ketua langsung memutuskannya. Jika keputusan itu ditentang, Ketua menyerahkannya kepada sidang, dan keputusan Ketua tetap berlaku kecuali dibatalkan sidang.</p>
+<p class='l1'><b class='num'>19.</b> Sekretaris Jenderal atau pejabat Sekretariat CCC yang ditunjuk menjalankan tugas kesekretariatan sidang.</p>
+<h4 class='sub'>Kuorum dan Pemungutan Suara</h4>
+<p class='l1'><b class='num'>20.</b> Sidang sah (kuorum) jika dihadiri wakil dari lebih dari separuh anggota Komite Teknis.</p>
+<p class='l1'><b class='num'>21.</b> Setiap anggota punya satu suara. Keputusan diambil dengan suara paling sedikit dua pertiga anggota yang hadir. Apa pun hasil pemungutan suaranya, Komite Teknis bebas membuat laporan lengkap kepada Komite dan CCC yang memuat berbagai pandangan dalam diskusi. Namun, untuk masalah yang dirujuk panel, keputusan harus diambil secara konsensus (mufakat). Jika tidak tercapai mufakat, Komite Teknis membuat laporan berisi fakta dan pandangan para anggota.</p>
+<h4 class='sub'>Bahasa dan Catatan</h4>
+<p class='l1'><b class='num'>22.</b> Bahasa resmi Komite Teknis adalah Inggris, Prancis, dan Spanyol. Pidato dalam salah satu bahasa itu langsung diterjemahkan ke dua bahasa resmi lainnya, kecuali semua delegasi sepakat tidak perlu. Pidato dalam bahasa lain diterjemahkan ke ketiga bahasa resmi, tetapi delegasi yang bersangkutan wajib menyediakan terjemahan ke salah satu bahasa resmi. Dokumen resmi hanya memakai ketiga bahasa tersebut, dan surat atau memo untuk Komite Teknis harus dalam salah satu bahasa resmi.</p>
+<p class='l1'><b class='num'>23.</b> Komite Teknis membuat laporan setiap sidang dan, jika Ketua menganggap perlu, notulen atau ringkasan rapat. Ketua atau orang yang ditunjuknya melaporkan kerja Komite Teknis pada setiap sidang Komite dan setiap sidang CCC.</p><div class="links"></div></div>
+  </div>
+</details></div>
+</details>
+
+<details class="part k-annex" id="annex3" open>
+  <summary><span class="chev"></span><span class="t en">Annex III</span><span class="t id">Lampiran III</span><span class="cnt">1</span></summary>
+  <div class="arts">
+<details class="art k-annex" id="annex3body">
+  <summary><span class="chev"></span><span class="t en">Annex III — Full Text</span><span class="t id">Lampiran III — Isi Lengkap</span></summary>
+  <div class="body">
+    <div class="col en"><div class="lab">English</div><p class='l1'><b class='num'>1.</b> The five-year delay in the application of the provisions of the Agreement by developing country Members provided for in paragraph 1 of Article 20 may, in practice, be insufficient for certain developing country Members. In such cases a developing country Member may request before the end of the period referred to in paragraph 1 of Article 20 an extension of such period, it being understood that the Members will give sympathetic consideration to such a request in cases where the developing country Member in question can show good cause.</p>
+<p class='l1'><b class='num'>2.</b> Developing countries which presently value goods on the basis of officially established minimum values may wish to make a reservation to enable them to retain such values on a limited and transitional basis under such terms and conditions as may be agreed to by the Members.</p>
+<p class='l1'><b class='num'>3.</b> Developing countries which consider that the reversal of the sequence at the request of the importer provided for in Article 4 of the Agreement may give rise to real difficulties for them may wish to make a reservation to Article 4 in the following terms:</p>
+<p class='quote'>&quot;The Government of ... reserves the right to provide that the relevant provision of Article 4 of the Agreement shall apply only when the customs authorities agree to the request to reverse the order of Articles 5 and 6.&quot;</p>
+<p class='l1c'>If developing countries make such a reservation, the Members shall consent to it under Article 21 of the Agreement.</p>
+<p class='l1'><b class='num'>4.</b> Developing countries may wish to make a reservation with respect to paragraph 2 of Article 5 of the Agreement in the following terms:</p>
+<p class='quote'>&quot;The Government of ... reserves the right to provide that paragraph 2 of Article 5 of the Agreement shall be applied in accordance with the provisions of the relevant note thereto whether or not the importer so requests.&quot;</p>
+<p class='l1c'>If developing countries make such a reservation, the Members shall consent to it under Article 21 of the Agreement.</p>
+<p class='l1'><b class='num'>5.</b> Certain developing countries may have problems in the implementation of Article 1 of the Agreement insofar as it relates to importations into their countries by sole agents, sole distributors and sole concessionaires. If such problems arise in practice in developing country Members applying the Agreement, a study of this question shall be made, at the request of such Members, with a view to finding appropriate solutions.</p>
+<p class='l1'><b class='num'>6.</b> Article 17 recognizes that in applying the Agreement, customs administrations may need to make enquiries concerning the truth or accuracy of any statement, document or declaration presented to them for customs valuation purposes. The Article thus acknowledges that enquiries may be made which are, for example, aimed at verifying that the elements of value declared or presented to customs in connection with a determination of customs value are complete and correct. Members, subject to their national laws and procedures, have the right to expect the full cooperation of importers in these enquiries.</p>
+<p class='l1'><b class='num'>7.</b> The price actually paid or payable includes all payments actually made or to be made as a condition of sale of the imported goods, by the buyer to the seller, or by the buyer to a third party to satisfy an obligation of the seller.</p><div class="links"></div></div>
+    <div class="col id"><div class="lab">Bahasa Indonesia (sederhana)</div><p class='l1'><b class='num'>1.</b> Penundaan 5 tahun bagi negara berkembang (Pasal 20 ayat 1) dalam praktiknya mungkin tidak cukup bagi sebagian negara. Negara berkembang tersebut boleh meminta perpanjangan sebelum masa itu berakhir, dan negara anggota lain akan mempertimbangkannya dengan baik jika ada alasan yang kuat.</p>
+<p class='l1'><b class='num'>2.</b> Negara berkembang yang saat ini menilai barang dengan nilai minimum yang ditetapkan pemerintah boleh mengajukan reservasi agar tetap dapat memakai nilai minimum itu secara terbatas dan sementara, dengan syarat yang disepakati para anggota.</p>
+<p class='l1'><b class='num'>3.</b> Negara berkembang yang merasa hak importir untuk membalik urutan Pasal 5 dan 6 (Pasal 4) akan menimbulkan kesulitan nyata boleh mengajukan reservasi dengan rumusan:</p>
+<p class='quote'>&quot;Pemerintah ... berhak menetapkan bahwa ketentuan Pasal 4 hanya berlaku jika pabean menyetujui permintaan untuk membalik urutan Pasal 5 dan 6.&quot;</p>
+<p class='l1c'>Jika negara berkembang mengajukan reservasi ini, negara anggota lain wajib menyetujuinya menurut Pasal 21.</p>
+<p class='l1'><b class='num'>4.</b> Negara berkembang boleh mengajukan reservasi atas Pasal 5 ayat 2 dengan rumusan:</p>
+<p class='quote'>&quot;Pemerintah ... berhak menetapkan bahwa Pasal 5 ayat 2 diterapkan sesuai catatannya, baik importir memintanya maupun tidak.&quot;</p>
+<p class='l1c'>Jika negara berkembang mengajukan reservasi ini, negara anggota lain wajib menyetujuinya menurut Pasal 21.</p>
+<p class='l1'><b class='num'>5.</b> Sebagian negara berkembang mungkin mengalami masalah dalam menerapkan Pasal 1 untuk impor oleh agen tunggal, distributor tunggal, dan pemegang konsesi tunggal. Jika masalah itu muncul, atas permintaan negara tersebut akan dilakukan kajian untuk mencari solusi yang tepat.</p>
+<p class='l1'><b class='num'>6.</b> Pasal 17 mengakui bahwa pabean mungkin perlu memeriksa kebenaran atau ketepatan pernyataan, dokumen, atau pemberitahuan yang diserahkan untuk penilaian pabean, misalnya untuk memastikan bahwa unsur-unsur nilai yang diberitahukan sudah lengkap dan benar. Sesuai hukum nasionalnya, negara anggota berhak mengharapkan kerja sama penuh dari importir dalam pemeriksaan ini.</p>
+<p class='l1'><b class='num'>7.</b> Harga yang sebenarnya dibayar atau seharusnya dibayar mencakup semua pembayaran yang sudah atau akan dilakukan sebagai syarat penjualan barang impor, baik oleh pembeli kepada penjual, maupun oleh pembeli kepada pihak ketiga untuk memenuhi kewajiban penjual.</p><div class="links"></div></div>
+  </div>
+</details></div>
+</details></div>
+    <div class="empty" id="empty"><span class="id">Tidak ditemukan.</span><span class="en">No matches.</span></div>
+  </main>
+</div>
+<script>
+(function(){
+  var body=document.body, seg=document.getElementById('langSeg');
+  function setLang(l){
+    body.classList.remove('lang-id','lang-en','lang-both'); body.classList.add('lang-'+l);
+    seg.querySelectorAll('button').forEach(function(b){b.classList.toggle('on',b.dataset.l===l)});
+    document.documentElement.lang = l==='en'?'en':'id';
+    try{localStorage.setItem('gattval-lang',l)}catch(e){}
+    if(q.value.trim()) runSearch();
+  }
+  seg.addEventListener('click',function(e){var b=e.target.closest('button'); if(b) setLang(b.dataset.l)});
+
+  var arts=[].slice.call(document.querySelectorAll('details.art'));
+  var parts=[].slice.call(document.querySelectorAll('details.part'));
+  arts.forEach(function(a){ a._orig=a.innerHTML; });
+
+  document.getElementById('expAll').onclick=function(){parts.concat(arts).forEach(function(d){if(!d.classList.contains('hide'))d.open=true})};
+  document.getElementById('colAll').onclick=function(){arts.forEach(function(d){d.open=false})};
+
+  // open target when jumping via link / TOC
+  function openTarget(id){
+    var el=document.getElementById(id); if(!el) return;
+    var p=el.closest('details.part'); if(p) p.open=true;
+    if(el.tagName==='DETAILS') el.open=true;
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('a[href^="#"]'); if(a) openTarget(a.getAttribute('href').slice(1));
+  });
+  if(location.hash) openTarget(location.hash.slice(1));
+
+  var q=document.getElementById('q'), qx=document.getElementById('qx'), hits=document.getElementById('hits'), t;
+  function esc(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')}
+  function highlight(root, re){
+    var n=0, w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,null), nodes=[];
+    while(w.nextNode()) nodes.push(w.currentNode);
+    nodes.forEach(function(tn){
+      if(!re.test(tn.nodeValue)) return; re.lastIndex=0;
+      var frag=document.createDocumentFragment(), s=tn.nodeValue, last=0, m;
+      while((m=re.exec(s))){ frag.appendChild(document.createTextNode(s.slice(last,m.index)));
+        var mk=document.createElement('mark'); mk.textContent=m[0]; frag.appendChild(mk); n++; last=m.index+m[0].length; }
+      frag.appendChild(document.createTextNode(s.slice(last))); tn.parentNode.replaceChild(frag,tn);
+    });
+    return n;
+  }
+  function visibleCols(a){
+    var l = body.classList.contains('lang-en')?['en']:body.classList.contains('lang-id')?['id']:['en','id'];
+    return l.map(function(x){return [a.querySelector('summary .t.'+x), a.querySelector('.col.'+x)]}).reduce(function(x,y){return x.concat(y)},[]);
+  }
+  function runSearch(){
+    var v=q.value.trim(); qx.style.display=v?'block':'none';
+    var total=0, shown=0;
+    arts.forEach(function(a){ a.innerHTML=a._orig; a.classList.remove('hide'); });
+    parts.forEach(function(p){p.classList.remove('hide')});
+    document.querySelectorAll('#toc li').forEach(function(li){li.classList.remove('dim')});
+    document.getElementById('empty').style.display='none';
+    if(!v){hits.textContent=''; return;}
+    var re=new RegExp(esc(v),'gi');
+    arts.forEach(function(a){
+      var n=0; visibleCols(a).forEach(function(el){ if(el) n+=highlight(el,re); });
+      if(n){ a.open=true; total+=n; shown++; }
+      else { a.classList.add('hide'); var l=document.querySelector('#toc a[data-t="'+a.id+'"]'); if(l) l.parentNode.classList.add('dim'); }
+    });
+    parts.forEach(function(p){
+      var any=p.querySelector('details.art:not(.hide)');
+      p.classList.toggle('hide',!any); if(any) p.open=true;
+      if(!any){var l=document.querySelector('#toc a[href="#'+p.id+'"]'); if(l) l.parentNode.classList.add('dim');}
+    });
+    hits.textContent= total? (total+' hasil · '+shown+' pasal') : '0 hasil';
+    if(!total) document.getElementById('empty').style.display='block';
+  }
+  q.addEventListener('input',function(){clearTimeout(t); t=setTimeout(runSearch,200)});
+  qx.onclick=function(){q.value=''; runSearch(); q.focus()};
+
+  var saved=null; try{saved=localStorage.getItem('gattval-lang')}catch(e){}
+  if(saved) setLang(saved);
+})();
+</script>
+</body>
+</html>
